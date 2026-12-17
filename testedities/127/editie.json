@@ -1,0 +1,77 @@
+{
+  "editie": 127,
+  "datum": "proefdruk · 14 dec",
+  "plaats": "Pudbritannië",
+  "kicker": "Oud maar lekker?",
+  "kop": "Pudding van 1974",
+  "dossiertitel": "de oeroude kerstpudding",
+  "intro": "Een familie at een kerstpudding van 52 jaar oud. Maar vlak voor het feest was hij even zoek. Wie had hem?",
+  "duif_zegt": "Roekoe. 52 jaar oud. Ouder dan mijn hoed. Wie verstopte hem?",
+  "plekken": [
+    "Kelder",
+    "Schuur",
+    "Rommelmarkt"
+  ],
+  "verdachten": [
+    {
+      "naam": "Oom Olaf",
+      "uiterlijk": "kaal",
+      "notitie": "Bewaart alles. Echt alles."
+    },
+    {
+      "naam": "Nicht Noor",
+      "uiterlijk": "knot",
+      "notitie": "Wil hem liever niet proeven."
+    },
+    {
+      "naam": "Buurman Bertus",
+      "uiterlijk": "pet",
+      "notitie": "Verkoopt oude spullen op de rommelmarkt."
+    }
+  ],
+  "aanwijzingen": [
+    "Bertus stond de hele zaterdag op de rommelmarkt.",
+    "In de kelder is het stikdonker. Zonder zaklamp zie je niks.",
+    "Noor had geen zaklamp. Die had Olaf.",
+    "In de schuur staat een puddingbak achter de grasmaaier."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Buurman Bertus",
+        "Rommelmarkt"
+      ],
+      [
+        "niet",
+        "Nicht Noor",
+        "Kelder"
+      ]
+    ],
+    "dader_plek": "Schuur"
+  },
+  "oplossing": {
+    "dader": "Nicht Noor",
+    "plek": "Schuur",
+    "plek_zin": "in de schuur",
+    "uitleg": [
+      "Bertus stond op de rommelmarkt (aanwijzing 1).",
+      "Noor had geen zaklamp, dus ze was niet in de donkere kelder (2 en 3). Olaf wel.",
+      "Noor was in de schuur, bij de puddingbak (4). Ze hoopte dat niemand hem zou vinden."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Noor, één hapje. Voor de traditie."
+  },
+  "bron": {
+    "echte_plaats": "Groot-Brittannië",
+    "medium": "UPI",
+    "datum": "14 december 2026",
+    "titel": "British family sits down to eat 52-year-old Christmas pudding",
+    "url": "https://www.upi.com/Odd_News/2026/12/14/52-year-old-christmas-pudding/2011797271837/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Pudbritannië · Editie 127\nEen kerstpudding van 52 jaar oud raakte even zoek.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

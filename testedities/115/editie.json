@@ -1,0 +1,77 @@
+{
+  "editie": 115,
+  "datum": "proefdruk · 16 dec",
+  "plaats": "Bordwolle",
+  "kicker": "Bushalte zonder bord",
+  "kop": "Waar blijft de bus?",
+  "dossiertitel": "het laatste vertrekbord",
+  "intro": "De digitale borden bij de bushaltes zijn al jaren weg. Nieuwe komen pas in 2027. Maar waar is het laatste oude?",
+  "duif_zegt": "Roekoe. Ik vlieg zelf, maar ik snap het: je wilt weten wanneer de bus komt.",
+  "plekken": [
+    "Bushokje",
+    "Café",
+    "Zolder"
+  ],
+  "verdachten": [
+    {
+      "naam": "Reizigster Ria",
+      "uiterlijk": "knot",
+      "notitie": "Wacht al jaren op het bord. Mist het het meest."
+    },
+    {
+      "naam": "Elektricien Erik",
+      "uiterlijk": "pet",
+      "notitie": "Haalde de oude borden weg. Telde ze netjes."
+    },
+    {
+      "naam": "Kroegbaas Koen",
+      "uiterlijk": "kaal",
+      "notitie": "Wil een scorebord voor zijn dartsavond."
+    }
+  ],
+  "aanwijzingen": [
+    "Ria zat de hele avond in het bushokje te wachten.",
+    "Wie op de zolder was, kreeg spinrag in zijn haar.",
+    "Koen is kaal. Er zat nergens spinrag op zijn hoofd.",
+    "In het café hangt boven het dartbord een scherm: 'Bus 4 — 3 min'."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Reizigster Ria",
+        "Bushokje"
+      ],
+      [
+        "niet",
+        "Kroegbaas Koen",
+        "Zolder"
+      ]
+    ],
+    "dader_plek": "Café"
+  },
+  "oplossing": {
+    "dader": "Kroegbaas Koen",
+    "plek": "Café",
+    "plek_zin": "in het café",
+    "uitleg": [
+      "Ria zat in het bushokje (aanwijzing 1).",
+      "Koen had geen spinrag op zijn kale hoofd, dus hij was niet op de zolder (2 en 3). Erik wel.",
+      "Koen was in zijn café, waar het bord boven het dartbord hangt (4). Nu weet iedereen wanneer de bus gaat."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Koen, het bord hoort bij de halte."
+  },
+  "bron": {
+    "echte_plaats": "Zwolle (Overijssel)",
+    "medium": "RTV Focus Zwolle",
+    "datum": "16 december 2026",
+    "titel": "Verdwenen digitale vertrekborden bij bushaltes keren terug",
+    "url": "https://rtvfocuszwolle.nl/digitale-vertrekborden-bushaltes-keren-terug"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": true
+  },
+  "caption": "De Krant van Bordwolle · Editie 115\nDe vertrekborden bij de bushaltes zijn al jaren weg.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}
