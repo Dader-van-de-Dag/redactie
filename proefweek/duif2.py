@@ -272,11 +272,12 @@ KENMERK = {"hoed": ("1f3a9", 0, -.45, .64, -9), "bril": ("1f453", 0, -.04, .60, 
 KOPPEN = ["1f98a", "1f436", "1f43a", "1f431", "1f99d", "1f43b"]
 
 
-def wie(seed, opl=False, dader_kop="1f43a", alle_koppen=None):
+def wie(seed, opl=False, dader_kop="1f43a", alle_koppen=None, zwaar=False):
     """Zes verdachten met hoed/bril/strik, drie camerabeelden (wel/niet). Precies één past,
     en elke aanwijzing is nodig: voor elke aanwijzing is er één verdachte die alleen daarop afvalt."""
     r = random.Random(seed)
-    namen = list(KENMERK)
+    KM = dict(KENMERK, roos=("1f339", .36, .30, .36, 18)) if zwaar else KENMERK
+    namen = list(KM)
     eis = {k: r.random() < .6 for k in namen}
     if all(eis.values()) or not any(eis.values()):
         k = r.choice(namen); eis[k] = not eis[k]
@@ -284,29 +285,31 @@ def wie(seed, opl=False, dader_kop="1f43a", alle_koppen=None):
     bijna = []
     for k in namen:
         d = dict(eis); d[k] = not d[k]; bijna.append(d)
-    rest = [dict(zip(namen, c)) for c in itertools.product([True, False], repeat=3)]
+    rest = [dict(zip(namen, c)) for c in itertools.product([True, False], repeat=len(namen))]
     rest = [d for d in rest if d != dader and d not in bijna]
     r.shuffle(rest)
-    verd = [dader] + bijna + rest[:2]
-    koppen = [dader_kop] + r.sample([k for k in (alle_koppen or KOPPEN) if k != dader_kop], 5)
-    volg = list(range(6)); r.shuffle(volg)
+    N = 8 if zwaar else 6
+    verd = [dader] + bijna + rest[:N - 1 - len(bijna)]
+    pool = [k for k in (alle_koppen or (KOPPEN + ["1f430", "1f42d", "1f437"] if zwaar else KOPPEN)) if k != dader_kop]
+    koppen = [dader_kop] + r.sample(pool, N - 1)
+    volg = list(range(N)); r.shuffle(volg)
     past = [i for i, vi in enumerate(volg) if all(verd[vi][k] == eis[k] for k in namen)]
     nodig = all(sum(1 for d in verd if all(d[j] == eis[j] for j in namen if j != k)) > 1 for k in namen)
     kaarten = []
     for plek, vi in enumerate(volg):
-        d = verd[vi]; s = 164; cx, cy = 150, 146
+        d = verd[vi]; s = 132 if zwaar else 164; cx, cy = (114, 150) if zwaar else (150, 146)
         lagen = [emo(koppen[vi], cx, cy, s)]
-        for k in ("strik", "bril", "hoed"):
-            if d[k]:
-                c, dx, dy, f, rot = KENMERK[k]
+        for k in ("strik", "bril", "hoed", "roos"):
+            if d.get(k):
+                c, dx, dy, f, rot = KM[k]
                 lagen.append(emo(c, cx + dx * s, cy + dy * s, s * f, rot=rot))
         goed = plek in past
         cls = "kaart" + ((" goed" if goed else " fout") if opl else "")
-        kaarten.append(f'<div class="{cls}"><div class="strepen"></div>{"".join(lagen)}<b class="letter">{"ABCDEF"[plek]}</b></div>')
-    tegels = "".join(f'<div class="tegel {"wel" if eis[k] else "niet"}">{emo(KENMERK[k][0], 62, 62, 86)}<b>{"✓" if eis[k] else "✕"}</b></div>' for k in namen)
-    htmlx = f'<div class="wie"><div class="camera"><span>De deurbel zag:</span>{tegels}</div><div class="rijtje">{"".join(kaarten)}</div></div>'
+        kaarten.append(f'<div class="{cls}"><div class="strepen"></div>{"".join(lagen)}<b class="letter">{"ABCDEFGH"[plek]}</b></div>')
+    tegels = "".join(f'<div class="tegel {"wel" if eis[k] else "niet"}">{emo(KM[k][0], 62, 62, 86)}<b>{"✓" if eis[k] else "✕"}</b></div>' for k in namen)
+    htmlx = f'<div class="wie{" zwaar" if zwaar else ""}"><div class="camera"><span>De deurbel zag:</span>{tegels}</div><div class="rijtje">{"".join(kaarten)}</div></div>'
     zin = ", ".join(("wel " if eis[k] else "geen ") + k for k in namen)
-    return htmlx, dict(antwoord="ABCDEF"[past[0]] if len(past) == 1 else None, uniek=len(past) == 1, elke_aanwijzing_nodig=nodig, zin=zin)
+    return htmlx, dict(antwoord="ABCDEFGH"[past[0]] if len(past) == 1 else None, uniek=len(past) == 1, elke_aanwijzing_nodig=nodig, zin=zin)
 
 
 # ------------------------------------------------------------------ 6  KRAAK DE CODE
@@ -461,6 +464,7 @@ CSS = f"""
 .kaart{{position:relative;width:300px;height:276px;background:{WIT};border:5px solid {INK};overflow:hidden}}
 .strepen{{position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 42px,#DDD6C8 42px 46px)}}
 .letter{{position:absolute;left:8px;top:8px;width:62px;height:62px;border-radius:50%;background:{INK};color:{WIT};display:flex;align-items:center;justify-content:center;font-family:Abril;font-weight:400;font-size:42px;z-index:4}}
+.wie.zwaar .rijtje{{grid-template-columns:repeat(4,228px);gap:12px 14px}}.wie.zwaar .kaart{{width:228px}}.wie.zwaar .camera span{{font-size:30px}}
 .kaart.fout>*{{opacity:.3}}.kaart.goed{{border-color:{ROOD};border-width:11px}}.kaart.goed .letter{{background:{ROOD}}}
 .codeveld{{height:100%;background:#2F5D50;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:22px 0 18px}}
 .kaartje{{position:relative;width:820px;height:430px;background:{WIT};border:6px solid {INK};transform:rotate(-1.5deg);display:flex;flex-direction:column;align-items:center;padding-top:22px;box-shadow:14px 14px 0 rgba(0,0,0,.28)}}
