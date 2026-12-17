@@ -1,0 +1,77 @@
+{
+  "editie": 105,
+  "datum": "proefdruk · 13 dec",
+  "plaats": "Paardsel",
+  "kicker": "Rumoer in de wei",
+  "kop": "Vijf paarden los",
+  "dossiertitel": "het losgebroken vijftal",
+  "intro": "Vijf paarden braken los en draafden tot aan de grote weg. Alles liep goed af. Maar wie opende de wei?",
+  "duif_zegt": "Roekoe. Vijf paarden. Ik ben maar een duif. Jij moet me helpen.",
+  "plekken": [
+    "Manege",
+    "Smidse",
+    "Wei"
+  ],
+  "verdachten": [
+    {
+      "naam": "Hoefsmid Hanna",
+      "uiterlijk": "knot",
+      "notitie": "Beslaat elke paardenhoef in het dorp."
+    },
+    {
+      "naam": "Ruiter Ruud",
+      "uiterlijk": "pet",
+      "notitie": "Rijdt elke zaterdag. \"Ik zat in de kantine.\""
+    },
+    {
+      "naam": "Wortelboer Willem",
+      "uiterlijk": "kaal",
+      "notitie": "Brengt wortels rond. Paarden lopen hem achterna."
+    }
+  ],
+  "aanwijzingen": [
+    "Hanna stond de hele ochtend in haar smidse.",
+    "Wie in de manege was, droeg een pet of cap.",
+    "Willem draagt nooit iets op zijn hoofd. Ook niet als het waait.",
+    "Van het hek van de wei loopt een spoor van worteltjes het dorp in."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Hoefsmid Hanna",
+        "Smidse"
+      ],
+      [
+        "niet",
+        "Wortelboer Willem",
+        "Manege"
+      ]
+    ],
+    "dader_plek": "Wei"
+  },
+  "oplossing": {
+    "dader": "Wortelboer Willem",
+    "plek": "Wei",
+    "plek_zin": "bij de wei",
+    "uitleg": [
+      "Hanna was in haar smidse (aanwijzing 1).",
+      "Willem draagt nooit iets op zijn hoofd, dus hij was niet in de manege (2 en 3). Ruud wel.",
+      "Willem was bij de wei. De paarden volgden zijn worteltjes door het hek dat hij open liet (4)."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Willem, wortels voortaan in een dichte zak."
+  },
+  "bron": {
+    "echte_plaats": "Beersel (België)",
+    "medium": "VRT NWS",
+    "datum": "13 december 2026",
+    "titel": "Vijf losgebroken paarden zetten Beersel op stelten en belanden op Brusselse Ring",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/vier-losgebroken-paarden-zetten-beersel-op-stelten/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Paardsel · Editie 105\nVijf paarden draafden ineens vrij door het dorp.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

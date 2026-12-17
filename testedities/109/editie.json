@@ -1,0 +1,77 @@
+{
+  "editie": 109,
+  "datum": "proefdruk · 8 dec",
+  "plaats": "Beeldambacht",
+  "kicker": "Kunst op de gemeentegrens",
+  "kop": "Half kunstwerk",
+  "dossiertitel": "het halve kunstwerk",
+  "intro": "Een kunstwerk op de gemeentegrens is nog maar half. De ene kant staat er, de andere kant is weggehaald.",
+  "duif_zegt": "Roekoe. Half kunstwerk, hele zaak. Wie haalde de rest weg?",
+  "plekken": [
+    "Kringloop",
+    "Sporthal",
+    "Volkstuin"
+  ],
+  "verdachten": [
+    {
+      "naam": "Opkoper Koos",
+      "uiterlijk": "pet",
+      "notitie": "Koopt alles wat oud en zwaar is."
+    },
+    {
+      "naam": "Hardloopster Hilde",
+      "uiterlijk": "knot",
+      "notitie": "Rent elke ochtend langs het kunstwerk."
+    },
+    {
+      "naam": "Klusser Kobus",
+      "uiterlijk": "krullen",
+      "notitie": "Heeft een schuur vol \"restjes\"."
+    }
+  ],
+  "aanwijzingen": [
+    "Koos zat de hele dag achter de kassa van de kringloop.",
+    "In de volkstuin is het een grote modderpoel.",
+    "Hilde had spierwitte sneakers aan, zonder één vlekje.",
+    "In de volkstuin staat een metalen boog als rek voor de tomaten."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Opkoper Koos",
+        "Kringloop"
+      ],
+      [
+        "niet",
+        "Hardloopster Hilde",
+        "Volkstuin"
+      ]
+    ],
+    "dader_plek": "Volkstuin"
+  },
+  "oplossing": {
+    "dader": "Klusser Kobus",
+    "plek": "Volkstuin",
+    "plek_zin": "in de volkstuin",
+    "uitleg": [
+      "Koos zat in de kringloop (aanwijzing 1).",
+      "Hilde had schone schoenen, dus ze was niet in de modderige volkstuin (2 en 3). Zij was in de sporthal.",
+      "Dan was Kobus in de volkstuin, waar het stuk kunstwerk staat (4). Hij vond het een prima tomatenrek."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Kobus, kunst is geen tomatenrek."
+  },
+  "bron": {
+    "echte_plaats": "Hendrik-Ido-Ambacht",
+    "medium": "Ridderkerk FM",
+    "datum": "8 december 2026",
+    "titel": "Ambachts kunstwerk Oude tijd, nieuwe tijd deels gestolen",
+    "url": "https://www.ridderkerkfm.nl/2026/12/08/ambachts-kunstwerk-oude-tijd-nieuwe-tijd-deels-gestolen/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": true
+  },
+  "caption": "De Krant van Beeldambacht · Editie 109\nEen kunstwerk is ineens nog maar half.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

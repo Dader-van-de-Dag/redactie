@@ -1,0 +1,77 @@
+{
+  "editie": 102,
+  "datum": "proefdruk · 16 dec",
+  "plaats": "Beeldbeek",
+  "kicker": "Lege sokkels in het park",
+  "kop": "Sokkels leeg",
+  "dossiertitel": "de lege sokkels",
+  "intro": "Drie bronzen beeldjes verdwenen uit het park. De buurt spaart nu voor nieuwe. Maar wie nam de oude mee?",
+  "duif_zegt": "Roekoe. Brons loopt niet weg. Daar is het te zwaar voor. Wie was het?",
+  "plekken": [
+    "Atelier",
+    "Schroothandel",
+    "Tuinhuis"
+  ],
+  "verdachten": [
+    {
+      "naam": "Beeldhouwer Bas",
+      "uiterlijk": "krullen",
+      "notitie": "Mag de nieuwe beelden maken. Kan een opdracht gebruiken."
+    },
+    {
+      "naam": "Schroothandelaar Sien",
+      "uiterlijk": "muts",
+      "notitie": "Weegt alles van metaal. \"Brons? Nooit gezien.\""
+    },
+    {
+      "naam": "Tuinierster Toos",
+      "uiterlijk": "knot",
+      "notitie": "Zet graag beelden tussen haar rozen."
+    }
+  ],
+  "aanwijzingen": [
+    "Sien stond de hele dag bij haar eigen weegschaal.",
+    "Wie in het atelier was, zat onder het witte gips.",
+    "Toos kwam thuis zonder één spatje gips.",
+    "In een tuinhuis staan drie bronzen beeldjes tussen de bloempotten."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Schroothandelaar Sien",
+        "Schroothandel"
+      ],
+      [
+        "niet",
+        "Tuinierster Toos",
+        "Atelier"
+      ]
+    ],
+    "dader_plek": "Tuinhuis"
+  },
+  "oplossing": {
+    "dader": "Tuinierster Toos",
+    "plek": "Tuinhuis",
+    "plek_zin": "in het tuinhuis",
+    "uitleg": [
+      "Sien was bij de schroothandel (aanwijzing 1).",
+      "Toos had geen gips op haar kleren, dus ze was niet in het atelier (2 en 3). Dan blijft voor haar het tuinhuis over.",
+      "De beeldjes staan in het tuinhuis (4). Toos vond dat ze mooi stonden bij de rozen."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Toos, rozen zijn ook mooi zonder brons."
+  },
+  "bron": {
+    "echte_plaats": "Schaarbeek (Brussel, België)",
+    "medium": "VRT NWS",
+    "datum": "16 december 2026",
+    "titel": "Schaarbeek rekent op giften van burgers om gestolen standbeelden te vervangen",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/schaarbeek-rekent-op-giften-van-burgers-om-gestolen-beelden-te-v/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Beeldbeek · Editie 102\nDrie bronzen beeldjes zijn van hun sokkel verdwenen.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

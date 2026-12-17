@@ -1,0 +1,77 @@
+{
+  "editie": 121,
+  "datum": "proefdruk · 11 dec",
+  "plaats": "Huppelston",
+  "kicker": "Buidel in de buitenwijk",
+  "kop": "Kangoeroe in de wijk",
+  "dossiertitel": "de huppelende buurtbewoner",
+  "intro": "Een kangoeroe hupte door een woonwijk. Hij heeft een naam, dus ergens is een baasje. Wie liet hem gaan?",
+  "duif_zegt": "Roekoe. Hij springt over hekken. Ik vlieg erover. Wie liet hem eruit?",
+  "plekken": [
+    "Rodeo",
+    "Springpark",
+    "Wasstraat"
+  ],
+  "verdachten": [
+    {
+      "naam": "Cowboy Cody",
+      "uiterlijk": "pet",
+      "notitie": "Kan lasso'en. Zegt hij."
+    },
+    {
+      "naam": "Grillkoning Bob",
+      "uiterlijk": "bakker",
+      "notitie": "Grilt de hele dag ribbetjes."
+    },
+    {
+      "naam": "Trampolinejuf Tess",
+      "uiterlijk": "krullen",
+      "notitie": "Leert iedereen hoog springen."
+    }
+  ],
+  "aanwijzingen": [
+    "Bob stond de hele middag achter zijn grill bij de rodeo.",
+    "In het springpark loop je op sokken.",
+    "Tess deed haar laarzen geen moment uit.",
+    "Op het springpark ligt een lasso naast een open kooi."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Grillkoning Bob",
+        "Rodeo"
+      ],
+      [
+        "niet",
+        "Trampolinejuf Tess",
+        "Springpark"
+      ]
+    ],
+    "dader_plek": "Springpark"
+  },
+  "oplossing": {
+    "dader": "Cowboy Cody",
+    "plek": "Springpark",
+    "plek_zin": "in het springpark",
+    "uitleg": [
+      "Bob stond bij de rodeo (aanwijzing 1).",
+      "Tess hield haar laarzen aan, dus ze was niet in het springpark (2 en 3). Ze stond bij de wasstraat.",
+      "Cody was in het springpark, bij de lasso en de open kooi (4). Hij wilde laten zien dat hij een kangoeroe kon vangen."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Cody, de kangoeroe sprong hoger."
+  },
+  "bron": {
+    "echte_plaats": "Houston (Texas, VS)",
+    "medium": "UPI",
+    "datum": "11 december 2026",
+    "titel": "Loose kangaroo named Jack found hopping around Texas neighborhood",
+    "url": "https://www.upi.com/Odd_News/2026/12/11/harris-county-houston-kangaroo/8931797008927/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Huppelston · Editie 121\nEen kangoeroe hupte zomaar door een woonwijk.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

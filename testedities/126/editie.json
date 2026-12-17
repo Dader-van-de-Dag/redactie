@@ -1,0 +1,77 @@
+{
+  "editie": 126,
+  "datum": "proefdruk · 3 dec",
+  "plaats": "Schildisland",
+  "kicker": "Koude voeten aan zee",
+  "kop": "Schildpad gered",
+  "dossiertitel": "de anonieme redder",
+  "intro": "Een verkleumde zeeschildpad lag op het strand. De volgende ochtend stond hij ingepakt bij de opvang. Wie bracht hem?",
+  "duif_zegt": "Roekoe. Geen boef vandaag, maar een held. Wie was het?",
+  "plekken": [
+    "Strandtent",
+    "Vuurtoren",
+    "Surfschool"
+  ],
+  "verdachten": [
+    {
+      "naam": "Strandtentbaas Stijn",
+      "uiterlijk": "pet",
+      "notitie": "Schenkt warme chocomel. Ook om middernacht."
+    },
+    {
+      "naam": "Wachter Wanda",
+      "uiterlijk": "muts",
+      "notitie": "Bewaakt de kust. Zegt niet veel."
+    },
+    {
+      "naam": "Surfer Sem",
+      "uiterlijk": "krullen",
+      "notitie": "Surft ook in december, in een dik pak."
+    }
+  ],
+  "aanwijzingen": [
+    "Sem zat de hele avond in de surfschool zijn plank te waxen.",
+    "De vuurtoren heeft 200 treden. Wie daar was, had zere kuiten.",
+    "Wanda had nergens last van. Ze danste zelfs nog.",
+    "Boven in de vuurtoren ligt een natte handdoek vol zand en zeewier."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Surfer Sem",
+        "Surfschool"
+      ],
+      [
+        "niet",
+        "Wachter Wanda",
+        "Vuurtoren"
+      ]
+    ],
+    "dader_plek": "Vuurtoren"
+  },
+  "oplossing": {
+    "dader": "Strandtentbaas Stijn",
+    "plek": "Vuurtoren",
+    "plek_zin": "in de vuurtoren",
+    "uitleg": [
+      "Sem was in de surfschool (aanwijzing 1).",
+      "Wanda had geen zere kuiten, dus ze was niet in de vuurtoren (2 en 3). Ze stond in de strandtent.",
+      "Stijn was in de vuurtoren (4). Hij zag de schildpad liggen, wikkelde hem in zijn handdoek en bracht hem weg."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Stijn, jij krijgt een kruimel van mij."
+  },
+  "bron": {
+    "echte_plaats": "Long Island (New York, VS)",
+    "medium": "UPI",
+    "datum": "3 december 2026",
+    "titel": "First cold-stunned turtle of the year rescued in New York",
+    "url": "https://www.upi.com/Odd_News/2026/12/03/cold-stunned-sea-turtle-long-island-new-york/7221796324823"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Schildisland · Editie 126\nEen verkleumde zeeschildpad werd stiekem gered.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}
