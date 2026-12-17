@@ -18,3 +18,4 @@ Copyright Twitter, Inc and other contributors, licentie CC-BY 4.0
 (https://creativecommons.org/licenses/by/4.0/). Ze zijn bewerkt met een inktrand.
 
 - `tweeweken.py` en `tweeweken/`: veertien pittigere edities (zaak 201 t/m 214) bij nieuws van 7 t/m 16 december.
+- `opties.py` en `opties/`: per nieuwsbericht (101 t/m 130) vijf puzzelopties op het zwaarste niveau, als strook.
