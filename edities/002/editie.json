@@ -1,0 +1,78 @@
+{
+  "editie": 2,
+  "datum": "vrijdag 18 december",
+  "plaats": "Kerstrop",
+  "kicker": "Herberg in de kou",
+  "kop": "Kerstman ontvoerd",
+  "dossiertitel": "de verdwenen kerstman",
+  "intro": "Twintig jaar stond hij bij de herberg, twee meter hoog. Om kwart voor twee 's nachts was hij weg.",
+  "duif_zegt": "Roekoe. Een kerstman van twee meter steek je niet in je zak. Wie was het?",
+  "plekken": [
+    "Carnavalsloods",
+    "Kapsalon",
+    "Schuur"
+  ],
+  "verdachten": [
+    {
+      "naam": "Postbode Ruud",
+      "uiterlijk": "pet",
+      "notitie": "Kent elk adres. \"Ik bezorg alleen, ik neem nooit iets mee.\""
+    },
+    {
+      "naam": "Kapster Lies",
+      "uiterlijk": "knot",
+      "notitie": "Knipt al dertig jaar het hele dorp. Hoort alles."
+    },
+    {
+      "naam": "Boerin Wil",
+      "uiterlijk": "krullen",
+      "notitie": "Heeft een schuur vol oude spullen. \"Gooi nooit iets weg.\""
+    }
+  ],
+  "aanwijzingen": [
+    "Wie in de carnavalsloods was, zit onder de glitter.",
+    "Ruud heeft geen spatje glitter op zijn jas.",
+    "In de kapsalon zat die nacht een vrouw.",
+    "Lies hielp tot diep in de nacht de carnavalswagen bouwen.",
+    "De kerstman staat in de schuur, onder een paardendeken."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij de kerstman was.",
+  "logica": {
+    "feiten": [
+      [
+        "niet",
+        "Postbode Ruud",
+        "Carnavalsloods"
+      ],
+      [
+        "niet",
+        "Postbode Ruud",
+        "Kapsalon"
+      ],
+      [
+        "is",
+        "Kapster Lies",
+        "Carnavalsloods"
+      ]
+    ],
+    "dader_plek": "Schuur"
+  },
+  "oplossing": {
+    "dader": "Postbode Ruud",
+    "plek": "Schuur",
+    "plek_zin": "in de schuur",
+    "uitleg": [
+      "Ruud heeft geen glitter, dus hij was niet in de carnavalsloods (aanwijzing 1 en 2).",
+      "In de kapsalon zat een vrouw, dus Ruud was daar ook niet (3). Voor hem blijft alleen de schuur over.",
+      "Lies zat in de loods (4), Wil in de kapsalon. De kerstman stond in de schuur (5): Ruud wilde hem zelf bezorgen."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Ruud, dit pakketje gaat retour afzender."
+  },
+  "bron": {
+    "echte_plaats": "Lierop",
+    "medium": "Omroep Brabant",
+    "datum": "18 december 2024",
+    "titel": "Twee meter hoge kerstman van restaurant gestolen: 'Wat moet je ermee?'",
+    "url": "https://www.omroepbrabant.nl/nieuws/4611675/twee-meter-hoge-kerstman-van-restaurant-gestolen-wat-moet-je-ermee"
+  }
+}

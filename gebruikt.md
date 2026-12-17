@@ -2,3 +2,4 @@
 | Editie | Datum | Echte plaats | Verzonnen plaats | Dader |
 |---|---|---|---|---|
 | 001 | 17-12-2026 | Woudrichem | Deurdrichem | Visser Fons |
+| 002 | 18-12-2026 | Lierop | Kerstrop | Postbode Ruud |
