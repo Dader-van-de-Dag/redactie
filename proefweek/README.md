@@ -16,3 +16,5 @@ Gebruik:
 De figuren in `assets/twemoji/` komen uit Twemoji (https://github.com/jdecked/twemoji),
 Copyright Twitter, Inc and other contributors, licentie CC-BY 4.0
 (https://creativecommons.org/licenses/by/4.0/). Ze zijn bewerkt met een inktrand.
+
+- `tweeweken.py` en `tweeweken/`: veertien pittigere edities (zaak 201 t/m 214) bij nieuws van 7 t/m 16 december.

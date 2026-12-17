@@ -57,9 +57,9 @@ def sneeuw(r, n, y0, y1):
 
 
 # ------------------------------------------------------------------ 1  ZOEK 'M
-def zoek(seed, doel="1f998", lijkt=("1f407", "1f43f", "1f415"), opl=False):
+def zoek(seed, doel="1f998", lijkt=("1f407", "1f43f", "1f415"), opl=False, zicht=(.40, .72)):
     """Winterbos. Het doel zit half achter een boom; drie dieren die erop lijken lopen vrij rond."""
-    for extra in range(40):
+    for extra in range(400):
         r = random.Random(seed * 1000 + extra)
         rijen = [(170, 76, 8), (276, 108, 7), (404, 146, 6), (556, 184, 5), (716, 220, 4)]  # voet-y, maat, aantal
         dingen = []
@@ -93,7 +93,7 @@ def zoek(seed, doel="1f998", lijkt=("1f407", "1f43f", "1f415"), opl=False):
             oy = max(0, min(cy + ts * .5, d["voet"]) - max(cy - ts * .5, d["voet"] - d["s"] * .95))
             bedekt += (ox * oy) / (ts * .8 * ts)
         zichtbaar = round(1 - min(1, bedekt), 2)
-        if .40 <= zichtbaar <= .72: break
+        if zicht[0] <= zichtbaar <= zicht[1]: break
     uit = []
     for d in dingen:
         cls = "doel" if d["soort"] == "doel" else ("dim" if opl else "")
@@ -165,15 +165,15 @@ def _snijpunten(a, b):
     return uit
 
 
-def draad(seed, opl=False, andere=("1f384", "26c4"), spook="1f98c", kr=(2, 4)):
+def draad(seed, opl=False, andere=("1f384", "26c4"), spook="1f98c", kr=(2, 4), ys=None, hoek=24):
     """Drie stopcontacten onder, drie dingen boven. Draden wisselen per etage van baan (vlecht).
     Welke draad loopt naar het lege plekje? Het aantal kruisingen bepaalt de moeilijkheid."""
     banen = [SW * .19, SW * .5, SW * .81]
-    ys = [SH - 178, 380, 206]  # etages van onder naar boven
+    ys = ys or [SH - 178, 380, 206]  # etages van onder naar boven
     E = len(ys) - 1
     perms = list(itertools.permutations(range(3)))
     flips = lambda p, q: sum(1 for i, j in itertools.combinations(range(3), 2) if (p[i] - p[j]) * (q[i] - q[j]) < 0)
-    for extra in range(600):
+    for extra in range(4000):
         r = random.Random(seed * 1000 + extra)
         vol = [(0, 1, 2)]
         for _ in range(E):
@@ -189,7 +189,7 @@ def draad(seed, opl=False, andere=("1f384", "26c4"), spook="1f98c", kr=(2, 4)):
                 pad += _bezier(a, (a[0], a[1] - h), (b[0], b[1] + h), b)[1:]
             paden.append(pad)
         snij = [s for i, j in itertools.combinations(range(3), 2) for s in _snijpunten(paden[i], paden[j])]
-        if len(snij) != tot or min(s[2] for s in snij) < 24: continue
+        if len(snij) != tot or min(s[2] for s in snij) < hoek: continue
         if any(math.dist(a[:2], b[:2]) < 64 for a, b in itertools.combinations(snij, 2)): continue
         break
     else:
@@ -232,7 +232,7 @@ def _stal(dingen, hoogte, extra=""):
     return bg + "".join(dingen) + extra
 
 
-def verschil(seed, opl=False):
+def verschil(seed, opl=False, aantal=3):
     """Twee keer dezelfde kerststal, precies drie verschillen: iets weg, iets verwisseld, iets erbij."""
     r = random.Random(seed)
     Hh = (SH - 16) // 2
@@ -242,8 +242,9 @@ def verschil(seed, opl=False):
              ("boom1", "1f332", 62, v + 14, 150, False), ("boom2", "1f332", 928, v + 14, 150, False),
              ("engel", "1f47c", 190, 150, 84, False), ("kaars", "1f56f", 772, v + 22, 70, False), ("kind", "1f476", 492, v - 44, 60, False)]
     WISSEL = {"os": "1f404", "ezel": "1f40e", "boom1": "1f384", "boom2": "1f384", "kaars": "1f3ee"}
-    wijzig = {"kind": "weg", r.choice(sorted(WISSEL)): "wissel"}
-    erbij = r.choice([("vogel", "1f426", 640, 100, 62, True), ("cadeau", "1f381", 232, v + 26, 64, False), ("maan", "1f319", 880, 96, 74, False)])
+    wijzig = {"kind": "weg"}
+    for k in r.sample(sorted(WISSEL), 1 if aantal == 3 else 2): wijzig[k] = "wissel"
+    erbij = r.sample([("vogel", "1f426", 640, 100, 62, True), ("cadeau", "1f381", 232, v + 26, 64, False), ("maan", "1f319", 880, 96, 74, False)], 1 if aantal == 3 else 2)
 
     def teken(tweede):
         uit, plekken = [], []
@@ -255,15 +256,15 @@ def verschil(seed, opl=False):
                 c = WISSEL[k]; plekken.append((x, voet - s / 2, s * .62))
             uit.append(emo(c, x, voet - s / 2, s, flip=flip))
         if tweede:
-            k, c, x, voet, s, flip = erbij
-            uit.append(emo(c, x, voet - s / 2, s, flip=flip)); plekken.append((x, voet - s / 2, s * .78))
+            for k, c, x, voet, s, flip in erbij:
+                uit.append(emo(c, x, voet - s / 2, s, flip=flip)); plekken.append((x, voet - s / 2, s * .78))
         return uit, plekken
     a, _ = teken(False); b, plekken = teken(True)
     cirkels = "".join(cirkel(x, y, rr, dik=8) for x, y, rr in plekken) if opl else ""
     paneel = lambda inhoud, label: f'<div class="paneel" style="height:{Hh}px"><span class="chip">{label}</span>{inhoud}</div>'
-    n = len(wijzig) + 1
+    n = len(wijzig) + len(erbij)
     return (f'<div class="tweeluik">{paneel(_stal(a, Hh), "gisteren")}{paneel(_stal(b, Hh, cirkels), "vandaag")}</div>',
-            dict(verschillen=n, uniek=n == 3, soorten=sorted(list(wijzig.values()) + ["erbij"])))
+            dict(verschillen=n, uniek=n == aantal, soorten=sorted(list(wijzig.values()) + ["erbij"] * len(erbij))))
 
 
 # ------------------------------------------------------------------ 5  WIE WAS HET?
@@ -323,7 +324,7 @@ def code(seed, woord="BUUR", afleiders="OMAKS", opl=False):
     boven = "".join(vak(f'<b>{c}</b>' if opl else emo(sleutel[c], 75, 75, 104)) for c in woord)
     onder = "".join(f'<div class="sl {"aan" if (opl and c in woord) else ""}">{emo(sleutel[c], 44, 44, 62)}<i>=</i><b>{c}</b></div>' for c in volg)
     htmlx = f'''<div class="codeveld"><div class="kaartje"><div class="zegel">{emo("1f54a", 46, 48, 60)}</div>
-<p class="groet">Fijne dagen!</p><p class="van">groetjes van</p><div class="woord">{boven}</div></div>
+<p class="groet">Fijne dagen!</p><p class="van">groetjes van</p><div class="woord" style="transform:scale({min(1, 770 / (len(woord) * 166)):.2f});transform-origin:top center">{boven}</div></div>
 <div class="sleutel"><span>sleutel</span><div class="sls">{onder}</div></div></div>'''
     terug = {v: k for k, v in sleutel.items()}
     return htmlx, dict(antwoord=woord, uniek=len(set(sym)) == len(sym) and "".join(terug[sleutel[c]] for c in woord) == woord, symbolen=len(sym))
