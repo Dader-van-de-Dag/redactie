@@ -1,0 +1,45 @@
+{
+  "editie": 1,
+  "datum": "woensdag 16 december",
+  "plaats": "Deurdrichem",
+  "kicker": "Vesting in rep en roer",
+  "kop": "Poortdeur spoorloos",
+  "dossiertitel": "de verdwenen poortdeur",
+  "intro": "Scharnieren en slot hangen er nog. De deur van het eeuwenoude poortje is weg. Drie dorpelingen weten meer.",
+  "duif_zegt": "Roekoe. Een deur loopt niet zelf weg. Drie verdachten, één dader. Kijk jij mee?",
+  "plekken": ["Werkplaats", "Antiekzaak", "Haventje"],
+  "verdachten": [
+    {"naam": "Klusjesman Kees", "uiterlijk": "pet", "notitie": "Knapte het poortje op. \"Ik heb alleen de scharnieren gesmeerd.\""},
+    {"naam": "Antiekhandelaar Annie", "uiterlijk": "knot", "notitie": "Verzamelt oude deurklinken. Zegt dat ze \"alleen keek\"."},
+    {"naam": "Visser Fons", "uiterlijk": "muts", "notitie": "Vist al veertig jaar op de Merwede. Zegt weinig."}
+  ],
+  "aanwijzingen": [
+    "Kees zat de hele week in zijn eigen werkplaats.",
+    "Wie in de antiekzaak was, droeg witte handschoenen.",
+    "Fons draagt nooit handschoenen. Ook niet in december.",
+    "Bij het haventje ligt een deur met ijzeren beslag als loopplank."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij de deur was.",
+  "logica": {
+    "feiten": [["is", "Klusjesman Kees", "Werkplaats"], ["niet", "Visser Fons", "Antiekzaak"]],
+    "dader_plek": "Haventje"
+  },
+  "oplossing": {
+    "dader": "Visser Fons",
+    "plek": "Haventje",
+    "plek_zin": "bij het haventje",
+    "uitleg": [
+      "Kees zat in zijn werkplaats (aanwijzing 1).",
+      "Fons draagt geen handschoenen, dus hij was niet in de antiekzaak (2 en 3). Dan blijft voor hem alleen het haventje over.",
+      "De deur ligt bij het haventje (4). Fons gebruikte hem als loopplank naar zijn bootje."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Fons, breng die deur maar terug."
+  },
+  "bron": {
+    "echte_plaats": "Woudrichem",
+    "medium": "Omroep Brabant",
+    "datum": "12 december 2026",
+    "titel": "Deur uit deze eeuwenoude poort is verdwenen: wie weet waar hij is?",
+    "url": "https://www.omroepbrabant.nl/nieuws/6037879/deur-uit-deze-eeuwenoude-poort-is-verdwenen-wie-weet-waar-hij-is"
+  }
+}

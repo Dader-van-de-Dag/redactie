@@ -1,0 +1,4 @@
+# Gebruikt (niet herhalen binnen 30 dagen)
+| Editie | Datum | Echte plaats | Verzonnen plaats | Dader |
+|---|---|---|---|---|
+| 001 | 17-12-2026 | Woudrichem | Deurdrichem | Visser Fons |

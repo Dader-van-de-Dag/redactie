@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" role="img" aria-label="Inspecteur Duif: een grijze duif met hoed, persbriefje en rode sjaal, met een vergrootglas">
+<g stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M88 206 L82 246 M82 246 l-14 4 M82 246 l10 6 M112 206 L114 246 M114 246 l-12 5 M114 246 l12 4" fill="none" stroke="#C8504A"/>
+<path d="M40 150 L6 176 L14 186 L46 176 Z" fill="#6F7680"/>
+<ellipse cx="100" cy="160" rx="64" ry="52" fill="#B4BAC3"/>
+<path d="M54 140 C70 118 120 120 140 150 C128 178 86 190 52 172 Z" fill="#8E959F"/>
+<path d="M74 150 l36 6 M70 164 l38 4" stroke="#1A1A1A" stroke-width="7"/>
+<path d="M114 90 C108 118 110 140 122 154 L152 152 C162 132 168 110 166 90 Z" fill="#9AA1AB"/>
+<path d="M114 106 C112 126 116 142 124 150 L150 148 C158 134 164 120 165 106 C150 116 128 116 114 106 Z" fill="#5E8F7E" stroke="none"/>
+<path d="M118 132 C132 140 150 138 160 128" fill="none" stroke="#8A6BA8" stroke-width="6" stroke-linecap="round"/>
+<path d="M114 112 C126 124 150 122 160 108 L164 120 C152 134 124 136 110 124 Z" fill="#C8102E"/>
+<path d="M126 132 L118 160 L132 156 L136 132 Z" fill="#C8102E"/>
+<circle cx="140" cy="86" r="30" fill="#9AA1AB"/>
+<path d="M166 84 L188 92 L166 98 Z" fill="#3A3F46"/>
+<path d="M164 82 q6 -4 9 2" fill="#F2F0EA" stroke-width="3"/>
+</g>
+<g class="oog">
+<circle cx="150" cy="82" r="9" fill="#E8862A" stroke="#1A1A1A" stroke-width="3"/>
+<circle cx="152" cy="82" r="4" fill="#1A1A1A"/>
+</g>
+<g stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round">
+<path d="M100 62 C104 52 176 52 180 62 C170 70 110 70 100 62 Z" fill="#3A3330"/>
+<path d="M116 60 C116 30 120 22 140 22 C160 22 164 30 164 60 Z" fill="#4A423E"/>
+<path d="M117 50 H163 V58 H117 Z" fill="#C8102E" stroke-width="3"/>
+<rect x="148" y="30" width="22" height="24" rx="2" fill="#FFFFFF" stroke-width="3" transform="rotate(12 159 42)"/>
+</g>
+<text x="159" y="46" font-family="IBM Plex Mono, monospace" font-size="8" font-weight="700" fill="#1A1A1A" text-anchor="middle" transform="rotate(12 159 42)">PERS</text>
+<g stroke="#1A1A1A" stroke-width="6" stroke-linecap="round">
+<path d="M150 170 L178 142" stroke="#6B4A2E" stroke-width="9"/>
+<circle cx="192" cy="126" r="20" fill="#DCE8EE" fill-opacity="0.85"/>
+</g>
+<path d="M136 160 C150 158 160 164 164 172" fill="none" stroke="#1A1A1A" stroke-width="4"/>
+</svg>
