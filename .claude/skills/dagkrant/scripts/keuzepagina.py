@@ -1,36 +1,45 @@
 #!/usr/bin/env python3
-"""Maakt kandidaten/NNN/index.html: de keuzepagina met opties A, B, C en de oplossing van gisteren.
+"""Maakt kandidaten/NNN/index.html: de keuzepagina met alle opties (a, b, c, d, e) en de oplossing van gisteren.
 
 Gebruik: python3 keuzepagina.py kandidaten/NNN edities/VORIGE [aanbevolen-letter]
-Verwacht in kandidaten/NNN/<letter>/: editie.json, 01-cover.jpg, 02-puzzel.jpg, 03-oplossing.jpg,
-caption.txt, oplossing-reactie.txt en optioneel notitie.txt (bron, leeftijd, afweging).
-Publiceer daarna index.html met alle JPEG's (zelfde relatieve paden) als artifact.
+Per optie in kandidaten/NNN/<letter>/: info.json (techniek, plaats, kop, vraag, echt_plaats, nieuws, bron, url)
+of een klassieke editie.json, alle dia's als *.jpg (op naam gesorteerd), caption.txt, oplossing-reactie.txt
+en notitie.txt. Werk daarna het artifact bij met index.html en alle JPEG's op dezelfde relatieve paden.
 """
 import html, json, os, shutil, sys
 
 e = lambda s: html.escape(str(s), quote=True)
 
 
+def lees(*p):
+    f = os.path.join(*p)
+    return open(f, encoding="utf-8").read().strip() if os.path.exists(f) else ""
+
+
+def gegevens(map_, letter):
+    p = os.path.join(map_, letter)
+    if os.path.exists(os.path.join(p, "info.json")):
+        return json.load(open(os.path.join(p, "info.json"), encoding="utf-8"))
+    d = json.load(open(os.path.join(p, "editie.json"), encoding="utf-8"))
+    b = d["bron"]
+    return dict(techniek="Klassiek dossier", plaats=d["plaats"], kop=d["kop"], vraag="Wie was 't, en waar?",
+                echt_plaats=b["echte_plaats"], nieuws=d["intro"], bron=f"{b['medium']}, {b['datum']}", url=b["url"])
+
+
 def optie(map_, letter, aanbevolen):
-    d = json.load(open(os.path.join(map_, letter, "editie.json"), encoding="utf-8"))
-    lees = lambda f: open(os.path.join(map_, letter, f), encoding="utf-8").read().strip() if os.path.exists(os.path.join(map_, letter, f)) else ""
-    o, b = d["oplossing"], d["bron"]
-    imgs = "".join(f'<img src="{letter}/{f}" alt="{e(n)} optie {letter.upper()}" loading="lazy">'
-                   for f, n in (("01-cover.jpg", "Cover"), ("02-puzzel.jpg", "Puzzel"), ("03-oplossing.jpg", "Oplossing")))
-    clues = "".join(f"<li>{e(a)}</li>" for a in d["aanwijzingen"])
-    uitleg = "".join(f"<li>{e(u)}</li>" for u in o["uitleg"])
+    i = gegevens(map_, letter)
+    jpgs = sorted(f for f in os.listdir(os.path.join(map_, letter)) if f.endswith(".jpg"))
+    imgs = "".join(f'<img src="{letter}/{f}" alt="Optie {letter.upper()}, dia {n}" loading="lazy">' for n, f in enumerate(jpgs, 1))
     badge = '<span class="tip">Aanrader</span>' if letter == aanbevolen else ""
+    notitie = lees(map_, letter, "notitie.txt")
     return f"""<section class="optie" id="optie-{letter}">
-<header><span class="letter">{letter.upper()}</span><div><h2>De Krant van {e(d['plaats'])} {badge}</h2>
-<p class="kop">{e(d['kop'])} · {e(len(d['aanwijzingen']))} aanwijzingen</p></div></header>
-<p class="bron">Naar {e(b['medium'])}, {e(b['datum'])} · echte plaats {e(b['echte_plaats'])} · <a href="{e(b['url'])}">bericht</a></p>
-{f'<p class="notitie">{e(lees("notitie.txt"))}</p>' if lees("notitie.txt") else ''}
+<header><span class="letter">{letter.upper()}</span><div><h2>{e(i['techniek'])} {badge}</h2>
+<p class="kop">De Krant van {e(i['plaats'])} · {e(i['kop'])} · {len(jpgs)} dia's</p></div></header>
+<p class="bron">Naar {e(i['bron'])} · echte plaats {e(i['echt_plaats'])} · <a href="{e(i['url'])}">bericht</a></p>
+{f'<p class="notitie">{e(notitie)}</p>' if notitie else ''}
 <div class="rij">{imgs}</div>
-<details><summary>Puzzel en oplossing als tekst</summary>
-<p><b>Intro:</b> {e(d['intro'])}</p><ol>{clues}</ol>
-<p><b>Dader:</b> {e(o['dader'])}, {e(o['plek_zin'])}.</p><ol>{uitleg}</ol></details>
-<h3>Caption</h3><pre>{e(lees('caption.txt'))}</pre>
-<h3>Reactie bij de oplossing (overmorgen)</h3><pre>{e(lees('oplossing-reactie.txt'))}</pre>
+<h3>Caption</h3><pre>{e(lees(map_, letter, 'caption.txt'))}</pre>
+<h3>Reactie met de oplossing</h3><pre>{e(lees(map_, letter, 'oplossing-reactie.txt'))}</pre>
 </section>"""
 
 
@@ -38,17 +47,16 @@ def main():
     map_, vorige = sys.argv[1], sys.argv[2]
     aanbevolen = sys.argv[3].lower() if len(sys.argv) > 3 else ""
     letters = sorted(l for l in os.listdir(map_) if len(l) == 1 and os.path.isdir(os.path.join(map_, l)))
-    eerste = json.load(open(os.path.join(map_, letters[0], "editie.json"), encoding="utf-8"))
     vd = json.load(open(os.path.join(vorige, "editie.json"), encoding="utf-8"))
     os.makedirs(os.path.join(map_, "vorige"), exist_ok=True)
     shutil.copy(os.path.join(vorige, "03-oplossing.jpg"), os.path.join(map_, "vorige", "03-oplossing.jpg"))
-    reactie = open(os.path.join(map_, "oplossing-vorige.txt"), encoding="utf-8").read().strip() if os.path.exists(os.path.join(map_, "oplossing-vorige.txt")) else ""
-    nr = f"{eerste['editie']:03d}"
-    nav = " · ".join(f'<a href="#optie-{l}">Optie {l.upper()}</a>' for l in letters)
+    nr = os.path.basename(os.path.normpath(map_))
+    datum = vd.get("datum_volgende") or ""
+    nav = " · ".join(f'<a href="#optie-{l}">{l.upper()}</a>' for l in letters)
     page = f"""<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kies editie {nr}</title>
-<meta name="claude:search" content="Keuzepagina van de redactie: drie volledig uitgewerkte puzzelposts voor morgen naast elkaar, met cover, puzzel, oplossing, caption en reactietekst, plus de oplossing van de vorige post. Je kiest één optie. Krantenstijl in zwart, crème en rood.">
+<title>Kies de editie van morgen</title>
+<meta name="claude:search" content="Keuzepagina van de redactie: meerdere volledig uitgewerkte puzzelposts voor morgen naast elkaar, elk met een andere speurtechniek, met alle dia's, caption en reactietekst, plus de oplossing van de vorige post. Je kiest één optie. Krantenstijl in zwart, crème en rood.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{{color-scheme:light dark;--bg:light-dark(#efebe3,#171513);--ink:light-dark(#1a1a1a,#f1ece2);--rood:light-dark(#c8102e,#ff5a6e);--lijn:light-dark(#1a1a1a,#d9d2c4);--vak:light-dark(#fff,#24211e)}}
@@ -70,16 +78,15 @@ nav{{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0 24px;font-weight:600}}
 .rij{{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}}
 .rij img{{flex:none;width:min(420px,82vw);height:auto;scroll-snap-align:start;border:1px solid var(--lijn)}}
 pre{{white-space:pre-wrap;background:var(--vak);padding:12px 14px;font:15px/1.5 ui-monospace,Menlo,monospace;overflow-x:auto;margin:0}}
-details{{margin:12px 0}}summary{{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}}
 </style></head><body><main>
-<h1>Kies de editie van {e(eerste['datum'])}</h1>
-<p class="uitleg">Drie opties, volledig uitgewerkt. Zeg in de chat welke letter je kiest; die zet de redactie dan klaar voor de Ochtendpost van 07:30. Swipe per optie langs cover, puzzel en oplossing.</p>
+<h1>Kies editie {e(nr)}</h1>
+<p class="uitleg">{len(letters)} opties, elk met een andere speurtechniek en volledig uitgewerkt. Swipe per optie langs alle dia's. Zeg in de chat welke letter je kiest; die zet de redactie klaar voor de Ochtendpost van 07:30.</p>
 <nav>{nav} · <a href="#vorige">Oplossing van gisteren</a></nav>
 {''.join(optie(map_, l, aanbevolen) for l in letters)}
 <section class="vorige" id="vorige"><h2>Ook morgen 07:30: oplossing editie {vd['editie']:03d} ({e(vd['plaats'])})</h2>
 <p>Als story, plus deze reactie onder de post van gisteren.</p>
 <div class="rij"><img src="vorige/03-oplossing.jpg" alt="Oplossing editie {vd['editie']:03d}"></div>
-<h3>Tekst</h3><pre>{e(reactie)}</pre></section>
+<h3>Tekst</h3><pre>{e(lees(map_, 'oplossing-vorige.txt'))}</pre></section>
 </main></body></html>"""
     open(os.path.join(map_, "index.html"), "w", encoding="utf-8").write(page)
     print("OK:", os.path.join(map_, "index.html"))
