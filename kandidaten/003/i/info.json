@@ -1,0 +1,24 @@
+{
+ "techniek": "Wie woont waar?",
+ "plaats": "Harthaps",
+ "kop": "Hart van de sokkel",
+ "vraag": "In welk huis ligt het hart?",
+ "echt_plaats": "Haps (Brabant)",
+ "nieuws": "Uit een park verdween 's nachts een keramisch vredesbeeld van zijn sokkel. Niet duur, wel dierbaar: het dorp hoopt dat het gewoon terugkomt.",
+ "bron": "Kliknieuws De Maasdriehoek, 15 december 2026",
+ "url": "https://www.kliknieuwsdemaasdriehoek.nl/nieuws/algemeen/260506/kunstwerk-oerend-hart-gestolen-uit-park-haps",
+ "controle": {
+  "antwoord": "4",
+  "aanwijzingen": 6,
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "soorten": [
+   "dingnaast",
+   "dingnaast",
+   "naast",
+   "heeftniet",
+   "links",
+   "dingnaast"
+  ]
+ }
+}

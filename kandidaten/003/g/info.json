@@ -1,0 +1,17 @@
+{
+ "techniek": "Doolhof",
+ "plaats": "Robbenwood",
+ "kop": "Zeeleeuw op de bank",
+ "vraag": "Welke ingang leidt naar de bank?",
+ "echt_plaats": "Brentwood (VS)",
+ "nieuws": "Een zeeleeuw van 150 kilo liep 's nachts over een snelweg, kilometers van het water. Agenten loodsten hem naar een tuin, waar hij op een bank ging liggen.",
+ "bron": "SFGATE, 18 december 2026",
+ "url": "https://www.yahoo.com/news/articles/unbothered-330-pound-sea-lion-022634399.html",
+ "controle": {
+  "antwoord": "B",
+  "weglengte": 57,
+  "uniek": true,
+  "ingangen": 4,
+  "zin": "via ingang B"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "techniek": "Reken mee",
+ "plaats": "Stierborough",
+ "kop": "Stier op de loop",
+ "vraag": "Wat hoort op het vraagteken?",
+ "echt_plaats": "Middleborough (VS)",
+ "nieuws": "Een stier van 450 kilo ontsnapte uit een rodeo-arena en zwierf drie dagen rond. Zijn baas ving hem met een lasso.",
+ "bron": "NBC Boston, 16 december 2026",
+ "url": "https://www.nbcboston.com/news/local/runaway-bull-wrangled-in-rochester-days-after-escape-in-middleborough/4065303/",
+ "controle": {
+  "antwoord": 96,
+  "waarden": [
+   6,
+   5,
+   3
+  ],
+  "naief": [
+   42,
+   126
+  ],
+  "uniek": true,
+  "zin": "1×6 + (3×5) × (2×3) = 96"
+ }
+}

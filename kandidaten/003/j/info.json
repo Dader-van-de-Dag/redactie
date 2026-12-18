@@ -1,0 +1,30 @@
+{
+ "techniek": "Welk stukje past?",
+ "plaats": "Tielt-Slinge",
+ "kop": "Slang in de motor",
+ "vraag": "Welk stukje past in het gat?",
+ "echt_plaats": "Tielt-Winge (België)",
+ "nieuws": "Een garagist vond een korenslang onder de motorkap van een klantenauto. Het dier zocht waarschijnlijk warmte en is opgehaald door een dierenopvang.",
+ "bron": "Leuven Actueel, 16 december 2026",
+ "url": "https://www.leuvenactueel.be/dieren/dieren/58409/korenslang-die-onder-motorkap-van-auto-werd-gevonden-in-tielt-winge-opgehaald-door-animal-rescue-service-qvf3ae",
+ "controle": {
+  "antwoord": "D",
+  "in_gat": 4,
+  "aan_rand": 8,
+  "verschuiving": [
+   0,
+   -46
+  ],
+  "wissel": [
+   "1f6fb",
+   "1f699"
+  ],
+  "uniek": true,
+  "soorten": {
+   "A": "schuif",
+   "B": "spiegel",
+   "C": "wissel",
+   "D": "goed"
+  }
+ }
+}

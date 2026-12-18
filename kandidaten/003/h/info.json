@@ -1,0 +1,21 @@
+{
+ "techniek": "Sudoku",
+ "plaats": "Leesturner",
+ "kop": "Boek 19 jaar te laat",
+ "vraag": "Wat hoort op het vraagteken?",
+ "echt_plaats": "Turner (VS)",
+ "nieuws": "Een lezeres bracht een bibliotheekboek terug dat in 2007 al terug moest. Ze wilde boete betalen, maar die rekent de bibliotheek niet.",
+ "bron": "UPI, 17 december 2026",
+ "url": "https://www.upi.com/Odd_News/2026/12/17/turner-public-library-overdue/9971797529687",
+ "controle": {
+  "antwoord": "F",
+  "vast": 9,
+  "kandidaten_vraag": 5,
+  "uniek": true,
+  "vraag": [
+   5,
+   3
+  ],
+  "symbool": "1f516"
+ }
+}
