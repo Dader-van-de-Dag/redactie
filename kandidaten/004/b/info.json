@@ -1,0 +1,14 @@
+{
+ "techniek": "Schaduwspel",
+ "plaats": "Hertalbergen",
+ "kop": "Kersthert weg",
+ "vraag": "Welke schaduw is van het hert?",
+ "echt_plaats": "Albergen (Overijssel)",
+ "nieuws": "Uit een voortuin verdween een verlicht kersthert van drie meter. Het gezin had hem de naam Henk gegeven. Hij is nog niet terug.",
+ "bron": "RTV Oost, 19 december 2026",
+ "url": "https://www.oost.nl/nieuws/3732782/henk-haalt-de-kerst-niet-kersthert-gestolen-uit-voortuin-in-albergen",
+ "controle": {
+  "antwoord": "B",
+  "uniek": true
+ }
+}

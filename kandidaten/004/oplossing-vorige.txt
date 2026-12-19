@@ -1,0 +1,4 @@
+Ochtendpost zo 20-12: geen oplossing te plaatsen.
+Op za 19-12 is niets geplaatst (editie 003 had geen vinkje), dus er is geen post van gisteren om op te lossen.
+De oplossing van editie 002 (Kerstrop) is al op 19-12 geplaatst.
+Wordt 004 gekozen en geplaatst, dan gaat maandag 21-12 de tekst uit kandidaten/004/<x>/oplossing-reactie.txt als reactie onder die post.

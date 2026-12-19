@@ -1,0 +1,14 @@
+{
+ "techniek": "Echt of nep?",
+ "plaats": "Zondag",
+ "kop": "Echt of verzonnen?",
+ "vraag": "Welke kop heb ik verzonnen?",
+ "echt_plaats": "Brentwood en Middleborough (VS)",
+ "nieuws": "Zeeleeuw van 150 kilo liep over een snelweg en ging liggen op een tuinbank. / Stier van 450 kilo ontsnapte uit een rodeo-arena en zwierf drie dagen rond.",
+ "bron": "SFGATE 18-12 en NBC Boston 16-12-2026",
+ "url": "https://www.yahoo.com/news/articles/unbothered-330-pound-sea-lion-022634399.html",
+ "controle": {
+  "antwoord": "B",
+  "uniek": true
+ }
+}

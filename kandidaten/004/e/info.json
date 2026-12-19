@@ -1,0 +1,30 @@
+{
+ "techniek": "Welk stukje past?",
+ "plaats": "Bronzassen",
+ "kop": "Kunstwerk half weg",
+ "vraag": "Welk stukje past in het gat?",
+ "echt_plaats": "Assen (Drenthe)",
+ "nieuws": "Van een bronzen kunstwerk op een landgoed is het bovenste deel verdwenen. Het onderste deel staat er nog. Waarschijnlijk losgezaagd.",
+ "bron": "Drents Nieuws, 10 december 2026",
+ "url": "https://www.drentsnieuws.nl/112/18360-deel-van-bronzen-kunstwerk-verdwenen-op-landgoed-valkenstijn",
+ "controle": {
+  "antwoord": "C",
+  "in_gat": 3,
+  "aan_rand": 8,
+  "verschuiving": [
+   36,
+   36
+  ],
+  "wissel": [
+   "1f43f",
+   "1f330"
+  ],
+  "uniek": true,
+  "soorten": {
+   "A": "schuif",
+   "B": "spiegel",
+   "C": "goed",
+   "D": "wissel"
+  }
+ }
+}

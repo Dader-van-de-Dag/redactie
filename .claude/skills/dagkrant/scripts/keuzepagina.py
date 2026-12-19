@@ -47,9 +47,14 @@ def main():
     map_, vorige = sys.argv[1], sys.argv[2]
     aanbevolen = sys.argv[3].lower() if len(sys.argv) > 3 else ""
     letters = sorted(l for l in os.listdir(map_) if len(l) == 1 and os.path.isdir(os.path.join(map_, l)))
-    vd = json.load(open(os.path.join(vorige, "editie.json"), encoding="utf-8"))
-    os.makedirs(os.path.join(map_, "vorige"), exist_ok=True)
-    shutil.copy(os.path.join(vorige, "03-oplossing.jpg"), os.path.join(map_, "vorige", "03-oplossing.jpg"))
+    klassiek = os.path.exists(os.path.join(vorige, "editie.json"))
+    if klassiek:
+        vd = json.load(open(os.path.join(vorige, "editie.json"), encoding="utf-8"))
+        os.makedirs(os.path.join(map_, "vorige"), exist_ok=True)
+        shutil.copy(os.path.join(vorige, "03-oplossing.jpg"), os.path.join(map_, "vorige", "03-oplossing.jpg"))
+    else:  # 2.0-editie: de oplossing zit al in de carousel, alleen een reactietekst
+        vi = json.load(open(os.path.join(vorige, "info.json"), encoding="utf-8"))
+        vd = dict(editie=int(os.path.basename(os.path.normpath(vorige))), plaats=vi["plaats"])
     nr = os.path.basename(os.path.normpath(map_))
     datum = vd.get("datum_volgende") or ""
     nav = " · ".join(f'<a href="#optie-{l}">{l.upper()}</a>' for l in letters)
@@ -83,9 +88,8 @@ pre{{white-space:pre-wrap;background:var(--vak);padding:12px 14px;font:15px/1.5 
 <p class="uitleg">{len(letters)} opties, elk met een andere speurtechniek en volledig uitgewerkt. Swipe per optie langs alle dia's. Zeg in de chat welke letter je kiest; die zet de redactie klaar voor de Ochtendpost van 07:30.</p>
 <nav>{nav} · <a href="#vorige">Oplossing van gisteren</a></nav>
 {''.join(optie(map_, l, aanbevolen) for l in letters)}
-<section class="vorige" id="vorige"><h2>Ook morgen 07:30: oplossing editie {vd['editie']:03d} ({e(vd['plaats'])})</h2>
-<p>Als story, plus deze reactie onder de post van gisteren.</p>
-<div class="rij"><img src="vorige/03-oplossing.jpg" alt="Oplossing editie {vd['editie']:03d}"></div>
+<section class="vorige" id="vorige"><h2>Morgen 07:30: oplossing van gisteren (editie {vd['editie']:03d}, {e(vd['plaats'])})</h2>
+{'<p>Als story, plus deze reactie onder de post van gisteren.</p><div class="rij"><img src="vorige/03-oplossing.jpg" alt="Oplossing editie ' + format(vd['editie'], '03d') + '"></div>' if klassiek else ''}
 <h3>Tekst</h3><pre>{e(lees(map_, 'oplossing-vorige.txt'))}</pre></section>
 </main></body></html>"""
     open(os.path.join(map_, "index.html"), "w", encoding="utf-8").write(page)

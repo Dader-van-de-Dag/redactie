@@ -1,0 +1,19 @@
+{
+ "techniek": "Eén is anders",
+ "plaats": "Blaatcott",
+ "kop": "Schaap voortvluchtig",
+ "vraag": "Welk schaap loopt de andere kant op?",
+ "echt_plaats": "Wolcott (VS)",
+ "nieuws": "Een schaap is al sinds 10 november op de vlucht in de bossen rond Wolcott. De politie zegt: nog steeds niet gevonden.",
+ "bron": "Boston Globe, 18 december 2026",
+ "url": "https://www.bostonglobe.com/2026/12/18/metro/runaway-emu-sheep-goats/",
+ "controle": {
+  "aantal": 72,
+  "uniek": true,
+  "plek": [
+   4,
+   5
+  ],
+  "maat_op_telefoon": 35
+ }
+}

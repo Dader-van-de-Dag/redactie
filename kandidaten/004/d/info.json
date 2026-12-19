@@ -1,0 +1,16 @@
+{
+ "techniek": "Wie was het?",
+ "plaats": "Groenhampton",
+ "kop": "Kerstsfeer gestolen",
+ "vraag": "Wie pikte de kerstcadeaus?",
+ "echt_plaats": "Hampton (VS)",
+ "nieuws": "Op de kerstoptocht 'arresteerde' de politie een groen figuur, voor diefstal van cadeaus en kerstsfeer. Een grap van de agenten zelf.",
+ "bron": "Boston.com, 17 december 2026",
+ "url": "https://www.boston.com/off-beat/live/the-off-beat-blog-quirky-new-england-stories-121526/",
+ "controle": {
+  "antwoord": "G",
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "zin": "wel hoed, wel bril, wel strik, geen roos"
+ }
+}
