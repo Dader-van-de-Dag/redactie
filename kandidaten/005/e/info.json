@@ -1,0 +1,24 @@
+{
+ "techniek": "Wie woont waar?",
+ "plaats": "Zaagbeers",
+ "kop": "Kerstboom omgezaagd",
+ "echt_plaats": "Middelbeers (Brabant)",
+ "nieuws": "Op het dorpsplein wordt de kerstboom al zo'n veertig jaar elk jaar omgezaagd, als traditie. Wie zaagt, moet eerst geld aan een goed doel geven. Daarna gaat de boom weer rechtop.",
+ "bron": "Omroep Brabant, 16 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6039042/op-dit-dorpsplein-wordt-de-kerstboom-steeds-weer-omgezaagd-traditie",
+ "vraag": "In welk huis ligt de zaag?",
+ "controle": {
+  "antwoord": "2",
+  "aanwijzingen": 6,
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "soorten": [
+   "links",
+   "dingnaast",
+   "dingnaast",
+   "dingnaast",
+   "heeftniet",
+   "heeftniet"
+  ]
+ }
+}

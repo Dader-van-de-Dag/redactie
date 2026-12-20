@@ -1,0 +1,17 @@
+{
+ "techniek": "Ooggetuige",
+ "plaats": "Santavidence",
+ "kop": "Reuzenkerstman weg",
+ "echt_plaats": "East Providence (VS)",
+ "nieuws": "Bij een restaurant is een opblaaskerstman van bijna vier meter gestolen. De camera zag drie mensen ermee wegrennen. Hij is nog niet terug.",
+ "bron": "Boston 25 News, 15 december 2026",
+ "url": "https://www.boston25news.com/news/local/holiday-heist-12-foot-inflatable-santa-stolen-rhode-island-restaurant/SZRQSTMQ6VH2NDUCRPOPWYQ7ZY/",
+ "vraag": "Wat had de dief op?",
+ "controle": {
+  "antwoord": "A",
+  "vraag": "Wat had de dief op?",
+  "zin": "Een hoge hoed.",
+  "uniek": true,
+  "soort": "hoofd"
+ }
+}

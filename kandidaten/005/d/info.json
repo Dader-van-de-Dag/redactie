@@ -1,0 +1,15 @@
+{
+ "techniek": "Kraak de code",
+ "plaats": "Hoofdrome",
+ "kop": "Beeld weer compleet",
+ "echt_plaats": "Rome (Italië)",
+ "nieuws": "Een Romeins beeldje stond ruim 130 jaar zonder hoofd in een museum. Archeologen vonden het hoofd bij een opgraving, en het past precies.",
+ "bron": "Greek Reporter, 19 december 2026",
+ "url": "https://greekreporter.com/2026/12/19/roman-statue-reunited-missing-head/",
+ "vraag": "Wat kreeg het beeld terug?",
+ "controle": {
+  "antwoord": "HOOFD",
+  "uniek": true,
+  "symbolen": 8
+ }
+}

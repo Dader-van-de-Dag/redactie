@@ -1,0 +1,17 @@
+{
+ "techniek": "Zoek 'm",
+ "plaats": "Vosshattan",
+ "kop": "Vos op de vlucht",
+ "echt_plaats": "Manhattan, New York (VS)",
+ "nieuws": "Midden in Manhattan dook een zeldzame rode vos op. Hij ontweek taxi's en werd later veilig gevangen en overgedragen aan natuurbeheer.",
+ "bron": "ABC7 New York, 14 december 2026",
+ "url": "https://abc7ny.com/story/rare-red-fox-sightings-surprise-upper-west-side-residents/20162440/",
+ "vraag": "Waar verstopt de vos zich?",
+ "controle": {
+  "zichtbaar": 0.43,
+  "aantal": 31,
+  "lokkers": 3,
+  "uniek": true,
+  "maat_op_telefoon": 60
+ }
+}

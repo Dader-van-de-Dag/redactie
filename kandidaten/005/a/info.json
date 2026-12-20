@@ -1,0 +1,17 @@
+{
+ "techniek": "Doolhof",
+ "plaats": "Kapipai",
+ "kop": "Waterzwijn zoek",
+ "echt_plaats": "Pai (Thailand)",
+ "nieuws": "Een ontsnapte capibara was bijna vier dagen zoek, ondanks drones en zoekteams. Toen liep hij 's nachts gewoon zelf naar huis.",
+ "bron": "Khaosod English, 20 december 2026",
+ "url": "https://www.khaosodenglish.com/life/2026/12/20/missing-pai-capybara-walks-home-after-nearly-four-days/",
+ "vraag": "Welke ingang leidt naar huis?",
+ "controle": {
+  "antwoord": "D",
+  "weglengte": 29,
+  "uniek": true,
+  "ingangen": 4,
+  "zin": "via ingang D"
+ }
+}
