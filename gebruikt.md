@@ -4,3 +4,4 @@
 | 001 | 17-12-2026 | Woudrichem | Deurdrichem | Visser Fons | Klassiek dossier |
 | 002 | 18-12-2026 | Lierop | Kerstrop | Postbode Ruud | Klassiek dossier |
 | 003 | 19-12-2026 | Middleborough (VS) | Stierborough | (geen dader: rekenpuzzel) | Reken mee |
+| 004 | 20-12-2026 | Brentwood + Middleborough (VS) | Zondag | (geen dader: echt of nep) | Echt of nep? |
