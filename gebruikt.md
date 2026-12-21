@@ -5,3 +5,4 @@
 | 002 | 18-12-2026 | Lierop | Kerstrop | Postbode Ruud | Klassiek dossier |
 | 003 | 19-12-2026 | Middleborough (VS) | Stierborough | (geen dader: rekenpuzzel) | Reken mee |
 | 004 | 20-12-2026 | Brentwood + Middleborough (VS) | Zondag | (geen dader: echt of nep) | Echt of nep? |
+| 005 | 21-12-2026 | Pai (Thailand) | Kapipai | (geen dader: doolhof) | Doolhof |
