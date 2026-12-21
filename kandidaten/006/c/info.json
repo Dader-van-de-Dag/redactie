@@ -1,0 +1,16 @@
+{
+ "techniek": "Wie was het?",
+ "plaats": "Dennendrum",
+ "kop": "Kerstboom ontvoerd",
+ "echt_plaats": "Dundrum (Noord-Ierland)",
+ "nieuws": "Uit de hoofdstraat verdween 's nachts de kerstboom van het dorp, ruim drie meter hoog. Een dag later lag hij 27 kilometer verderop, flink beschadigd. Het dorp kreeg snel een nieuwe.",
+ "bron": "Euro Weekly News, 17 december 2026",
+ "url": "https://euroweeklynews.com/2026/12/17/real-life-grinch-steals-village-christmas-tree-but-locals-refuse-to-let-thieves-ruin-festive-celebrations/",
+ "vraag": "Wie nam de kerstboom mee?",
+ "controle": {
+  "antwoord": "G",
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "zin": "wel hoed, geen bril, geen strik, wel roos"
+ }
+}

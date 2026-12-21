@@ -1,0 +1,24 @@
+{
+ "techniek": "Reken mee",
+ "plaats": "Plee's Summit",
+ "kop": "Kerstplee",
+ "echt_plaats": "Lee's Summit, Missouri (VS)",
+ "nieuws": "Een achtergelaten bouwplee werd in 2017 versierd met lampjes. Nu is de 'Magic Potty' een kersttraditie: bezoekers doen er blikken eten in een ton voor de voedselbank.",
+ "bron": "UPI, 21 december 2026",
+ "url": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163",
+ "vraag": "Wat hoort op het vraagteken?",
+ "controle": {
+  "antwoord": 68,
+  "waarden": [
+   5,
+   4,
+   3
+  ],
+  "naief": [
+   82,
+   168
+  ],
+  "uniek": true,
+  "zin": "4×5 + (2×4) × (2×3) = 68"
+ }
+}
