@@ -1,0 +1,24 @@
+{
+ "techniek": "Wie woont waar?",
+ "plaats": "Knorflower",
+ "kop": "Varken zoekt baas",
+ "echt_plaats": "Bellflower, Californië (VS)",
+ "nieuws": "Agenten vingen een wit varken dat los door de straten liep. Ze gaven het eten en noemden het Yogurt. Het zit nu in een asiel, want niemand weet van wie het is.",
+ "bron": "MyNewsLA, 20 december 2026",
+ "url": "https://mynewsla.com/crime/2026/12/20/sheriffs-deputies-collar-pig-on-the-loose-in-bellflower-2/",
+ "vraag": "In welk huis zit het varken?",
+ "controle": {
+  "antwoord": "1",
+  "aanwijzingen": 6,
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "soorten": [
+   "dingnaast",
+   "links",
+   "heeftniet",
+   "links",
+   "heeftniet",
+   "dingnaast"
+  ]
+ }
+}

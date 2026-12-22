@@ -1,0 +1,19 @@
+{
+ "techniek": "Eén is anders",
+ "plaats": "Flesseren",
+ "kop": "Nieuws in een fles",
+ "echt_plaats": "Someren (Brabant)",
+ "nieuws": "Een inwoner bouwde een kerstboom van 365 flessen. In elke fles zit een papiertje met het nieuws van één dag uit het jaar.",
+ "bron": "Omroep Brabant, 20 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6039934/van-prachtig-tot-knotsgek-dit-zijn-de-10-opvallendste-kerstbomen",
+ "vraag": "Welk briefje helt verkeerd?",
+ "controle": {
+  "aantal": 77,
+  "uniek": true,
+  "plek": [
+   3,
+   5
+  ],
+  "maat_op_telefoon": 26
+ }
+}

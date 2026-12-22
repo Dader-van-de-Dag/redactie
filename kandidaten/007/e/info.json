@@ -1,0 +1,30 @@
+{
+ "techniek": "Welk stukje past?",
+ "plaats": "Emurray",
+ "kop": "Emoe op de weg",
+ "echt_plaats": "Murray, Kentucky (VS)",
+ "nieuws": "Een emoe rende over straat. Na twintig minuten was het dier gevangen, met een koptelefoonhoes over de kop. De eigenaars hadden nog niets gemist.",
+ "bron": "Murray Ledger & Times, 21 december 2026",
+ "url": "https://www.murrayledger.com/news/loose-emu-captured-after-multi-agency-effort/article_802fb441-db44-44e0-8c6f-203d83621b82.html",
+ "vraag": "Welk stukje past in het gat?",
+ "controle": {
+  "antwoord": "D",
+  "in_gat": 3,
+  "aan_rand": 11,
+  "verschuiving": [
+   -46,
+   0
+  ],
+  "wissel": [
+   "1f333",
+   "1f3e1"
+  ],
+  "uniek": true,
+  "soorten": {
+   "A": "schuif",
+   "B": "wissel",
+   "C": "spiegel",
+   "D": "goed"
+  }
+ }
+}

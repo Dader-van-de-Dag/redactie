@@ -402,9 +402,18 @@ def stukje(seed, opl=False, decor=None, wissel=None, held=None, achter="#E4EEF0"
             dingen.append((hx_, hy_, 110, held, r.random() < .5))
             binnen = [i for i, (x, y, s, c, f) in enumerate(dingen) if gx + 25 < x < gx + G - 25 and gy + 25 < y < gy + G - 25]
             rand = [i for i, (x, y, s, c, f) in enumerate(dingen) if (gx - s / 2 < x < gx + G + s / 2 and gy - s / 2 < y < gy + G + s / 2) and i not in binnen]
-        if len(binnen) < 3 or len(rand) < 4: continue
+        # het verwisselde figuur moet zichtbaar buiten het gat steken, anders past het wisselstukje ook
+        # (.30 breed en .22 hoog: ook smalle bomen en platte auto's steken dan echt uit) en niet bedekt worden
+        def uitsteek(i):
+            x, y, m = dingen[i][:3]
+            if any(((x - a) ** 2 + (y - b) ** 2) ** .5 < (m + n) * .5 for a, b, n, _, _ in dingen[i + 1:]): return 0
+            return max(gx - x + m * .30, x + m * .30 - gx - G, gy - y + m * .22, y + m * .22 - gy - G)
+        steekt = [i for i, (x, y, m, c, f) in enumerate(dingen) if c != held and gx + 6 < x < gx + G - 6 and gy + 6 < y < gy + G - 6 and uitsteek(i) >= 12]
+        if len(binnen) < 3 or len(rand) < 4 or not steekt: continue
         break
-    wissel_i = r.choice([i for i in binnen if dingen[i][3] != held] or binnen)
+    else:
+        raise RuntimeError("geen stukje")
+    wissel_i = r.choice(steekt)
     oud = dingen[wissel_i][3]
     nieuw = wissel or r.choice([c for c in decor if c != oud and c != held and c not in [dingen[i][3] for i in binnen]])
     dx, dy = r.choice([(46, 0), (-46, 0), (0, 46), (0, -46), (36, 36)])

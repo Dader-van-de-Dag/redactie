@@ -1,0 +1,17 @@
+{
+ "techniek": "Zoek 'm",
+ "plaats": "Zevengeiten",
+ "kop": "Geit weer weg",
+ "echt_plaats": "Zevenbergen (Brabant)",
+ "nieuws": "Twee geiten liepen 's avonds langs de provinciale weg. Politie en handhaving brachten ze terug, waarna ze prompt nog een keer ontsnapten. Nu zijn ze weer thuis.",
+ "bron": "Omroep Brabant, 21 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040236/geiten-ontsnappen-twee-keer-en-belanden-langs-de-n389-bij-zevenbergen",
+ "vraag": "Waar verstopt de geit zich?",
+ "controle": {
+  "zichtbaar": 0.34,
+  "aantal": 31,
+  "lokkers": 3,
+  "uniek": true,
+  "maat_op_telefoon": 61
+ }
+}
