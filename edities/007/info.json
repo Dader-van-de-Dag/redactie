@@ -1,0 +1,15 @@
+{
+ "techniek": "Kraak de code",
+ "plaats": "Nottingmiauw",
+ "kop": "Luidste kat ooit",
+ "echt_plaats": "Nottingham (Engeland)",
+ "nieuws": "De dove kat Donut heeft het wereldrecord luidste miauw: 82,7 decibel. Dat is zo hard als een volle kroeg. Toen de jury langskwam, was hij juist stil.",
+ "bron": "Guinness World Records, 18 december 2026",
+ "url": "https://www.guinnessworldrecords.com/news/2026/12/instagram-star-donut-is-officially-the-loudest-cat-in-the-world-after-record-meow",
+ "vraag": "Zo luid als een volle ...?",
+ "controle": {
+  "antwoord": "KROEG",
+  "uniek": true,
+  "symbolen": 8
+ }
+}
