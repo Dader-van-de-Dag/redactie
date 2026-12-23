@@ -7,5 +7,4 @@
 | 004 | 20-12-2026 | Brentwood + Middleborough (VS) | Zondag | (geen dader: echt of nep) | Echt of nep? |
 | 005 | 21-12-2026 | Pai (Thailand) | Kapipai | (geen dader: doolhof) | Doolhof |
 | 006 | 22-12-2026 | Dundrum (Noord-Ierland) | Dennendrum | Vos (verzonnen) | Wie was het? |
-
 | 007 | 23-12-2026 | Nottingham (Engeland) | Nottingmiauw | (geen dader: codepuzzel) | Kraak de code |
