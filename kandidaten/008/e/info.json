@@ -1,0 +1,17 @@
+{
+ "techniek": "Volg de draad",
+ "plaats": "Dolendrecht",
+ "kop": "Elf schapen zoek",
+ "echt_plaats": "Dordrecht",
+ "nieuws": "In de binnenstad zijn elf schapen 'ontsnapt'. Het is een speurspel: je zoekt ze met de camera van je telefoon. Het kan nog tot en met 3 januari.",
+ "bron": "RTV Dordrecht, 11 december 2026",
+ "url": "https://www.rtvdordrecht.nl/nieuws/schapen-zoeken-tijdens-de-dordtse-decemberdagen",
+ "vraag": "Welke draad loopt naar het schaap?",
+ "controle": {
+  "antwoord": "C",
+  "kruisingen": 7,
+  "min_hoek": 19,
+  "uniek": true,
+  "recht_boven": false
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "techniek": "Verschillen",
+ "plaats": "Miaunton",
+ "kop": "Kat uit de boom",
+ "echt_plaats": "Taunton (Engeland)",
+ "nieuws": "Een jonge kat zat meer dan een dag hoog in een boom. Een ladder kon er niet tegenaan, dus kwam de brandweer met een hoogwerker. Hij is weer bij zijn baas.",
+ "bron": "UPI, 23 december 2026",
+ "url": "https://www.upi.com/Odd_News/2026/12/23/devon-and-somerset-taunton-kitten-tree/4271798038062",
+ "vraag": "Zoek de 7 verschillen.",
+ "controle": {
+  "verschillen": 7,
+  "uniek": true,
+  "soorten": {
+   "kat": "weg",
+   "huis2": "wissel",
+   "huis3": "spiegel",
+   "fiets": "spiegel",
+   "vogel": "spiegel",
+   "maan": "spiegel",
+   "ster3": "weg"
+  }
+ }
+}

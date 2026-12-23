@@ -1,0 +1,17 @@
+{
+ "techniek": "Doolhof",
+ "plaats": "Diepson",
+ "kop": "Kalf vindt grot",
+ "echt_plaats": "Dickson County (VS)",
+ "nieuws": "Een kalf zakte weg in een gat in de grond. Een redder klom erachteraan en vond het dier in een kamertje boven een grote grot. Het kalf is weer bij zijn moeder.",
+ "bron": "WSMV, 22 december 2026",
+ "url": "https://www.wsmv.com/2026/12/22/rescue-crews-uncover-underground-cavern-while-rescuing-calf-sinkhole-middle-tennessee/",
+ "vraag": "Welke ingang leidt naar het kalf?",
+ "controle": {
+  "antwoord": "B",
+  "weglengte": 57,
+  "uniek": true,
+  "ingangen": 4,
+  "zin": "via ingang B"
+ }
+}

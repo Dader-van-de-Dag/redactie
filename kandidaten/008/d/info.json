@@ -1,0 +1,16 @@
+{
+ "techniek": "Wie was het?",
+ "plaats": "Kaartlaasga",
+ "kop": "Kaart van wie?",
+ "echt_plaats": "Sint Nicolaasga (Friesland)",
+ "nieuws": "Al zo'n acht jaar krijgen mensen in het dorp een kerstkaart van een stel dat niemand kent. Meestal valt hij rond 24 december op de mat. Wie het zijn, weet nog niemand.",
+ "bron": "De Sint Nykster, 20 december 2026",
+ "url": "https://www.desintnykster.nl/nieuws/7335-geheimzinnige-kerstkaarten-sint-nyk-halen-landelijke-televisie",
+ "vraag": "Wie stuurt de kerstkaarten?",
+ "controle": {
+  "antwoord": "D",
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "zin": "geen hoed, wel bril, wel strik, geen roos"
+ }
+}

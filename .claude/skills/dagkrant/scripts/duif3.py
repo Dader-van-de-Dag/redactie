@@ -6,6 +6,7 @@
   12 Kerstsudoku    6x6 met 6 plaatjes; wat hoort op het vraagteken?
   13 Wie woont waar? vier huizen, beeldaanwijzingen, wie heeft de buit?
   14 Welk stukje past? uitgeknipt stuk uit een drukke plaat; drie stukjes zijn net fout
+  15 Verschillen    twee keer dezelfde plaat met zeven verschillen (eigen scène per zaak)
 
 Elke functie geeft (html, info) en controleert zelf dat er precies één goed antwoord is.
 Gebruik:  python3 duif3.py --test 40
@@ -441,6 +442,37 @@ def stukje(seed, opl=False, decor=None, wissel=None, held=None, achter="#E4EEF0"
     return htmlx, dict(antwoord="ABCD"[goed], in_gat=len(binnen), aan_rand=len(rand), verschuiving=(dx, dy), wissel=(oud, nieuw),
                        uniek=len(binnen) >= 3 and nieuw != oud and (dx, dy) != (0, 0),
                        soorten={"ABCD"[i]: s for i, (s, _) in enumerate(varianten)})
+
+
+# ------------------------------------------------------------------ 15  VERSCHILLEN (zwaar)
+def verschillen(seed, scene, bg, wissel, spiegel=(), vast=None, aantal=7, opl=False, labels=("gisteren", "vandaag")):
+    """Twee keer dezelfde plaat van 984x362 met precies `aantal` verschillen, elk op een ander voorwerp.
+    scene: [(naam, code, x, voet, maat, flip)], achterste eerst. wissel: {naam: andere code}.
+    spiegel: namen die gespiegeld mogen worden (alleen duidelijk scheve tekeningen). vast: {naam: "weg"|"wissel"|"spiegel"}.
+    De rest wordt gekozen uit weg/erbij (= weg in het eerste paneel), wissel en spiegel, zo gelijk mogelijk verdeeld."""
+    r = random.Random(seed)
+    Hh = (SH - 16) // 2
+    wijzig = dict(vast or {})
+    namen = [n for n, *_ in scene if n not in wijzig]
+    soorten = ["wissel", "spiegel", "weg", "erbij"]
+    n = 0
+    while len(wijzig) < aantal:
+        soort = soorten[n % 4]; n += 1
+        kan = [k for k in namen if k not in wijzig and (soort != "wissel" or k in wissel) and (soort != "spiegel" or k in spiegel)]
+        if kan: wijzig[r.choice(kan)] = soort
+    lagen, plekken = ([], []), []
+    for naam, c, x, voet, s, flip in scene:
+        w = wijzig.get(naam)
+        for nr in (0, 1):
+            if (w == "weg" and nr == 1) or (w == "erbij" and nr == 0): continue
+            lagen[nr].append(emo(wissel[naam] if (w == "wissel" and nr == 1) else c, x, voet - s / 2, s, flip=(not flip if (w == "spiegel" and nr == 1) else flip)))
+        if w: plekken.append((x, voet - s / 2, max(34, s * .58)))
+    cirkels = "".join(cirkel(x, y, rr, dik=7) for x, y, rr in plekken) if opl else ""
+    paneel = lambda inhoud, label: f'<div class="paneel" style="height:{Hh}px"><span class="chip">{label}</span>{bg}{inhoud}</div>'
+    # controle: zelfde aantal, elk op een eigen voorwerp, wissel is echt een andere tekening
+    ok = len(wijzig) == aantal and all(wissel[k] != dict((a, b) for a, b, *_ in scene)[k] for k, v in wijzig.items() if v == "wissel")
+    return (f'<div class="tweeluik">{paneel("".join(lagen[0]), labels[0])}{paneel("".join(lagen[1]) + cirkels, labels[1])}</div>',
+            dict(verschillen=len(wijzig), uniek=ok, soorten=wijzig))
 
 
 def test(n):
