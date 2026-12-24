@@ -426,7 +426,8 @@ def stukje(seed, opl=False, decor=None, wissel=None, held=None, achter="#E4EEF0"
     plaat = f'<div class="plaat">{plaat_bg}{laag(dingen)}{gat}</div>'
     S = 196 / G  # stukjes op 196 px
     def stuk(lijst, ox, oy, spiegel=False):
-        t = f"transform:scale({S:.4f}){' scaleX(-1)' if spiegel else ''};transform-origin:{'center' if spiegel else '0 0'};"
+        # spiegelen rond hetzelfde vlak als de andere stukjes, anders verraadt een lege rand het foute stukje
+        t = (f"transform:translateX(196px) scale({-S:.4f},{S:.4f})" if spiegel else f"transform:scale({S:.4f})") + ";transform-origin:0 0;"
         inner = f'<div style="position:absolute;left:0;top:0;width:{G}px;height:{G}px;{t}"><svg class="bg" viewBox="0 0 {G} {G}"><rect width="{G}" height="{G}" fill="{achter}"/></svg>{laag(lijst, ox, oy)}</div>'
         return inner
     gewisseld = [(x, y, s, (nieuw if i == wissel_i else c), f) for i, (x, y, s, c, f) in enumerate(dingen)]

@@ -1,0 +1,17 @@
+{
+ "techniek": "Zoek 'm",
+ "plaats": "Knaagdorst",
+ "kop": "Konijn duikt onder",
+ "echt_plaats": "Dorst (Brabant)",
+ "nieuws": "Konijn Kees is ongeveer 17 jaar en nog altijd fit. Ze viert kerst gewoon weer mee met de familie. Op tafel komt gourmet, en daar zit geen konijn bij.",
+ "bron": "Omroep Brabant, 21 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040131/konijn-van-deze-joep-overleeft-de-kerst-wel-al-17-jaar-op-rij",
+ "vraag": "Waar zit het konijn?",
+ "controle": {
+  "zichtbaar": 0.27,
+  "aantal": 31,
+  "lokkers": 3,
+  "uniek": true,
+  "maat_op_telefoon": 46
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "techniek": "Eén is anders",
+ "plaats": "Gävlemek",
+ "kop": "Zestig bokken",
+ "echt_plaats": "Gävle (Zweden)",
+ "nieuws": "De reuzenbok van stro bestaat zestig jaar. Ruim veertig keer ging hij kapot, meestal door vuur. Op 24 december stond hij nog overeind.",
+ "bron": "Gävleportalen; gavlegoat.com (24-12-2026)",
+ "url": "https://gavleportalen.se/nyheter/gavlebocken",
+ "vraag": "Welke bok mist een lint?",
+ "controle": {
+  "aantal": 60,
+  "plek": [
+   4,
+   4
+  ],
+  "poot": 3,
+  "uniek": true
+ }
+}

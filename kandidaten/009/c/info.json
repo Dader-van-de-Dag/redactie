@@ -1,0 +1,30 @@
+{
+ "techniek": "Schaduwspel",
+ "plaats": "Zonvaraankust",
+ "kop": "Draak op zolder",
+ "echt_plaats": "Sunshine Coast (Australië)",
+ "nieuws": "In een huis in aanbouw lag een enorme varaan op de dakbalken. Een reptielenvanger klom de ladder op en pakte hem bij zijn staart. Hij is weer vrij in de natuur.",
+ "bron": "UPI, 24 december 2026",
+ "url": "https://www.upi.com/Odd_News/2026/12/24/australia-sunshine-coast-snake-catchers-lizard-rafters/1111798114509",
+ "vraag": "Welke schaduw klopt precies?",
+ "controle": {
+  "antwoord": "B",
+  "uniek": true,
+  "soorten": {
+   "A": "spiegel",
+   "B": "goed",
+   "C": "rechterpoot",
+   "D": "binnenpoot",
+   "E": "staartpunt",
+   "F": "linkerpoot"
+  },
+  "hoeken": [
+   180,
+   60,
+   0,
+   300,
+   120,
+   240
+  ]
+ }
+}
