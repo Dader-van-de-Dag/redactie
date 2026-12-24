@@ -1,0 +1,30 @@
+{
+ "techniek": "Welk stukje past?",
+ "plaats": "Pizzamilton",
+ "kop": "Stuk pizza gepikt",
+ "echt_plaats": "Hamilton (Canada)",
+ "nieuws": "Een eekhoorn zat op een tak een hele pizzapunt op te eten. De video ging de wereld over. Of hij de punt kreeg of pikte, weet niemand.",
+ "bron": "UPI, 24 december 2026",
+ "url": "https://www.upi.com/Odd_News/2026/12/24/canada-squirrel-pizza-hamilton-ontario/9091798117721",
+ "vraag": "Welk stukje past in het gat?",
+ "controle": {
+  "antwoord": "D",
+  "in_gat": 3,
+  "aan_rand": 11,
+  "verschuiving": [
+   -46,
+   0
+  ],
+  "wissel": [
+   "1f3e0",
+   "1f355"
+  ],
+  "uniek": true,
+  "soorten": {
+   "A": "schuif",
+   "B": "wissel",
+   "C": "spiegel",
+   "D": "goed"
+  }
+ }
+}
