@@ -1,0 +1,24 @@
+{
+ "techniek": "Reken mee",
+ "plaats": "Zwijntelre",
+ "kop": "Appel voor je varken",
+ "echt_plaats": "Wintelre (Brabant)",
+ "nieuws": "Op een boerderij gooi je via een website een appel naar de varkens. Een machine schiet hem weg en een webcam kijkt mee. In anderhalf uur vlogen er ruim honderd.",
+ "bron": "Omroep Brabant, 22 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040381/via-een-site-appels-gooien-naar-varkens-in-wintelre-kan-het",
+ "vraag": "Wat hoort op het vraagteken?",
+ "controle": {
+  "antwoord": 72,
+  "waarden": [
+   4,
+   5,
+   3
+  ],
+  "naief": [
+   98,
+   132
+  ],
+  "uniek": true,
+  "zin": "3×4 + (2×5) × (2×3) = 72"
+ }
+}

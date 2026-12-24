@@ -8,3 +8,4 @@
 | 005 | 21-12-2026 | Pai (Thailand) | Kapipai | (geen dader: doolhof) | Doolhof |
 | 006 | 22-12-2026 | Dundrum (Noord-Ierland) | Dennendrum | Vos (verzonnen) | Wie was het? |
 | 007 | 23-12-2026 | Nottingham (Engeland) | Nottingmiauw | (geen dader: codepuzzel) | Kraak de code |
+| 008 | 24-12-2026 | Wintelre | Zwijntelre | (geen dader: rekenpuzzel) | Reken mee |
