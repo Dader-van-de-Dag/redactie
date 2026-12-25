@@ -1,0 +1,77 @@
+{
+  "editie": 119,
+  "datum": "proefdruk · 3 dec",
+  "plaats": "Geitrien",
+  "kicker": "Achtervolging te voet",
+  "kop": "Geit op de vlucht",
+  "dossiertitel": "de ontsnapte geit",
+  "intro": "Een geit rende door de straten, met agenten erachteraan. Iemand liet haar ontsnappen. Wie?",
+  "duif_zegt": "Roekoe. Een geit is sneller dan je denkt. Ik weet het, ik zag het.",
+  "plekken": [
+    "Moestuin",
+    "Stal",
+    "Kapsalon"
+  ],
+  "verdachten": [
+    {
+      "naam": "Melkboer Max",
+      "uiterlijk": "pet",
+      "notitie": "Haalt elke ochtend geitenmelk op."
+    },
+    {
+      "naam": "Kapster Kiki",
+      "uiterlijk": "krullen",
+      "notitie": "Knipt alles. Behalve geiten."
+    },
+    {
+      "naam": "Tuinier Tom",
+      "uiterlijk": "kaal",
+      "notitie": "Teelt kool. De geit vindt kool heerlijk."
+    }
+  ],
+  "aanwijzingen": [
+    "Tom stond de hele ochtend tussen zijn kolen.",
+    "In de kapsalon ruikt alles naar haarlak.",
+    "Max rook naar melk. Zeker niet naar haarlak.",
+    "De staldeur hangt open, met een volle melkemmer ervoor."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Tuinier Tom",
+        "Moestuin"
+      ],
+      [
+        "niet",
+        "Melkboer Max",
+        "Kapsalon"
+      ]
+    ],
+    "dader_plek": "Stal"
+  },
+  "oplossing": {
+    "dader": "Melkboer Max",
+    "plek": "Stal",
+    "plek_zin": "bij de stal",
+    "uitleg": [
+      "Tom was in de moestuin (aanwijzing 1).",
+      "Max rook niet naar haarlak, dus hij was niet in de kapsalon (2 en 3). Kiki wel.",
+      "Max was bij de stal, met zijn melkemmer voor de open deur (4). Hij vergat de deur dicht te doen."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Max, deur dicht na het melken."
+  },
+  "bron": {
+    "echte_plaats": "Burien (Washington, VS)",
+    "medium": "UPI",
+    "datum": "3 december 2026",
+    "titel": "Loose goat leads Washington police on foot chase",
+    "url": "https://www.upi.com/Odd_News/2026/12/03/loose-goat-burien-washington/2351796313073"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Geitrien · Editie 119\nEen geit liet agenten een flink stuk rennen.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

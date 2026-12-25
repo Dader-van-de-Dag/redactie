@@ -1,0 +1,77 @@
+{
+  "editie": 129,
+  "datum": "proefdruk · 27 nov",
+  "plaats": "Wolfzerland",
+  "kicker": "Rare hond in het bergdorp",
+  "kop": "Hond of wolf?",
+  "dossiertitel": "de verdachte hond",
+  "intro": "Een 'hond' won de hondenshow van het bergdorp. De jury twijfelt: is het wel een hond? Wie schreef hem in?",
+  "duif_zegt": "Roekoe. Hij huilt naar de maan. Dat doen honden niet zo vaak. Kijk mee.",
+  "plekken": [
+    "Hondenshow",
+    "Kaasmakerij",
+    "Skilift"
+  ],
+  "verdachten": [
+    {
+      "naam": "Kaasmaker Kurt",
+      "uiterlijk": "bakker",
+      "notitie": "Maakt kaas met gaten. Die komen vanzelf, zegt hij."
+    },
+    {
+      "naam": "Skileraar Sophie",
+      "uiterlijk": "muts",
+      "notitie": "Kent iedereen op de berg. Ook de dieren."
+    },
+    {
+      "naam": "Jodelaar Jakob",
+      "uiterlijk": "pet",
+      "notitie": "Jodelt zo hard dat alle honden huilen."
+    }
+  ],
+  "aanwijzingen": [
+    "Kurt stond de hele dag in de kaasmakerij te roeren.",
+    "Bij de skilift moest iedereen een skipas laten zien.",
+    "Jakob had geen skipas. Hij is bang voor hoogtes.",
+    "Bij de show ligt een formulier: ras 'grote hond', geluid 'jodelt mee'."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Kaasmaker Kurt",
+        "Kaasmakerij"
+      ],
+      [
+        "niet",
+        "Jodelaar Jakob",
+        "Skilift"
+      ]
+    ],
+    "dader_plek": "Hondenshow"
+  },
+  "oplossing": {
+    "dader": "Jodelaar Jakob",
+    "plek": "Hondenshow",
+    "plek_zin": "bij de hondenshow",
+    "uitleg": [
+      "Kurt was in de kaasmakerij (aanwijzing 1).",
+      "Jakob had geen skipas, dus hij was niet bij de skilift (2 en 3). Sophie wel.",
+      "Jakob was bij de hondenshow, waar het formulier ligt (4). Zijn 'hond' jodelde zo mooi mee."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Jakob, een wolf is geen hond. Ook niet als hij zingt."
+  },
+  "bron": {
+    "echte_plaats": "Zwitserland",
+    "medium": "VRT NWS",
+    "datum": "27 november 2026",
+    "titel": "Zwitser hield wolf als huisdier: dier stond geregistreerd als hond",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/zwitser-houdt-wolf-als-huisdier/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Wolfzerland · Editie 129\nEen 'hond' in een bergdorp bleek misschien een wolf.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

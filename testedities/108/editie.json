@@ -1,0 +1,77 @@
+{
+  "editie": 108,
+  "datum": "proefdruk · 17 dec",
+  "plaats": "Koekbeke",
+  "kicker": "Snoepauto in de straat",
+  "kop": "Hap uit de auto",
+  "dossiertitel": "de aangevreten peperkoekauto",
+  "intro": "Een auto werd versierd als peperkoekenhuisje. Mensen vroegen of ze mochten bijten. Vannacht deed iemand het.",
+  "duif_zegt": "Roekoe. Ik ruik kruimels. Dan ben ik op mijn best. Kijk mee.",
+  "plekken": [
+    "Garage",
+    "Snoepwinkel",
+    "Bushalte"
+  ],
+  "verdachten": [
+    {
+      "naam": "Garagist Gijs",
+      "uiterlijk": "pet",
+      "notitie": "Vindt dat een auto geen taart is."
+    },
+    {
+      "naam": "Snoepverkoopster Sanne",
+      "uiterlijk": "krullen",
+      "notitie": "Verkoopt dropveters. Proeft graag mee."
+    },
+    {
+      "naam": "Postbode Pim",
+      "uiterlijk": "kaal",
+      "notitie": "Komt elke ochtend langs de auto. Heeft altijd trek."
+    }
+  ],
+  "aanwijzingen": [
+    "Sanne stond de hele ochtend in haar eigen winkel.",
+    "Wie in de garage was, had zwarte olievingers.",
+    "Pims handen waren vanochtend helemaal schoon.",
+    "Bij de bushalte ligt een spoor van peperkoekkruimels."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Snoepverkoopster Sanne",
+        "Snoepwinkel"
+      ],
+      [
+        "niet",
+        "Postbode Pim",
+        "Garage"
+      ]
+    ],
+    "dader_plek": "Bushalte"
+  },
+  "oplossing": {
+    "dader": "Postbode Pim",
+    "plek": "Bushalte",
+    "plek_zin": "bij de bushalte",
+    "uitleg": [
+      "Sanne stond in haar snoepwinkel (aanwijzing 1).",
+      "Pim had schone handen, dus hij was niet in de garage (2 en 3). Gijs wel.",
+      "Pim wachtte bij de bushalte, waar de kruimels liggen (4). Hij nam een hapje van het dak."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Pim, die kruimels neem ik wel mee."
+  },
+  "bron": {
+    "echte_plaats": "Aalbeke (Kortrijk, België)",
+    "medium": "VRT NWS",
+    "datum": "17 december 2026",
+    "titel": "Jef en Jelena uit Aalbeke toveren auto om tot peperkoekenhuisje",
+    "url": "https://vrt.be/vrtnws/nl/2026/12/17/auto-mazda-kortrijk-peperkoeken-huisje-kerstmis-winter"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Koekbeke · Editie 108\nIemand nam een hap uit een peperkoekauto.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

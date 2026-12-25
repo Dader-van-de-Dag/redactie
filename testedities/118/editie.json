@@ -1,0 +1,77 @@
+{
+  "editie": 118,
+  "datum": "proefdruk · 7 dec",
+  "plaats": "Ottermarck",
+  "kicker": "Gevonden voorwerp aan het werk",
+  "kop": "Knuffel in dienst",
+  "dossiertitel": "de werkende knuffelotter",
+  "intro": "Een roze knuffelotter bleef achter op het vliegveld. Nu draagt hij een pasje en werkt hij mee. Wie nam hem aan?",
+  "duif_zegt": "Roekoe. Een knuffel met een baan. Ik werk ook hard. Kijk je mee?",
+  "plekken": [
+    "Bagageband",
+    "Verkeerstoren",
+    "Koffiebar"
+  ],
+  "verdachten": [
+    {
+      "naam": "Sjouwer Bjorn",
+      "uiterlijk": "muts",
+      "notitie": "Tilt elke dag honderd koffers. En één knuffel?"
+    },
+    {
+      "naam": "Verkeersleider Liv",
+      "uiterlijk": "knot",
+      "notitie": "Ziet alles van bovenaf."
+    },
+    {
+      "naam": "Barista Bart",
+      "uiterlijk": "krullen",
+      "notitie": "Schrijft namen op bekers. Ook rare namen."
+    }
+  ],
+  "aanwijzingen": [
+    "Liv zat de hele dienst hoog in de verkeerstoren.",
+    "Wie bij de bagageband stond, droeg oordoppen tegen het lawaai.",
+    "Bart had geen oordoppen in. Hij hoorde elke bestelling.",
+    "Bij de koffiebar ligt een pasje: 'Roosje — stagiair'."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Verkeersleider Liv",
+        "Verkeerstoren"
+      ],
+      [
+        "niet",
+        "Barista Bart",
+        "Bagageband"
+      ]
+    ],
+    "dader_plek": "Koffiebar"
+  },
+  "oplossing": {
+    "dader": "Barista Bart",
+    "plek": "Koffiebar",
+    "plek_zin": "bij de koffiebar",
+    "uitleg": [
+      "Liv zat in de verkeerstoren (aanwijzing 1).",
+      "Bart had geen oordoppen in, dus hij stond niet bij de bagageband (2 en 3). Bjorn wel.",
+      "Bart stond bij zijn koffiebar, waar het pasje ligt (4). Hij gaf de knuffel een baantje tot het baasje komt."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Roosje mag blijven tot ze opgehaald wordt."
+  },
+  "bron": {
+    "echte_plaats": "Bismarck (North Dakota, VS)",
+    "medium": "UPI",
+    "datum": "7 december 2026",
+    "titel": "Lost stuffed animal put to work at North Dakota airport",
+    "url": "https://www.upi.com/Odd_News/2026/12/07/bismark-airport-pinky-stuffed-otter/8611796668374/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Ottermarck · Editie 118\nEen vergeten knuffel kreeg een baan op het vliegveld.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

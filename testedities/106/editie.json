@@ -1,0 +1,77 @@
+{
+  "editie": 106,
+  "datum": "proefdruk · 15 dec",
+  "plaats": "Slangwinge",
+  "kicker": "Verstekeling in de garage",
+  "kop": "Slang onder de kap",
+  "dossiertitel": "de slang onder de motorkap",
+  "intro": "Een garagist opende een motorkap en keek recht in de ogen van een slang. Hoe kwam die daar terecht?",
+  "duif_zegt": "Roekoe. Slangen en duiven. Geen vrienden. Wie zat erachter?",
+  "plekken": [
+    "Dierenwinkel",
+    "Garage",
+    "Wasstraat"
+  ],
+  "verdachten": [
+    {
+      "naam": "Monteur Mo",
+      "uiterlijk": "pet",
+      "notitie": "Vond de slang. Gilde niet. Zegt hij."
+    },
+    {
+      "naam": "Verzorgster Dees",
+      "uiterlijk": "krullen",
+      "notitie": "Werkt in de dierenwinkel. Telt de slangen elke avond."
+    },
+    {
+      "naam": "Taxichauffeur Tijl",
+      "uiterlijk": "kaal",
+      "notitie": "Laat zijn motor graag lekker warm draaien."
+    }
+  ],
+  "aanwijzingen": [
+    "Mo lag de hele middag onder een auto in zijn garage.",
+    "Wie in de wasstraat was, werd kletsnat.",
+    "Tijl was die middag kurkdroog.",
+    "In de dierenwinkel staat een terrarium met het deksel open."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Monteur Mo",
+        "Garage"
+      ],
+      [
+        "niet",
+        "Taxichauffeur Tijl",
+        "Wasstraat"
+      ]
+    ],
+    "dader_plek": "Dierenwinkel"
+  },
+  "oplossing": {
+    "dader": "Taxichauffeur Tijl",
+    "plek": "Dierenwinkel",
+    "plek_zin": "in de dierenwinkel",
+    "uitleg": [
+      "Mo lag in zijn garage (aanwijzing 1).",
+      "Tijl was droog, dus niet in de wasstraat (2 en 3). Dees was daar wel, en Tijl in de dierenwinkel.",
+      "Tijl tilde het deksel op om te kijken (4). De slang kroop zo in zijn warme taxi."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Tijl, kijken mag. Deksel optillen niet."
+  },
+  "bron": {
+    "echte_plaats": "Tielt-Winge (België)",
+    "medium": "VRT NWS",
+    "datum": "15 december 2026",
+    "titel": "Garagist in Tielt-Winge vindt slang onder motorkap van auto",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/slang-gevonden-onder-motorkap-van-auto-in-tielt-winge-eigenaar/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Slangwinge · Editie 106\nEr zat een slang onder de motorkap. Hoe kwam die daar?\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

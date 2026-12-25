@@ -1,0 +1,77 @@
+{
+  "editie": 116,
+  "datum": "proefdruk · 7 dec",
+  "plaats": "Dinoblaine",
+  "kicker": "Oerdier op de vlucht",
+  "kop": "Dino langs de weg",
+  "dossiertitel": "de weggelopen dinosaurus",
+  "intro": "De groene dino van het tankstation was weg. Later stond hij gewoon langs de weg. Wie nam hem mee?",
+  "duif_zegt": "Roekoe. Mijn verre familie. Duiven stammen af van dino's. Help je?",
+  "plekken": [
+    "Douanepost",
+    "Camping",
+    "Museum"
+  ],
+  "verdachten": [
+    {
+      "naam": "Douanier Dirk",
+      "uiterlijk": "pet",
+      "notitie": "Controleert alles wat de grens over wil."
+    },
+    {
+      "naam": "Campingbaas Carla",
+      "uiterlijk": "krullen",
+      "notitie": "Zoekt nog iets groots voor bij de ingang."
+    },
+    {
+      "naam": "Gids Guus",
+      "uiterlijk": "kaal",
+      "notitie": "Geeft rondleidingen langs nep-fossielen."
+    }
+  ],
+  "aanwijzingen": [
+    "Dirk deed de hele dag dienst op zijn eigen post.",
+    "In het museum moet je vilten sloffen aan.",
+    "Carla liep die dag de hele tijd op klompen.",
+    "Bij de ingang van de camping staan dinopootafdrukken in de modder."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Douanier Dirk",
+        "Douanepost"
+      ],
+      [
+        "niet",
+        "Campingbaas Carla",
+        "Museum"
+      ]
+    ],
+    "dader_plek": "Camping"
+  },
+  "oplossing": {
+    "dader": "Campingbaas Carla",
+    "plek": "Camping",
+    "plek_zin": "bij de camping",
+    "uitleg": [
+      "Dirk was op de douanepost (aanwijzing 1).",
+      "Carla liep op klompen, dus ze was niet in het museum (2 en 3). Guus wel.",
+      "Carla was bij de camping, bij de afdrukken (4). De dino paste niet door de poort, dus zette ze hem langs de weg."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Carla, de dino woont bij de pomp."
+  },
+  "bron": {
+    "echte_plaats": "Blaine (Washington, VS)",
+    "medium": "UPI",
+    "datum": "7 december 2026",
+    "titel": "Gas station's stolen dinosaur statue found at side of Wash. road",
+    "url": "https://www.upi.com/Odd_News/2026/12/07/stolen-dinosaur-statue-sinclair-blaine-washington/9161796664579/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Dinoblaine · Editie 116\nDe dino van het tankstation was ineens weg.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}
