@@ -10,3 +10,4 @@
 | 007 | 23-12-2026 | Nottingham (Engeland) | Nottingmiauw | (geen dader: codepuzzel) | Kraak de code |
 | 008 | 24-12-2026 | Wintelre | Zwijntelre | (geen dader: rekenpuzzel) | Reken mee |
 | 009 | 25-12-2026 | Hamilton (Canada) | Pizzamilton | (geen dader: stukjespuzzel) | Welk stukje past? |
+| 010 | 26-12-2026 | Hilvarenbeek | Hapvarenbeek | (geen dader: zoekplaatje) | Verschillen |
