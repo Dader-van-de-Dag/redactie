@@ -7,6 +7,8 @@
   13 Wie woont waar? vier huizen, beeldaanwijzingen, wie heeft de buit?
   14 Welk stukje past? uitgeknipt stuk uit een drukke plaat; drie stukjes zijn net fout
   15 Verschillen    twee keer dezelfde plaat met zeven verschillen (eigen scène per zaak)
+  16 Kubus          welke van zes kubussen vouw je van deze bouwplaat?
+  17 Beeldcode      kraak de code zonder sleutel: haal de letters uit drie plaatjes
 
 Elke functie geeft (html, info) en controleert zelf dat er precies één goed antwoord is.
 Gebruik:  python3 duif3.py --test 40
@@ -476,6 +478,98 @@ def verschillen(seed, scene, bg, wissel, spiegel=(), vast=None, aantal=7, opl=Fa
             dict(verschillen=len(wijzig), uniek=ok, soorten=wijzig))
 
 
+# ------------------------------------------------------------------ 16  KUBUS
+VLAK = [("#E0453A", '<circle cx="50" cy="50" r="24"/>'), ("#3E7CC4", '<path d="M50 20V80M20 50H80" stroke-width="17"/>'),
+        ("#F4C430", '<rect x="27" y="27" width="46" height="46"/>'), ("#3F9E63", '<rect x="28" y="28" width="44" height="44" fill="none" stroke-width="12"/>'),
+        ("#FFFFFF", '<circle cx="50" cy="50" r="21" fill="none" stroke-width="13"/>'),
+        ("#EE8A2F", '<circle cx="31" cy="31" r="10"/><circle cx="69" cy="31" r="10"/><circle cx="31" cy="69" r="10"/><circle cx="69" cy="69" r="10"/>')]
+# bouwplaten (rij, kolom); alleen vormen die niet op het bekende kruis lijken
+PLATEN = [[(0, 0), (0, 1), (1, 1), (1, 2), (2, 2), (2, 3)], [(0, 0), (0, 1), (0, 2), (1, 2), (1, 3), (1, 4)],
+          [(0, 0), (1, 0), (1, 1), (1, 2), (2, 2), (2, 3)], [(0, 1), (1, 0), (1, 1), (1, 2), (2, 2), (2, 3)]]
+
+
+def _vlak(n):
+    """Tekens zijn een kwartslag draaibaar zonder te veranderen: hoe een teken gedraaid staat doet er dus nooit toe."""
+    kleur, teken = VLAK[n]
+    return f'<rect width="100" height="100" fill="{kleur}" stroke="{INK}" stroke-width="5"/><g fill="{INK}" stroke="{INK}" stroke-width="0">{teken}</g>'
+
+
+def _vouw(plaat):
+    """Vouwt de bouwplaat (buitenkant naar je toe) en geeft per vakje de richting waarin dat vlak wijst."""
+    min_ = lambda v: tuple(-x for x in v)
+    stand = {plaat[0]: ((0, 0, 1), (1, 0, 0), (0, -1, 0))}; rij = [plaat[0]]  # normaal, rechts, omlaag
+    while rij:
+        c = rij.pop(); n, r, o = stand[c]
+        for (dy, dx), nieuw in (((0, 1), (r, min_(n), o)), ((0, -1), (min_(r), n, o)), ((1, 0), (o, r, min_(n))), ((-1, 0), (min_(o), r, n))):
+            b = (c[0] + dy, c[1] + dx)
+            if b in plaat and b not in stand: stand[b] = nieuw; rij.append(b)
+    return [stand[c][0] for c in plaat]
+
+
+def kubus(seed, opl=False, held="1f916"):
+    """Eén bouwplaat, zes kubussen (boven, links, rechts zichtbaar). Precies één kan kloppen: drie foute zijn het
+    spiegelbeeld van een echte hoek, twee tonen vlakken die op de kubus tegenover elkaar liggen."""
+    r = random.Random(seed)
+    plaat = r.choice(PLATEN)
+    plaat = [(k, rr) for rr, k in plaat]  # rechtop, past naast de kubussen; kantelen = spiegelen, dus gewoon een andere geldige plaat
+    normaal = _vouw(plaat); assert len(set(normaal)) == 6
+    tekens = r.sample(range(6), 6)  # tekens[i] = vlak op vakje i
+    N = {tekens[i]: normaal[i] for i in range(6)}
+    def det(a, b, c): return a[0] * (b[1] * c[2] - b[2] * c[1]) - a[1] * (b[0] * c[2] - b[2] * c[0]) + a[2] * (b[0] * c[1] - b[1] * c[0])
+    # boven, rechts, links lopen met de klok mee rond de zichtbare hoek
+    soort = {t: ("goed" if (q := det(*(N[x] for x in t))) == -1 else "spiegel" if q == 1 else "tegenover") for t in itertools.permutations(range(6), 3)}
+    def trek(s, n, bezet):
+        uit = []
+        kan = [t for t in soort if soort[t] == s]; r.shuffle(kan)
+        for t in kan:
+            if frozenset(t) not in bezet: uit.append(t); bezet.add(frozenset(t))
+            if len(uit) == n: return uit
+        raise RuntimeError("te weinig hoeken")
+    bezet = set()
+    opties = trek("goed", 1, bezet) + trek("spiegel", 3, bezet) + trek("tegenover", 2, bezet)
+    r.shuffle(opties)
+    goed = [i for i, t in enumerate(opties) if soort[t] == "goed"]
+    zicht = set(opties[goed[0]])
+    mh = max(y for y, _ in plaat) + 1; mw = max(x for _, x in plaat) + 1
+    c = min(100, 300 / mw, 440 / mh)
+    ox, oy = 172 - mw * c / 2, 24
+    net = "".join(f'<g transform="translate({ox + x * c:.1f} {oy + y * c:.1f}) scale({c / 100:.3f})"{" opacity=" + chr(34) + ".3" + chr(34) if opl and tekens[i] not in zicht else ""}>{_vlak(tekens[i])}</g>' for i, (y, x) in enumerate(plaat))
+    if opl:
+        net += "".join(f'<rect x="{ox + x * c:.1f}" y="{oy + y * c:.1f}" width="{c:.1f}" height="{c:.1f}" fill="none" stroke="{ROOD}" stroke-width="10"/>' for i, (y, x) in enumerate(plaat) if tekens[i] in zicht)
+    a, h = 82, 47  # halve breedte en halve hoogte van het bovenvlak
+    kaarten = []
+    for i, (boven, rechts, links) in enumerate(opties):
+        m = lambda n, x0, y0, ux, uy, vx, vy: f'<g transform="matrix({ux / 100} {uy / 100} {vx / 100} {vy / 100} {x0} {y0})">{_vlak(n)}</g>'
+        z = 95
+        k = (m(boven, 100, 14, a, h, -a, h) + m(links, 100 - a, 14 + h, a, h, 0, z) + m(rechts, 100, 14 + 2 * h, a, -h, 0, z))
+        cls = "schim" + ((" goed" if i in goed else " fout") if opl else "")
+        kaarten.append(f'<div class="{cls}" style="width:200px;height:266px"><svg viewBox="0 0 200 216" style="position:absolute;left:0;top:4px;width:100%"><g stroke-linejoin="round">{k}</g></svg><b class="letter">{"ABCDEF"[i]}</b></div>')
+    bg = f'<svg class="bg" viewBox="0 0 {SW} {SH}"><rect width="{SW}" height="{SH}" fill="#CFE1E6"/><rect y="650" width="{SW}" height="90" fill="#9DB9C2" stroke="{INK}" stroke-width="4"/>{net}</svg>'
+    robot = emo(held, 172, 610, 210) if held else ""
+    rooster = f'<div style="position:absolute;right:16px;top:32px;width:628px;display:grid;grid-template-columns:repeat(3,200px);gap:76px 14px">{"".join(kaarten)}</div>'
+    return bg + robot + rooster, dict(antwoord="ABCDEF"[goed[0]], uniek=len(goed) == 1, soorten={"ABCDEF"[i]: soort[t] for i, t in enumerate(opties)})
+
+
+# ------------------------------------------------------------------ 17  KRAAK DE CODE ZONDER SLEUTEL
+def beeldcode(seed, woord="GEDICHT", beelden=(("1f415", "HOND"), ("1f410", "GEIT"), ("1f381", "CADEAU")), kop="Sorry!", sub="erbij zat een",
+              symbolen=("1f384", "2b50", "1f514", "2744", "1f56f", "1f36a", "1f98c", "26c4", "1f9e6", "1f36d", "1f511", "1f9e3"), opl=False):
+    """Kraak de code zonder sleutel: drie plaatjes met hun naam in symbolen. Raad de namen, dan ken je de letters."""
+    r = random.Random(seed)
+    letters = sorted(set("".join(w for _, w in beelden)))
+    sleutel = dict(zip(letters, r.sample(list(symbolen), len(letters))))
+    tegel = lambda c, s: (f'<div style="position:relative;width:{s}px;height:{s}px;background:{PAPIER};border:4px solid {INK};border-radius:12px;flex:none">'
+                          + (f'<b style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Abril;font-weight:400;font-size:{s * .76:.0f}px;color:{ROOD}">{c}</b>' if opl else emo(sleutel[c], s / 2 - 4, s / 2 - 4, s * .72)) + '</div>')
+    rijen = "".join(f'<div style="display:flex;align-items:center;gap:12px;height:112px"><div style="position:relative;width:112px;height:108px;flex:none">{emo(b, 56, 54, 98)}</div><span style="font-family:Abril;font-size:60px;color:{WIT};width:44px">=</span>{"".join(tegel(c, 96) for c in w)}</div>' for b, w in beelden)
+    htmlx = (f'<div style="height:100%;background:#2F5D50;padding:22px 0 0"><div style="width:900px;height:318px;margin:0 auto;background:{WIT};border:6px solid {INK};transform:rotate(-1deg);box-shadow:12px 12px 0 rgba(0,0,0,.28);text-align:center;padding-top:16px">'
+             f'<p class="groet">{e(kop)}</p><p class="van" style="margin:8px 0 14px">{e(sub)}</p><div style="display:flex;gap:9px;justify-content:center">{"".join(tegel(c, 112) for c in woord)}</div></div>'
+             f'<div style="margin:24px 0 0 98px;display:flex;flex-direction:column;gap:6px">{rijen}</div></div>')
+    terug = {v: k for k, v in sleutel.items()}
+    ok = set(woord) <= set(letters) and len(terug) == len(letters) and "".join(terug[sleutel[c]] for c in woord) == woord
+    # elk plaatje is nodig: zonder dat plaatje mis je minstens één letter van het antwoord
+    nodig = all(set(woord) - set("".join(w for j, (_, w) in enumerate(beelden) if j != i)) for i in range(len(beelden)))
+    return htmlx, dict(antwoord=woord, uniek=ok, elk_plaatje_nodig=nodig, symbolen=len(letters))
+
+
 def test(n):
     T = collections.OrderedDict()
     T["Reken mee"] = lambda s: reken(s)[1]
@@ -483,6 +577,8 @@ def test(n):
     T["Kerstsudoku"] = lambda s: sudoku(s)[1]
     T["Wie woont waar?"] = lambda s: wiewoont(s)[1]
     T["Welk stukje?"] = lambda s: stukje(s)[1]
+    T["Kubus"] = lambda s: kubus(s)[1]
+    T["Beeldcode"] = lambda s: beeldcode(s)[1]
     for naam, f in T.items():
         goed, ant = 0, collections.Counter()
         for s in range(1, n + 1):

@@ -1,0 +1,23 @@
+{
+ "techniek": "Verschillen",
+ "plaats": "Hapvarenbeek",
+ "kop": "Boom opgegeten",
+ "echt_plaats": "Hilvarenbeek (Brabant)",
+ "nieuws": "De olifanten van een safaripark kregen op eerste kerstdag een kerstdiner. Op het menu: kerstbomen vol paprika, appel en wortel. Tak voor tak ging alles op.",
+ "bron": "Omroep Brabant, 25 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040958/olifanten-vieren-kerst-met-bijzonder-feestmaal-dit-staat-er-op-het-menu",
+ "vraag": "Zoek de 7 verschillen.",
+ "controle": {
+  "verschillen": 7,
+  "uniek": true,
+  "soorten": {
+   "klein": "spiegel",
+   "wor_b": "spiegel",
+   "maan": "spiegel",
+   "app_b": "wissel",
+   "paprika": "wissel",
+   "ster": "weg",
+   "loof": "wissel"
+  }
+ }
+}

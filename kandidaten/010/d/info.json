@@ -1,0 +1,16 @@
+{
+ "techniek": "Kraak de code",
+ "plaats": "San Koek Obispo",
+ "kop": "Koek terug",
+ "echt_plaats": "San Luis Obispo (VS)",
+ "nieuws": "Uit een brouwerij verdween een peperkoekman van bijna twee meter. Hij kwam terug per post, in twee stukken. Erbij: duizend dollar en een gedicht om sorry te zeggen.",
+ "bron": "Parade, 23 december 2026",
+ "url": "https://parade.com/news/stolen-6-foot-gingerbread-man-returned-with-1000-and-an-apology-poem",
+ "vraag": "Wat zat er bij de koek?",
+ "controle": {
+  "antwoord": "GEDICHT",
+  "uniek": true,
+  "elk_plaatje_nodig": true,
+  "symbolen": 11
+ }
+}

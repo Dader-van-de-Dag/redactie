@@ -1,0 +1,22 @@
+{
+ "techniek": "Kubus",
+ "plaats": "Kubokio",
+ "kop": "Sneller dan een knipoog",
+ "echt_plaats": "Tokio (Japan)",
+ "nieuws": "Een Japanse robot loste een puzzelkubus op in 0,081 seconde. Dat is een wereldrecord. Het oude stond op 0,103 seconde. Knipperen met je ogen duurt langer.",
+ "bron": "Mitsubishi Electric, 1 december 2026",
+ "url": "https://finance.yahoo.com/technology/articles/mitsubishi-electric-reclaims-guinness-world-024100144.html",
+ "vraag": "Welke kubus vouw je hiervan?",
+ "controle": {
+  "antwoord": "E",
+  "uniek": true,
+  "soorten": {
+   "A": "spiegel",
+   "B": "spiegel",
+   "C": "spiegel",
+   "D": "tegenover",
+   "E": "goed",
+   "F": "tegenover"
+  }
+ }
+}

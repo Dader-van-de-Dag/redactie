@@ -1,0 +1,24 @@
+{
+ "techniek": "Wie woont waar?",
+ "plaats": "Kerstkilder",
+ "kop": "Steel de kerstman",
+ "echt_plaats": "Kilder (Gelderland)",
+ "nieuws": "In dit dorp mag je de kerstman stelen. De opblaaspop verhuist 's nachts van tuin naar tuin. Wie hem op nieuwjaarsdag om 9 uur heeft staan, wint een prijs.",
+ "bron": "Omroep Gelderland, 22 december 2026",
+ "url": "https://www.gld.nl/nieuws/8560759/dit-dorp-is-in-de-ban-van-de-gestolen-kerstman",
+ "vraag": "Bij welk huis staat de kerstman?",
+ "controle": {
+  "antwoord": "4",
+  "aanwijzingen": 6,
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "soorten": [
+   "heeftniet",
+   "dingnaast",
+   "dingnaast",
+   "links",
+   "dingnaast",
+   "dingnaast"
+  ]
+ }
+}

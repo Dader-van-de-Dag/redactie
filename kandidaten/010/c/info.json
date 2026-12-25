@@ -1,0 +1,17 @@
+{
+ "techniek": "Volg de draad",
+ "plaats": "Knogden",
+ "kop": "Hert in de knoop",
+ "echt_plaats": "Ogden (VS)",
+ "nieuws": "Een hert zat met zijn gewei vast in een touw aan een boom. Agenten kwamen helpen, maar het hert trok zich zelf los. Het rende twee agenten omver. Die konden erom lachen.",
+ "bron": "KUTV, 24 december 2026",
+ "url": "https://kutv.com/news/local/deer-knocks-over-two-ogden-police-officers-after-freeing-itself-from-rope",
+ "vraag": "Welk touw zit aan het hert vast?",
+ "controle": {
+  "antwoord": "B",
+  "kruisingen": 7,
+  "min_hoek": 18,
+  "uniek": true,
+  "recht_boven": false
+ }
+}
