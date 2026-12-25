@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Maakt kandidaten/NNN/index.html: de keuzepagina met alle opties (a, b, c, d, e) en de oplossing van gisteren.
+"""Maakt kandidaten/NNN/index.html: de keuzepagina met alle versies (a t/m j), het advies en de oplossing van gisteren.
 
 Gebruik: python3 keuzepagina.py kandidaten/NNN edities/VORIGE [aanbevolen-letter]
 Per optie in kandidaten/NNN/<letter>/: info.json (techniek, plaats, kop, vraag, echt_plaats, nieuws, bron, url)
 of een klassieke editie.json, alle dia's als *.jpg (op naam gesorteerd), caption.txt, oplossing-reactie.txt
-en notitie.txt. Werk daarna het artifact bij met index.html en alle JPEG's op dezelfde relatieve paden.
+en notitie.txt. Het advies komt uit kandidaten/NNN/advies.json:
+{"letter": "c", "waarom": "...", "reserve": "f", "scores": {"a": {"nieuws": 4, "puzzel": 3, "beeld": 4, "fris": 5}, ...}} (elk 1 t/m 5).
+Werk daarna het artifact bij met index.html en alle JPEG's op dezelfde relatieve paden.
 """
 import html, json, os, shutil, sys
 
@@ -30,7 +32,7 @@ def optie(map_, letter, aanbevolen):
     i = gegevens(map_, letter)
     jpgs = sorted(f for f in os.listdir(os.path.join(map_, letter)) if f.endswith(".jpg"))
     imgs = "".join(f'<img src="{letter}/{f}" alt="Optie {letter.upper()}, dia {n}" loading="lazy">' for n, f in enumerate(jpgs, 1))
-    badge = '<span class="tip">Aanrader</span>' if letter == aanbevolen else ""
+    badge = '<span class="tip">Advies</span>' if letter == aanbevolen else ""
     notitie = lees(map_, letter, "notitie.txt")
     return f"""<section class="optie" id="optie-{letter}">
 <header><span class="letter">{letter.upper()}</span><div><h2>{e(i['techniek'])} {badge}</h2>
@@ -43,9 +45,25 @@ def optie(map_, letter, aanbevolen):
 </section>"""
 
 
+def overzicht(map_, letters, adv):
+    """Alle versies in één blik: eerste dia, techniek en score, beste eerst."""
+    sc = {k.lower(): v for k, v in adv.get("scores", {}).items()}
+    som = lambda l: sum(sc.get(l, {}).values())
+    volg = sorted(letters, key=lambda l: (l != adv.get("letter", "").lower(), -som(l), l))
+    uit = ""
+    for l in volg:
+        eerste = sorted(f for f in os.listdir(os.path.join(map_, l)) if f.endswith(".jpg"))[0]
+        punten = " · ".join(f"{k} {v}" for k, v in sc.get(l, {}).items())
+        uit += (f'<a class="mini{" beste" if l == adv.get("letter", "").lower() else ""}" href="#optie-{l}"><img src="{l}/{eerste}" alt="Versie {l.upper()}"><b>{l.upper()} · {e(gegevens(map_, l)["techniek"])}</b>'
+                + (f'<span>{som(l)} van {5 * len(sc[l])} punten</span><small>{e(punten)}</small>' if l in sc else "") + '</a>')
+    return f'<div class="overzicht">{uit}</div>'
+
+
 def main():
     map_, vorige = sys.argv[1], sys.argv[2]
     aanbevolen = sys.argv[3].lower() if len(sys.argv) > 3 else ""
+    adv = json.loads(lees(map_, "advies.json") or "{}")
+    aanbevolen = aanbevolen or adv.get("letter", "").lower()
     letters = sorted(l for l in os.listdir(map_) if len(l) == 1 and os.path.isdir(os.path.join(map_, l)))
     klassiek = os.path.exists(os.path.join(vorige, "editie.json"))
     if klassiek:
@@ -61,7 +79,7 @@ def main():
     page = f"""<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kies de editie van morgen</title>
-<meta name="claude:search" content="Keuzepagina van de redactie: meerdere volledig uitgewerkte puzzelposts voor morgen naast elkaar, elk met een andere speurtechniek, met alle dia's, caption en reactietekst, plus de oplossing van de vorige post. Je kiest één optie. Krantenstijl in zwart, crème en rood.">
+<meta name="claude:search" content="Keuzepagina van de redactie: meerdere volledig uitgewerkte puzzelposts voor morgen naast elkaar, elk met een andere puzzelsoort, met een advies, met alle dia's, caption en reactietekst, plus de oplossing van de vorige post. Het advies wordt geplaatst, tenzij er een andere gekozen is. Krantenstijl in zwart, crème en rood.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{{color-scheme:light dark;--bg:light-dark(#efebe3,#171513);--ink:light-dark(#1a1a1a,#f1ece2);--rood:light-dark(#c8102e,#ff5a6e);--lijn:light-dark(#1a1a1a,#d9d2c4);--vak:light-dark(#fff,#24211e)}}
@@ -82,13 +100,19 @@ nav{{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0 24px;font-weight:600}}
 .tip{{font:600 14px "Source Serif 4",serif;background:var(--ink);color:var(--bg);padding:3px 8px;vertical-align:middle}}
 .rij{{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}}
 .rij img{{flex:none;width:min(420px,82vw);height:auto;scroll-snap-align:start;border:1px solid var(--lijn)}}
+.advies{{background:var(--vak);border-left:8px solid var(--rood);padding:14px 18px;margin:18px 0;font-size:18px}}.advies p{{margin:4px 0}}
+.overzicht{{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:18px 0 28px}}
+.mini{{display:flex;flex-direction:column;color:var(--ink);text-decoration:none;font-size:16px;line-height:1.3}}.mini img{{width:100%;height:auto;border:1px solid var(--lijn);margin-bottom:6px}}.mini small{{font-size:14px}}
+.mini.beste img{{outline:5px solid var(--rood)}}.mini:hover b{{text-decoration:underline}}
 pre{{white-space:pre-wrap;background:var(--vak);padding:12px 14px;font:15px/1.5 ui-monospace,Menlo,monospace;overflow-x:auto;margin:0}}
 </style></head><body><main>
 <h1>Kies editie {e(nr)}</h1>
-<p class="uitleg">{len(letters)} opties, elk met een andere speurtechniek en volledig uitgewerkt. Swipe per optie langs alle dia's. Zeg in de chat welke letter je kiest; die zet de redactie klaar voor de Ochtendpost van 07:30.</p>
+<p class="uitleg">{len(letters)} versies, elk met een andere puzzelsoort. Je hoeft niets te doen: het advies gaat om 07:27 live. Liever een andere? Zeg de letter in de chat. Niets plaatsen? Zeg "stop".</p>
+{f'<div class="advies"><h2>Advies: {aanbevolen.upper()}</h2><p>{e(adv["waarom"])}</p>' + (f'<p>Tweede keus: {e(adv["reserve"].upper())}.</p>' if adv.get("reserve") else "") + '</div>' if adv.get("waarom") else ''}
+{overzicht(map_, letters, adv)}
 <nav>{nav} · <a href="#vorige">Oplossing van gisteren</a></nav>
 {''.join(optie(map_, l, aanbevolen) for l in letters)}
-<section class="vorige" id="vorige"><h2>Morgen 07:30: oplossing van gisteren (editie {vd['editie']:03d}, {e(vd['plaats'])})</h2>
+<section class="vorige" id="vorige"><h2>Morgen 07:27: oplossing van gisteren (editie {vd['editie']:03d}, {e(vd['plaats'])})</h2>
 {'<p>Als story, plus deze reactie onder de post van gisteren.</p><div class="rij"><img src="vorige/03-oplossing.jpg" alt="Oplossing editie ' + format(vd['editie'], '03d') + '"></div>' if klassiek else ''}
 <h3>Tekst</h3><pre>{e(lees(map_, 'oplossing-vorige.txt'))}</pre></section>
 </main></body></html>"""
