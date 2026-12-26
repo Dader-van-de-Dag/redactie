@@ -1,0 +1,67 @@
+{
+ "letter": "a",
+ "waarom": "De puzzel is het nieuws: een beamer van honderd jaar oud die met lampen en een spiegel werkt, en jij volgt het licht. Je snapt meteen wat je moet doen, maar twaalf spiegels goed volgen is pittig.",
+ "reserve": "b",
+ "scores": {
+  "a": {
+   "nieuws": 5,
+   "puzzel": 5,
+   "beeld": 4,
+   "fris": 5
+  },
+  "b": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "c": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "d": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 4,
+   "fris": 5
+  },
+  "e": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "f": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "g": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 3,
+   "fris": 5
+  },
+  "h": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 5,
+   "fris": 5
+  },
+  "i": {
+   "nieuws": 3,
+   "puzzel": 5,
+   "beeld": 4,
+   "fris": 5
+  },
+  "j": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  }
+ }
+}

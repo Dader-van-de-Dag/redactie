@@ -1,0 +1,16 @@
+{
+ "techniek": "Kaats de straal",
+ "plaats": "Straalhoven",
+ "kop": "Oma's beamer",
+ "echt_plaats": "Eindhoven (Brabant)",
+ "nieuws": "In een kringloopwinkel staat een beamer van ruim honderd jaar oud. Twee lampen en een spiegel gooien een ansichtkaart op de muur. Zo keek je vroeger thuis plaatjes.",
+ "bron": "Omroep Brabant, 25 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040886/deze-honderd-jaar-oude-beamer-toverde-ansichtkaarten-op-de-muur",
+ "vraag": "Waar komt het licht eruit?",
+ "controle": {
+  "antwoord": "E",
+  "uniek": true,
+  "kaatsen": 12,
+  "zin": "het licht kaatst 12 keer"
+ }
+}

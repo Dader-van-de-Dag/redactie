@@ -1,0 +1,16 @@
+{
+ "techniek": "Gedraaid",
+ "plaats": "Milacao",
+ "kop": "Eén stuk past niet",
+ "echt_plaats": "Milaan (Italië)",
+ "nieuws": "Voor de langste chocoladetrein ooit sneden makers zo'n 5000 stukken met de hand. De trein werd ruim 55 meter lang en kreeg 22 wagons. Het bouwen duurde vier maanden.",
+ "bron": "Guinness World Records, februari en december 2026",
+ "url": "https://www.guinnessworldrecords.com/news/2026/12/best-world-records-of-2026-from-huge-chocolate-sculpture-to-woman-with-the-longest-hair",
+ "vraag": "Welk stuk chocola is een spiegelbeeld?",
+ "controle": {
+  "antwoord": "B",
+  "uniek": true,
+  "cellen": 6,
+  "zin": "de rest is alleen gedraaid"
+ }
+}

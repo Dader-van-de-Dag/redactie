@@ -1,0 +1,16 @@
+{
+ "techniek": "Woordzoeker",
+ "plaats": "Snuffelmalen",
+ "kop": "Koopje kwijt",
+ "echt_plaats": "Rosmalen (Brabant)",
+ "nieuws": "Op tweede kerstdag was het druk op een snuffelmarkt. Iemand kocht een treintje en een koala van vijf euro. Een hond mocht mee in een kinderwagen, zodat niemand op hem trapte.",
+ "bron": "Omroep Brabant, 26 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040996/geen-woonboulevard-maar-de-snuffelmarkt-op-tweede-kerstdag",
+ "vraag": "Welk woord staat er niet in?",
+ "controle": {
+  "antwoord": "F",
+  "woord": "FILM",
+  "uniek": true,
+  "zin": "film staat er niet in"
+ }
+}

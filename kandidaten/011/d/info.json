@@ -1,0 +1,19 @@
+{
+ "techniek": "Rebus",
+ "plaats": "Hopspring",
+ "kop": "Los in de straat",
+ "echt_plaats": "Spring (Texas, VS)",
+ "nieuws": "Agenten zaten 's avonds achter een loslopende kangoeroe aan, dwars door een woonwijk. Zijn baas hing net kerstlampjes op. De kangoeroe kwam ongedeerd thuis.",
+ "bron": "Fox News, 14 december 2026",
+ "url": "https://www.foxnews.com/us/runaway-kangaroo-leads-texas-deputies-late-night-chase-hopping-suburban-neighborhood",
+ "vraag": "Wie liep hier los?",
+ "controle": {
+  "antwoord": "KANGOEROE",
+  "uniek": true,
+  "stukken": [
+   "KAN",
+   "GOE",
+   "ROE"
+  ]
+ }
+}

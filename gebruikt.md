@@ -11,3 +11,4 @@
 | 008 | 24-12-2026 | Wintelre | Zwijntelre | (geen dader: rekenpuzzel) | Reken mee |
 | 009 | 25-12-2026 | Hamilton (Canada) | Pizzamilton | (geen dader: stukjespuzzel) | Welk stukje past? |
 | 010 | 26-12-2026 | Hilvarenbeek | Hapvarenbeek | (geen dader: zoekplaatje) | Verschillen |
+| 011 | 27-12-2026 | Eindhoven | Straalhoven | (geen dader: spiegelpuzzel) | Kaats de straal |

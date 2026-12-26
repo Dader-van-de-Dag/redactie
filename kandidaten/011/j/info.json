@@ -1,0 +1,16 @@
+{
+ "techniek": "Lucifers",
+ "plaats": "Guldhoven",
+ "kop": "Prijs klopt niet",
+ "echt_plaats": "Eindhoven (Brabant)",
+ "nieuws": "Een beamer van ruim honderd jaar oud staat in de kringloopwinkel. Op het oude prijskaartje staat 45 gulden. Nu kost hij weer 45, maar dan in euro's.",
+ "bron": "Omroep Brabant, 25 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040886/deze-honderd-jaar-oude-beamer-toverde-ansichtkaarten-op-de-muur",
+ "vraag": "Verleg 1 lucifer. Maak de som goed.",
+ "controle": {
+  "antwoord": "96-45=51",
+  "som": "56-45=91",
+  "uniek": true,
+  "zin": "96 − 45 = 51"
+ }
+}

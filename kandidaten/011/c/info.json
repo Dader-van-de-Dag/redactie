@@ -1,0 +1,16 @@
+{
+ "techniek": "Spring mee",
+ "plaats": "Springeroe",
+ "kop": "Huppel naar huis",
+ "echt_plaats": "Spring (Texas, VS)",
+ "nieuws": "Een kangoeroe ontsnapte terwijl zijn baas kerstlampjes ophing. Hij hupte 's avonds door de straten, met agenten erachteraan. Hij kwam ongedeerd weer thuis.",
+ "bron": "Fox News, 14 december 2026",
+ "url": "https://www.foxnews.com/us/runaway-kangaroo-leads-texas-deputies-late-night-chase-hopping-suburban-neighborhood",
+ "vraag": "Welke start komt bij het huis?",
+ "controle": {
+  "antwoord": "C",
+  "uniek": true,
+  "sprongen": 9,
+  "zin": "9 sprongen en je bent er"
+ }
+}

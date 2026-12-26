@@ -1,0 +1,17 @@
+{
+ "techniek": "Verstopveld",
+ "plaats": "Muntliempde",
+ "kop": "Schat in de wei",
+ "echt_plaats": "Liempde (Brabant)",
+ "nieuws": "In een weiland zijn tientallen eeuwenoude munten gevonden, allemaal bij elkaar. Een archeoloog noemt het een echte schat. De munten zijn met grond en al meegenomen voor onderzoek.",
+ "bron": "Brabants Centrum, 24 december 2026",
+ "url": "https://www.brabantscentrum.nl/liempde/liempde/64693/leemskuilen-geeft-rijke-muntschat-bloot",
+ "vraag": "Onder welke letter ligt een munt?",
+ "controle": {
+  "antwoord": "A",
+  "uniek": true,
+  "indelingen": 12,
+  "cijfers": 13,
+  "zin": "het ligt onder A"
+ }
+}

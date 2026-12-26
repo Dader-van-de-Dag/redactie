@@ -1,0 +1,22 @@
+{
+ "techniek": "Weegschaal",
+ "plaats": "Chocolaan",
+ "kop": "Trein om op te eten",
+ "echt_plaats": "Milaan (Italië)",
+ "nieuws": "In Milaan stond dit jaar een trein van chocola: ruim 55 meter lang, met 22 wagons. Elke wagon weegt tot 160 kilo. Het is het langste beeld van chocola ooit.",
+ "bron": "Guinness World Records, terugblik december 2026",
+ "url": "https://www.guinnessworldrecords.com/news/2026/12/best-world-records-of-2026-from-huge-chocolate-sculpture-to-woman-with-the-longest-hair",
+ "vraag": "Hoeveel repen houden dit recht?",
+ "controle": {
+  "antwoord": "17",
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "gewichten": [
+   10,
+   7,
+   4,
+   1
+  ],
+  "zin": "17 stuks houden het in balans"
+ }
+}

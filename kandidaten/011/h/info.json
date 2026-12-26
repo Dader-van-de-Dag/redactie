@@ -1,0 +1,16 @@
+{
+ "techniek": "Tel mee",
+ "plaats": "Kwakbush",
+ "kop": "Kwak, af!",
+ "echt_plaats": "Rosebush (Wales)",
+ "nieuws": "Voor tweede kerstdag stond in dit dorp een eendenrace op het programma. Een eend inschrijven kostte één pond. De start was om twee uur bij de brug.",
+ "bron": "Pembrokeshire Herald, 24 december 2026",
+ "url": "https://pembrokeshire-herald.com/160451/rosebush-boxing-day-duck-race-2026/",
+ "vraag": "Hoeveel eenden tel je?",
+ "controle": {
+  "antwoord": "25",
+  "uniek": true,
+  "totaal": 66,
+  "zin": "25 stuks, ik telde twee keer"
+ }
+}

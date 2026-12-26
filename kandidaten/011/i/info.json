@@ -1,0 +1,23 @@
+{
+ "techniek": "Wie liegt?",
+ "plaats": "Balkarspel",
+ "kop": "Kerstbal opgegeten",
+ "echt_plaats": "Bovenkarspel (Noord-Holland)",
+ "nieuws": "Een labrador zag een glazen kerstbal aan voor eten. De dierenarts haalde de scherven eruit en de hond is er weer. Tip: hang glazen ballen hoog in de boom.",
+ "bron": "NH Nieuws, 26 december 2026",
+ "url": "https://www.nhnieuws.nl/nieuws/366885/kerstballen-etende-honden-katten-in-de-kerstboom-waar-op-te-letten-tijdens-kerst",
+ "vraag": "Eén is eerlijk. Wie at de kerstbal?",
+ "controle": {
+  "antwoord": "B",
+  "uniek": true,
+  "eerlijk": "C",
+  "soorten": [
+   "was",
+   "of",
+   "liegt",
+   "of",
+   "wasniet"
+  ],
+  "zin": "alleen C sprak de waarheid"
+ }
+}
