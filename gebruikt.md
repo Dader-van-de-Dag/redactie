@@ -12,3 +12,4 @@
 | 009 | 25-12-2026 | Hamilton (Canada) | Pizzamilton | (geen dader: stukjespuzzel) | Welk stukje past? |
 | 010 | 26-12-2026 | Hilvarenbeek | Hapvarenbeek | (geen dader: zoekplaatje) | Verschillen |
 | 011 | 27-12-2026 | Eindhoven | Straalhoven | (geen dader: spiegelpuzzel) | Kaats de straal |
+| 012 | 28-12-2026 | Leek | Oliebolleek | (geen dader: logicapuzzel) | Wie woont waar? |

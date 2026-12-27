@@ -1,0 +1,24 @@
+{
+ "techniek": "Wie woont waar?",
+ "plaats": "Oliebolleek",
+ "kop": "De beste oliebol",
+ "echt_plaats": "Leek (Groningen)",
+ "nieuws": "Een kraam in Leek bakt de beste oliebol van Groningen. Vandaag, 28 december, hoort Nederland welke van de twaalf provinciewinnaars de landelijke titel krijgt.",
+ "bron": "InfoLeek, 24 december 2026",
+ "url": "https://www.infoleek.nl/116437/2026/12/24/dubbel-feest-voor-oliebollenkraam-dauphin-veeke-in-leek-10-jarig-jubileum-en-provinciale-titel-voor-beste-oliebol/",
+ "vraag": "In welk huis ligt de oliebol?",
+ "controle": {
+  "antwoord": "4",
+  "aanwijzingen": 6,
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "soorten": [
+   "nietnaast",
+   "dingnaast",
+   "dingnaast",
+   "links",
+   "dingnaast",
+   "dingnaast"
+  ]
+ }
+}

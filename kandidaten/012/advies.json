@@ -1,0 +1,67 @@
+{
+ "letter": "a",
+ "waarom": "Morgen, 28 december, hoort Nederland wie de beste oliebol bakt, dus dit nieuws past maar op één dag. De puzzel is kort uit te leggen, maar geen enkele tip verklapt het antwoord.",
+ "reserve": "b",
+ "scores": {
+  "a": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "b": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "c": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 4,
+   "fris": 3
+  },
+  "d": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "e": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 2
+  },
+  "f": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 5,
+   "fris": 5
+  },
+  "g": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "h": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "i": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "j": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  }
+ }
+}

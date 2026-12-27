@@ -1,0 +1,16 @@
+{
+ "techniek": "Beeldcode",
+ "plaats": "Flesbree",
+ "kop": "Fles onder de boom",
+ "echt_plaats": "Maasbree (Limburg)",
+ "nieuws": "Onder de oude Wilhelminaboom uit 1898 zou iets begraven zijn, zei het dorp altijd. Het klopt: tussen de wortels lag een bruine fles. Wat erin zat, is bijna vergaan.",
+ "bron": "Gemeente Peel en Maas, 7 december 2026",
+ "url": "https://www.peelenmaas.nl/nieuws/2026/12/07/het-geheim-onder-de-wilhelminaboom",
+ "vraag": "Waar lag de fles precies?",
+ "controle": {
+  "antwoord": "WORTELS",
+  "uniek": true,
+  "elk_plaatje_nodig": true,
+  "symbolen": 9
+ }
+}
