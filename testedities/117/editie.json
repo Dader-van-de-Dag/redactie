@@ -1,0 +1,77 @@
+{
+  "editie": 117,
+  "datum": "proefdruk · 9 dec",
+  "plaats": "Pakketana",
+  "kicker": "Pakje van de stoep",
+  "kop": "Pakje gepikt",
+  "dossiertitel": "het verdwenen pakketje",
+  "intro": "Een pakketje lag netjes voor de deur. Tien minuten later was het weg. De deurbelcamera zag iets bruins.",
+  "duif_zegt": "Roekoe. Iets bruins? Ik ben grijs. Ik ben het dus niet. Wie wel?",
+  "plekken": [
+    "Struikgewas",
+    "Buurhuis",
+    "Bestelbus"
+  ],
+  "verdachten": [
+    {
+      "naam": "Bezorger Bo",
+      "uiterlijk": "pet",
+      "notitie": "Zette het pakje af. Maakte er zelfs een foto van."
+    },
+    {
+      "naam": "Buurvrouw Bella",
+      "uiterlijk": "knot",
+      "notitie": "Kijkt de hele dag uit het raam. Zegt ze."
+    },
+    {
+      "naam": "Prairiewolf Pip",
+      "uiterlijk": "krullen",
+      "notitie": "Loopt al weken door de wijk. Heeft altijd honger."
+    }
+  ],
+  "aanwijzingen": [
+    "Bo reed al met zijn bestelbus door de volgende straat.",
+    "Wie in het struikgewas zat, had doorns in zijn vacht.",
+    "Bella heeft geen vacht. Alleen een roze badjas.",
+    "In het struikgewas ligt een open doos met hondenkoekjes."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Bezorger Bo",
+        "Bestelbus"
+      ],
+      [
+        "niet",
+        "Buurvrouw Bella",
+        "Struikgewas"
+      ]
+    ],
+    "dader_plek": "Struikgewas"
+  },
+  "oplossing": {
+    "dader": "Prairiewolf Pip",
+    "plek": "Struikgewas",
+    "plek_zin": "in het struikgewas",
+    "uitleg": [
+      "Bo zat in zijn bestelbus (aanwijzing 1).",
+      "Bella heeft geen vacht, dus ze zat niet in het struikgewas (2 en 3). Ze was in haar eigen huis.",
+      "Pip zat in het struikgewas bij de open doos (4). Hij rook de hondenkoekjes door het karton heen."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Pip, die koekjes waren niet voor jou."
+  },
+  "bron": {
+    "echte_plaats": "Santa Ana (Californië, VS)",
+    "medium": "UPI",
+    "datum": "9 december 2026",
+    "titel": "Coyote steals package from in front of California home",
+    "url": "https://www.upi.com/Odd_News/2026/12/09/coyote-steals-package-santa-ana-california/6011796832655"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Pakketana · Editie 117\nEen pakketje verdween van de stoep. De camera zag iets bruins.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

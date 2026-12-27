@@ -1,0 +1,77 @@
+{
+  "editie": 110,
+  "datum": "proefdruk · 2 dec",
+  "plaats": "Elandport",
+  "kicker": "Reuzenbeeld foetsie",
+  "kop": "Eland vermist",
+  "dossiertitel": "de verdwenen eland",
+  "intro": "Een plastic eland van ruim twee meter verdween van het erf van een hovenier. Een camera zag hem in een auto gaan.",
+  "duif_zegt": "Roekoe. Een eland in een auto. Dat past toch niet? Kijk jij mee?",
+  "plekken": [
+    "Kerstmarkt",
+    "Garage",
+    "Skihut"
+  ],
+  "verdachten": [
+    {
+      "naam": "Hutbaas Karel",
+      "uiterlijk": "pet",
+      "notitie": "Kocht net een skihut. Mist nog iets aan de muur."
+    },
+    {
+      "naam": "Glühweinverkoopster Saskia",
+      "uiterlijk": "muts",
+      "notitie": "Staat op de kerstmarkt. Zoekt een blikvanger."
+    },
+    {
+      "naam": "Monteur Melle",
+      "uiterlijk": "kaal",
+      "notitie": "Heeft de enige aanhanger van het dorp."
+    }
+  ],
+  "aanwijzingen": [
+    "Melle sleutelde het hele weekend in zijn eigen garage.",
+    "Op de kerstmarkt droeg iedereen een kerstmuts.",
+    "Karel had geen kerstmuts op, alleen zijn vaste pet.",
+    "Uit het raam van de skihut steekt een groot gewei."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Monteur Melle",
+        "Garage"
+      ],
+      [
+        "niet",
+        "Hutbaas Karel",
+        "Kerstmarkt"
+      ]
+    ],
+    "dader_plek": "Skihut"
+  },
+  "oplossing": {
+    "dader": "Hutbaas Karel",
+    "plek": "Skihut",
+    "plek_zin": "bij de skihut",
+    "uitleg": [
+      "Melle was in zijn garage (aanwijzing 1).",
+      "Karel had geen kerstmuts op, dus hij was niet op de kerstmarkt (2 en 3). Saskia wel.",
+      "Karel was bij zijn skihut, waar het gewei uit het raam steekt (4). Hij wilde een eland aan de muur."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Karel, de eland wil naar huis."
+  },
+  "bron": {
+    "echte_plaats": "Northport (Michigan, VS)",
+    "medium": "ClickOnDetroit",
+    "datum": "2 december 2026",
+    "titel": "Missing moose statue found safe after theft from Michigan business",
+    "url": "https://www.clickondetroit.com/news/local/2026/12/02/missing-moose-statue-found-safe-after-theft-from-michigan-business/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": true
+  },
+  "caption": "De Krant van Elandport · Editie 110\nEen eland van twee meter verdween. Plastic, maar toch.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

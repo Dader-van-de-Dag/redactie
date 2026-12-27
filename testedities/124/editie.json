@@ -1,0 +1,77 @@
+{
+  "editie": 124,
+  "datum": "proefdruk · 15 dec",
+  "plaats": "Loopondon",
+  "kicker": "Marathon tussen de kasten",
+  "kop": "42 km door de winkel",
+  "dossiertitel": "de afgesneden route",
+  "intro": "Hardlopers renden een marathon dwars door een woonwinkel. Eén loper was veel te snel binnen. Wie sneed af?",
+  "duif_zegt": "Roekoe. 42 kilometer tussen de kasten. Ik vlieg liever. Wie smokkelde?",
+  "plekken": [
+    "Keukens",
+    "Slaapkamers",
+    "Restaurant"
+  ],
+  "verdachten": [
+    {
+      "naam": "Loper Lars",
+      "uiterlijk": "pet",
+      "notitie": "Loopt al jaren marathons. Nooit zo snel als nu."
+    },
+    {
+      "naam": "Loopster Lotte",
+      "uiterlijk": "knot",
+      "notitie": "Deed mee voor de gehaktballen, niet voor de tijd."
+    },
+    {
+      "naam": "Loper Lev",
+      "uiterlijk": "krullen",
+      "notitie": "Raakte elke ronde de weg kwijt."
+    }
+  ],
+  "aanwijzingen": [
+    "Lotte zat al na tien kilometer in het restaurant.",
+    "Tussen de slaapkamers raak je makkelijk de weg kwijt.",
+    "Lars had een plattegrond bij zich en raakte nooit de weg kwijt.",
+    "Bij de keukens staat een deurtje open: een kortere weg naar de finish."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Loopster Lotte",
+        "Restaurant"
+      ],
+      [
+        "niet",
+        "Loper Lars",
+        "Slaapkamers"
+      ]
+    ],
+    "dader_plek": "Keukens"
+  },
+  "oplossing": {
+    "dader": "Loper Lars",
+    "plek": "Keukens",
+    "plek_zin": "bij de keukens",
+    "uitleg": [
+      "Lotte zat in het restaurant (aanwijzing 1).",
+      "Lars raakte nooit de weg kwijt, dus hij was niet bij de slaapkamers (2 en 3). Lev wel.",
+      "Lars was bij de keukens, waar de kortere weg begint (4). Daarom was hij zo snel."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Lars, nog één rondje. Het hele rondje."
+  },
+  "bron": {
+    "echte_plaats": "Londen (Engeland)",
+    "medium": "UPI",
+    "datum": "15 december 2026",
+    "titel": "First-ever Ikea Marathon held inside London store",
+    "url": "https://www.upi.com/Odd_News/2026/12/15/ikea-marathon-london/2751797342235/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Loopondon · Editie 124\nEr werd een marathon gelopen in een woonwinkel.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

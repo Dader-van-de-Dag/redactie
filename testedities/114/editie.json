@@ -1,0 +1,77 @@
+{
+  "editie": 114,
+  "datum": "proefdruk · 9 dec",
+  "plaats": "Rendinnen",
+  "kicker": "Kerstverlichting gekaapt",
+  "kop": "Rendier ontvoerd",
+  "dossiertitel": "het lichtgevende rendier",
+  "intro": "Rond middernacht verdween een lichtgevend rendier uit een voortuin. De stroomdraad was doorgeknipt.",
+  "duif_zegt": "Roekoe. Een rendier zonder slee. Dat vliegt niet ver. Wie was het?",
+  "plekken": [
+    "Snackbar",
+    "Fietsenmaker",
+    "Boomverkoop"
+  ],
+  "verdachten": [
+    {
+      "naam": "Snackbaas Sjef",
+      "uiterlijk": "bakker",
+      "notitie": "Bakt frikandellen. Bezorgt ze op een bakfiets."
+    },
+    {
+      "naam": "Fietsenmaakster Fien",
+      "uiterlijk": "knot",
+      "notitie": "Heeft altijd een kniptang bij zich."
+    },
+    {
+      "naam": "Boomverkoper Boris",
+      "uiterlijk": "muts",
+      "notitie": "Verkoopt kerstbomen. Zoekt een blikvanger."
+    }
+  ],
+  "aanwijzingen": [
+    "Boris stond tot sluitingstijd bij zijn bomen.",
+    "Wie bij de fietsenmaker was, had zwarte vingers van kettingvet.",
+    "Fien had die avond verse nagellak op. Spik en span.",
+    "Bij de fietsenmaker staat een rendier op een bakfiets."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Boomverkoper Boris",
+        "Boomverkoop"
+      ],
+      [
+        "niet",
+        "Fietsenmaakster Fien",
+        "Fietsenmaker"
+      ]
+    ],
+    "dader_plek": "Fietsenmaker"
+  },
+  "oplossing": {
+    "dader": "Snackbaas Sjef",
+    "plek": "Fietsenmaker",
+    "plek_zin": "bij de fietsenmaker",
+    "uitleg": [
+      "Boris was bij de boomverkoop (aanwijzing 1).",
+      "Fien had schone nagels, dus ze was niet bij de fietsenmaker (2 en 3). Zij was in de snackbar.",
+      "Dan was Sjef bij de fietsenmaker, waar het rendier op zijn bakfiets staat (4). Hij wilde een rendier voorop."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Sjef, zet hem terug. Frikandellen bezorgen gaat ook zo."
+  },
+  "bron": {
+    "echte_plaats": "Schinnen (Limburg)",
+    "medium": "ZO-nws",
+    "datum": "9 december 2026",
+    "titel": "Verlicht rendier uit voortuin gestolen in Schinnen",
+    "url": "https://zo-nws.nl/verlicht-rendier-uit-voortuin-gestolen-schinnen"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": true
+  },
+  "caption": "De Krant van Rendinnen · Editie 114\nEen lichtgevend rendier verdween om middernacht.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

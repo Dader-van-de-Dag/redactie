@@ -1,0 +1,77 @@
+{
+  "editie": 125,
+  "datum": "proefdruk · 8 dec",
+  "plaats": "Suikalia",
+  "kicker": "Zoete verzameling",
+  "kop": "Suikerzakje zoek",
+  "dossiertitel": "het zoekgeraakte suikerzakje",
+  "intro": "Een verzamelaar telde ruim 24.000 suikerzakjes, goed voor een wereldrecord. Maar zijn mooiste zakje is weg.",
+  "duif_zegt": "Roekoe. Suiker. Mijn collega's op het plein zijn er gek op. Help je?",
+  "plekken": [
+    "Espressobar",
+    "IJssalon",
+    "Piazza"
+  ],
+  "verdachten": [
+    {
+      "naam": "Barista Bianca",
+      "uiterlijk": "krullen",
+      "notitie": "Zet 300 espresso's per dag. Zonder suiker."
+    },
+    {
+      "naam": "IJsmaker Ivo",
+      "uiterlijk": "bakker",
+      "notitie": "Maakt ijs. Heeft altijd te weinig suiker."
+    },
+    {
+      "naam": "Fotograaf Flavio",
+      "uiterlijk": "pet",
+      "notitie": "Fotografeert alles. Ook suikerzakjes."
+    }
+  ],
+  "aanwijzingen": [
+    "Bianca stond de hele ochtend achter haar espressomachine.",
+    "Op de piazza scheen de zon fel. Wie daar was, verbrandde.",
+    "Flavio was 's avonds nog wit als een doek.",
+    "Op de piazza zitten de duiven rond een leeg suikerzakje."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Barista Bianca",
+        "Espressobar"
+      ],
+      [
+        "niet",
+        "Fotograaf Flavio",
+        "Piazza"
+      ]
+    ],
+    "dader_plek": "Piazza"
+  },
+  "oplossing": {
+    "dader": "IJsmaker Ivo",
+    "plek": "Piazza",
+    "plek_zin": "op de piazza",
+    "uitleg": [
+      "Bianca stond in de espressobar (aanwijzing 1).",
+      "Flavio was niet verbrand, dus hij was niet op de piazza (2 en 3). Hij was in de ijssalon.",
+      "Dan was Ivo op de piazza (4). Hij scheurde het zakje open voor zijn ijs. De duiven deden de rest."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Mijn collega's zeggen sorry. Met hun mond vol."
+  },
+  "bron": {
+    "echte_plaats": "Italië",
+    "medium": "UPI",
+    "datum": "8 december 2026",
+    "titel": "Italian man amasses collection of 24,776 sugar packets",
+    "url": "https://www.upi.com/Odd_News/2026/12/08/italy-guinness-world-records-sugar-packets/5941796749756/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Suikalia · Editie 125\nUit een recordverzameling suikerzakjes is het mooiste weg.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

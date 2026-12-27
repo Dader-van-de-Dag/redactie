@@ -1,0 +1,77 @@
+{
+  "editie": 107,
+  "datum": "proefdruk · 10 dec",
+  "plaats": "Bekerussel",
+  "kicker": "Statiegeld op de kerstmarkt",
+  "kop": "556 bekers",
+  "dossiertitel": "de berg bekers",
+  "intro": "Iemand wilde 556 kerstmarktbekers inleveren voor statiegeld. Een hele berg. Wie spaarde ze bij elkaar?",
+  "duif_zegt": "Roekoe. 556 bekers. Ik kan maar tot tien tellen. Help je?",
+  "plekken": [
+    "Wafelkraam",
+    "IJsbaan",
+    "Afwas"
+  ],
+  "verdachten": [
+    {
+      "naam": "Wafelbakker Wout",
+      "uiterlijk": "bakker",
+      "notitie": "Bakt wafels tot middernacht. Alles plakt."
+    },
+    {
+      "naam": "Schaatsjuf Sara",
+      "uiterlijk": "muts",
+      "notitie": "Draait rondjes op de ijsbaan. Telt ze ook."
+    },
+    {
+      "naam": "Afwasser Ali",
+      "uiterlijk": "krullen",
+      "notitie": "Spoelt elke avond honderden bekers."
+    }
+  ],
+  "aanwijzingen": [
+    "Ali stond de hele avond tot zijn ellebogen in het sop.",
+    "Op de ijsbaan droeg iedereen schaatsen.",
+    "Wout heeft nooit leren schaatsen.",
+    "Onder de bank naast de ijsbaan staan torens van lege bekers."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Afwasser Ali",
+        "Afwas"
+      ],
+      [
+        "niet",
+        "Wafelbakker Wout",
+        "IJsbaan"
+      ]
+    ],
+    "dader_plek": "IJsbaan"
+  },
+  "oplossing": {
+    "dader": "Schaatsjuf Sara",
+    "plek": "IJsbaan",
+    "plek_zin": "bij de ijsbaan",
+    "uitleg": [
+      "Ali stond bij de afwas (aanwijzing 1).",
+      "Wout kan niet schaatsen, dus hij was niet op de ijsbaan (2 en 3). Hij stond bij zijn wafelkraam.",
+      "Sara was op de ijsbaan, waar de bekertorens staan (4). Ze raapte tussen de lessen door elke beker op."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Sara, sparen is mooi. Maar niet andermans bekers."
+  },
+  "bron": {
+    "echte_plaats": "Brussel (België)",
+    "medium": "VRT NWS",
+    "datum": "10 december 2026",
+    "titel": "Politie betrapt groep op Brusselse kerstmarkt met 556 herbruikbare bekers",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/politie-betrapt-groep-die-556-bekers-van-winterpret-wil-inruilen/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Bekerussel · Editie 107\nIemand had wel héél veel kerstmarktbekers verzameld.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

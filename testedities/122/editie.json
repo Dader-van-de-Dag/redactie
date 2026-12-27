@@ -1,0 +1,77 @@
+{
+  "editie": 122,
+  "datum": "proefdruk · 16 dec",
+  "plaats": "Lichtaska",
+  "kicker": "Gevecht in de voortuin",
+  "kop": "Eland vol lampjes",
+  "dossiertitel": "de verlichte eland",
+  "intro": "Twee elanden vochten in een voortuin. Daarna liep er één weg met een slinger kerstlampjes om zijn gewei.",
+  "duif_zegt": "Roekoe. Mooi verlicht, die eland. Maar wie hing die lampjes zo laag?",
+  "plekken": [
+    "Tuincentrum",
+    "IJshal",
+    "Hondenslee"
+  ],
+  "verdachten": [
+    {
+      "naam": "Sledeman Sven",
+      "uiterlijk": "muts",
+      "notitie": "Rijdt met twaalf honden. Hangt graag lampjes op."
+    },
+    {
+      "naam": "Verkoopster Tineke",
+      "uiterlijk": "knot",
+      "notitie": "Verkocht deze week 400 meter lampjes."
+    },
+    {
+      "naam": "Buurman Henk",
+      "uiterlijk": "krullen",
+      "notitie": "Laat zijn honden uit bij de sleeën."
+    }
+  ],
+  "aanwijzingen": [
+    "Tineke stond de hele dag achter de kassa van het tuincentrum.",
+    "Wie bij de hondenslee was, zat onder de hondenharen.",
+    "Sven had een nieuwe zwarte jas aan. Geen haartje te zien.",
+    "Bij de IJshal hangt een lege haak, waar gisteren nog een slinger hing."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Verkoopster Tineke",
+        "Tuincentrum"
+      ],
+      [
+        "niet",
+        "Sledeman Sven",
+        "Hondenslee"
+      ]
+    ],
+    "dader_plek": "IJshal"
+  },
+  "oplossing": {
+    "dader": "Sledeman Sven",
+    "plek": "IJshal",
+    "plek_zin": "bij de IJshal",
+    "uitleg": [
+      "Tineke stond in het tuincentrum (aanwijzing 1).",
+      "Sven had geen hondenharen op zijn jas, dus hij was niet bij de slee (2 en 3). Henk wel.",
+      "Sven was bij de IJshal (4). Hij hing de slinger daar veel te laag, en de eland liep er dwars doorheen."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Sven, lampjes hoger. Elanden zijn lang."
+  },
+  "bron": {
+    "echte_plaats": "Alaska (VS)",
+    "medium": "UPI",
+    "datum": "16 december 2026",
+    "titel": "Moose fight interrupted by Christmas light entanglement",
+    "url": "https://www.upi.com/Odd_News/2026/12/16/alaska-moose-fight-christmas-lights/2951797442465"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Lichtaska · Editie 122\nEen eland liep weg met kerstlampjes om zijn gewei.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

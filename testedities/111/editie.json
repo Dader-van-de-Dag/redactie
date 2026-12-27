@@ -1,0 +1,77 @@
+{
+  "editie": 111,
+  "datum": "proefdruk · 14 dec",
+  "plaats": "Santavidence",
+  "kicker": "Kerstman verdwenen",
+  "kop": "Reuzenkerstman weg",
+  "dossiertitel": "de opblaaskerstman",
+  "intro": "Een opblaaskerstman van bijna vier meter verdween bij een restaurant. De eigenaar wil hem alleen terug.",
+  "duif_zegt": "Roekoe. Vier meter kerstman. Die verstop je niet zomaar. Wie was het?",
+  "plekken": [
+    "Pompstation",
+    "Wasserette",
+    "Feestzaal"
+  ],
+  "verdachten": [
+    {
+      "naam": "Pompbediende Paul",
+      "uiterlijk": "pet",
+      "notitie": "Heeft de enige luchtpomp van de straat."
+    },
+    {
+      "naam": "Wasvrouw Wendy",
+      "uiterlijk": "krullen",
+      "notitie": "Vouwt alles wat groot en zacht is."
+    },
+    {
+      "naam": "Feestregelaar Frits",
+      "uiterlijk": "kaal",
+      "notitie": "Geeft vanavond een kerstfeest. Mist nog een stunt."
+    }
+  ],
+  "aanwijzingen": [
+    "Frits hing de hele avond slingers op in de feestzaal.",
+    "Wie bij het pompstation was, rook naar benzine.",
+    "Wendy rook die avond alleen naar wasverzachter.",
+    "In de wasserette draait een enorme rode jas in de grootste trommel."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Feestregelaar Frits",
+        "Feestzaal"
+      ],
+      [
+        "niet",
+        "Wasvrouw Wendy",
+        "Pompstation"
+      ]
+    ],
+    "dader_plek": "Wasserette"
+  },
+  "oplossing": {
+    "dader": "Wasvrouw Wendy",
+    "plek": "Wasserette",
+    "plek_zin": "in de wasserette",
+    "uitleg": [
+      "Frits was in de feestzaal (aanwijzing 1).",
+      "Wendy rook niet naar benzine, dus ze was niet bij het pompstation (2 en 3). Paul wel.",
+      "Wendy was in de wasserette, waar de rode jas ronddraait (4). Ze vond de kerstman te vies voor kerst."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Wendy, hij is schoon. Nu terug."
+  },
+  "bron": {
+    "echte_plaats": "East Providence (Rhode Island, VS)",
+    "medium": "NBC 10 / turnto10",
+    "datum": "14 december 2026",
+    "titel": "Inflatable Santa decoration stolen from East Providence restaurant",
+    "url": "https://turnto10.com/news/local/inflatable-santa-decoration-stolen-from-east-providence-restaurant-12-foot-santa-claus-caught-on-camera-dec-14-2026"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": true
+  },
+  "caption": "De Krant van Santavidence · Editie 111\nEen opblaaskerstman van vier meter is weg.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

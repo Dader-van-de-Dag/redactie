@@ -1,0 +1,77 @@
+{
+  "editie": 113,
+  "datum": "proefdruk · 11 dec",
+  "plaats": "Kaartsga",
+  "kicker": "Raadsel op de deurmat",
+  "kop": "Wie stuurt die kaart?",
+  "dossiertitel": "de mysterieuze kerstkaart",
+  "intro": "Al jaren krijgt het dorp kerstkaarten van een stel dat niemand kent. Elk jaar uit een andere stad gepost.",
+  "duif_zegt": "Roekoe. Ik ben postduif. Dit is dus mijn zaak. Kijk je mee?",
+  "plekken": [
+    "Postkantoor",
+    "Drukkerij",
+    "Station"
+  ],
+  "verdachten": [
+    {
+      "naam": "Postbode Pieter",
+      "uiterlijk": "pet",
+      "notitie": "Bezorgt de kaarten. Zegt dat hij ze nooit leest."
+    },
+    {
+      "naam": "Drukker Dina",
+      "uiterlijk": "knot",
+      "notitie": "Drukt kerstkaarten. Heel veel kerstkaarten."
+    },
+    {
+      "naam": "Conducteur Cor",
+      "uiterlijk": "kaal",
+      "notitie": "Reist elke dag het hele land door."
+    }
+  ],
+  "aanwijzingen": [
+    "Cor stond gisteren de hele dag op het perron.",
+    "In de drukkerij ruikt alles naar inkt.",
+    "Pieter rook naar dennen. Niet naar inkt.",
+    "Op het postkantoor ligt een stapel kaarten, klaar voor heel Nederland."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Conducteur Cor",
+        "Station"
+      ],
+      [
+        "niet",
+        "Postbode Pieter",
+        "Drukkerij"
+      ]
+    ],
+    "dader_plek": "Postkantoor"
+  },
+  "oplossing": {
+    "dader": "Postbode Pieter",
+    "plek": "Postkantoor",
+    "plek_zin": "op het postkantoor",
+    "uitleg": [
+      "Cor was op het station (aanwijzing 1).",
+      "Pieter rook niet naar inkt, dus hij was niet in de drukkerij (2 en 3). Dina wel.",
+      "Pieter was op het postkantoor bij de stapel kaarten (4). Collega's in het hele land posten ze voor hem."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. En Pieter: fijne kerst terug."
+  },
+  "bron": {
+    "echte_plaats": "Sint Nicolaasga (Friesland)",
+    "medium": "Hart van Nederland",
+    "datum": "11 december 2026",
+    "titel": "Een mysterieuze kerstkaart houdt dorp al acht jaar bezig: wie zijn Eric en Froukje?",
+    "url": "https://www.hartvannederland.nl/het-beste-van-hart/persoonlijke-verhalen/artikelen/mysterieuze-kerstkaart-dorp-8-jaar-wie-is-afzender"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": true
+  },
+  "caption": "De Krant van Kaartsga · Editie 113\nAl jaren komt er een kerstkaart van onbekenden.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

@@ -1,0 +1,77 @@
+{
+  "editie": 123,
+  "datum": "proefdruk · 16 dec",
+  "plaats": "Eendattle",
+  "kicker": "Recordpoging in gevaar",
+  "kop": "Eén eendje weg",
+  "dossiertitel": "het ontbrekende badeendje",
+  "intro": "Een verzamelaarster telde meer dan 12.000 badeendjes voor een record. Bij de hertelling miste er één.",
+  "duif_zegt": "Roekoe. Een eend. Familie van mij, zo'n beetje. Help je zoeken?",
+  "plekken": [
+    "Zwembad",
+    "Viskraam",
+    "Telkamer"
+  ],
+  "verdachten": [
+    {
+      "naam": "Badmeester Bodil",
+      "uiterlijk": "pet",
+      "notitie": "Ziet elke dag eendjes in het zwembad."
+    },
+    {
+      "naam": "Visboer Vince",
+      "uiterlijk": "muts",
+      "notitie": "Verkoopt vis. Houdt van alles wat drijft."
+    },
+    {
+      "naam": "Telmeester Tara",
+      "uiterlijk": "knot",
+      "notitie": "Hielp met tellen. Telt soms dubbel."
+    }
+  ],
+  "aanwijzingen": [
+    "Tara zat de hele dag in de telkamer met een turflijst.",
+    "Wie in het zwembad was, rook naar chloor.",
+    "Bodil rook die dag alleen naar gebakken vis.",
+    "In het zwembad drijft één geel eendje met een recordsticker."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Telmeester Tara",
+        "Telkamer"
+      ],
+      [
+        "niet",
+        "Badmeester Bodil",
+        "Zwembad"
+      ]
+    ],
+    "dader_plek": "Zwembad"
+  },
+  "oplossing": {
+    "dader": "Visboer Vince",
+    "plek": "Zwembad",
+    "plek_zin": "in het zwembad",
+    "uitleg": [
+      "Tara zat in de telkamer (aanwijzing 1).",
+      "Bodil rook niet naar chloor, dus ze was niet in het zwembad (2 en 3). Ze haalde vis bij de kraam.",
+      "Vince was in het zwembad, bij het eendje (4). Hij leende het voor een baantje zwemmen."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Vince, het record wacht op dat eendje."
+  },
+  "bron": {
+    "echte_plaats": "Seattle (Washington, VS)",
+    "medium": "UPI",
+    "datum": "16 december 2026",
+    "titel": "Seattle woman boasts collection of 12,209 rubber ducks",
+    "url": "https://www.upi.com/Odd_News/2026/12/16/guinness-world-records-rubber-ducks/6281797436916"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Eendattle · Editie 123\nUit een recordverzameling badeendjes miste er één.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

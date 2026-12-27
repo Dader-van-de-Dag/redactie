@@ -1,0 +1,77 @@
+{
+  "editie": 101,
+  "datum": "proefdruk · 13 dec",
+  "plaats": "Kribvorst",
+  "kicker": "Kerststal op de markt",
+  "kop": "Kindje kwijt",
+  "dossiertitel": "het verdwenen kribbekindje",
+  "intro": "Os, ezel en herders staan er nog. Alleen het kindje in de kribbe is weg. Drie marktmensen weten meer.",
+  "duif_zegt": "Roekoe. Een kribbe zonder kindje. Dat klopt niet. Kijk jij mee?",
+  "plekken": [
+    "Bakkerij",
+    "Kerkzolder",
+    "Frietkraam"
+  ],
+  "verdachten": [
+    {
+      "naam": "Bakker Bert",
+      "uiterlijk": "bakker",
+      "notitie": "Bakt elke ochtend kerstbrood. Ruikt naar kaneel."
+    },
+    {
+      "naam": "Koster Kim",
+      "uiterlijk": "knot",
+      "notitie": "Heeft de sleutel van de zolder. \"Ik tel alleen kaarsen.\""
+    },
+    {
+      "naam": "Frietbaas Fred",
+      "uiterlijk": "pet",
+      "notitie": "Staat al dertig jaar op de markt. Wil ook een kerststal."
+    }
+  ],
+  "aanwijzingen": [
+    "Bert stond de hele avond achter zijn eigen toonbank.",
+    "Op de kerkzolder ligt dik stof. Wie daar was, had grijze knieën.",
+    "Kim had na afloop een smetteloze zwarte broek aan.",
+    "Op de kerkzolder staat een oefenkerststal, mét een kindje extra."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Bakker Bert",
+        "Bakkerij"
+      ],
+      [
+        "niet",
+        "Koster Kim",
+        "Kerkzolder"
+      ]
+    ],
+    "dader_plek": "Kerkzolder"
+  },
+  "oplossing": {
+    "dader": "Frietbaas Fred",
+    "plek": "Kerkzolder",
+    "plek_zin": "op de kerkzolder",
+    "uitleg": [
+      "Bert stond in zijn bakkerij (aanwijzing 1).",
+      "Kim had geen grijze knieën, dus ze was niet op de zolder (2 en 3). Zij zat bij de frietkraam, en Fred dus op de zolder.",
+      "Daar staat de oefenstal met het kindje (4). Fred leende het als voorbeeld voor zijn eigen kraam."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Fred, het kindje gaat terug in de kribbe."
+  },
+  "bron": {
+    "echte_plaats": "Groot-Vorst (Laakdal, België)",
+    "medium": "VRT NWS",
+    "datum": "13 december 2026",
+    "titel": "Kindje Jezus gestolen uit kerststal op markt van Groot-Vorst",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/kindje-jezus-gestolen-vorst-laakdal/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Kribvorst · Editie 101\nUit de kerststal op de markt verdween het belangrijkste beeldje.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

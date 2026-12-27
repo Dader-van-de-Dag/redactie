@@ -1,0 +1,77 @@
+{
+  "editie": 104,
+  "datum": "proefdruk · 28 nov",
+  "plaats": "Huppelthout",
+  "kicker": "Buidel op de vlucht",
+  "kop": "Wallaby op wandel",
+  "dossiertitel": "het open hekje",
+  "intro": "Al dagen hupt een wallaby door de bossen. Iemand liet zijn hekje open. Drie mensen waren in de buurt.",
+  "duif_zegt": "Roekoe. Hij springt verder dan ik vlieg. Bijna. Wie liet hem gaan?",
+  "plekken": [
+    "Hooischuur",
+    "Moestuin",
+    "Uitkijktoren"
+  ],
+  "verdachten": [
+    {
+      "naam": "Boswachter Wim",
+      "uiterlijk": "muts",
+      "notitie": "Vraagt iedereen het dier niet weg te jagen."
+    },
+    {
+      "naam": "Boerin Bep",
+      "uiterlijk": "knot",
+      "notitie": "Mist sinds maandag een krop sla."
+    },
+    {
+      "naam": "Jogger Jens",
+      "uiterlijk": "krullen",
+      "notitie": "Rent elke dag langs de wei. Kijkt nooit om."
+    }
+  ],
+  "aanwijzingen": [
+    "Wim zat de hele middag boven in de uitkijktoren.",
+    "Wie in de moestuin was, had zand in zijn schoenen.",
+    "Jens rent op witte schoenen. Ze waren nog brandschoon.",
+    "Het hekje naast de hooischuur stond wagenwijd open."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Boswachter Wim",
+        "Uitkijktoren"
+      ],
+      [
+        "niet",
+        "Jogger Jens",
+        "Moestuin"
+      ]
+    ],
+    "dader_plek": "Hooischuur"
+  },
+  "oplossing": {
+    "dader": "Jogger Jens",
+    "plek": "Hooischuur",
+    "plek_zin": "bij de hooischuur",
+    "uitleg": [
+      "Wim zat in de uitkijktoren (aanwijzing 1).",
+      "Jens had geen zand in zijn schoenen, dus hij was niet in de moestuin (2 en 3). Bep was daar dus wel.",
+      "Jens was bij de hooischuur, naast het open hekje (4). Hij pauzeerde even en vergat het dicht te doen."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Jens, hekje dicht. Ook als je haast hebt."
+  },
+  "bron": {
+    "echte_plaats": "Kalmthout / Essen (België)",
+    "medium": "VRT NWS",
+    "datum": "28 november 2026",
+    "titel": "Ontsnapte wallaby al enkele dagen op wandel in Kalmthout en Essen",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/wallaby-op-wandel-in-kalmthout-essen-wildert-afstand-jagen/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Huppelthout · Editie 104\nEen wallaby hupt al dagen vrij rond.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

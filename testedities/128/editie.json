@@ -1,0 +1,77 @@
+{
+  "editie": 128,
+  "datum": "proefdruk · 4 dec",
+  "plaats": "Fotostralië",
+  "kicker": "Wereldrecord kwijt",
+  "kop": "Camera vermist",
+  "dossiertitel": "de piepkleine camera",
+  "intro": "De kleinste filmcamera ter wereld is nog geen duim hoog. Handig. Behalve als je hem kwijt bent.",
+  "duif_zegt": "Roekoe. Zo klein als een kruimel. Daar ben ik goed in. Help je?",
+  "plekken": [
+    "Fotostudio",
+    "Strandbar",
+    "Outbackhut"
+  ],
+  "verdachten": [
+    {
+      "naam": "Uitvinder Ugo",
+      "uiterlijk": "krullen",
+      "notitie": "Bouwde de camera. Is hem nu zelf kwijt."
+    },
+    {
+      "naam": "Fotografe Femke",
+      "uiterlijk": "knot",
+      "notitie": "Wil hem dolgraag eens lenen."
+    },
+    {
+      "naam": "Strandwacht Siem",
+      "uiterlijk": "pet",
+      "notitie": "Ziet alles. Met een verrekijker."
+    }
+  ],
+  "aanwijzingen": [
+    "Ugo zocht de hele dag in zijn eigen fotostudio.",
+    "In de outbackhut zit overal rood zand.",
+    "Femke kwam thuis zonder één korreltje rood zand.",
+    "Onder een bierviltje op de strandbar ligt een piepklein cameraatje."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Uitvinder Ugo",
+        "Fotostudio"
+      ],
+      [
+        "niet",
+        "Fotografe Femke",
+        "Outbackhut"
+      ]
+    ],
+    "dader_plek": "Strandbar"
+  },
+  "oplossing": {
+    "dader": "Fotografe Femke",
+    "plek": "Strandbar",
+    "plek_zin": "op de strandbar",
+    "uitleg": [
+      "Ugo was in zijn fotostudio (aanwijzing 1).",
+      "Femke had geen rood zand bij zich, dus ze was niet in de outbackhut (2 en 3). Siem wel.",
+      "Femke was op de strandbar, waar de camera onder het viltje ligt (4). Ze leende hem en vergat hem."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Femke, vraag het de volgende keer gewoon."
+  },
+  "bron": {
+    "echte_plaats": "Australië",
+    "medium": "UPI",
+    "datum": "4 december 2026",
+    "titel": "World's smallest film camera is under an inch tall",
+    "url": "https://www.upi.com/Odd_News/2026/12/04/australia-guinness-world-records-smallest-film-camera/7071796403948/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Fotostralië · Editie 128\nDe kleinste filmcamera ter wereld is zoek.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

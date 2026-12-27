@@ -1,0 +1,77 @@
+{
+  "editie": 130,
+  "datum": "proefdruk · 2 dec",
+  "plaats": "Kartonstaten",
+  "kicker": "Verstekeling in de doos",
+  "kop": "Kat per post",
+  "dossiertitel": "de kat in de retourdoos",
+  "intro": "Een kat kroop in een retourpakket en reisde bijna duizend kilometer mee. Maar wie plakte die doos dicht?",
+  "duif_zegt": "Roekoe. Een kat per post. Daar word ik als postduif zenuwachtig van.",
+  "plekken": [
+    "Woonkamer",
+    "Postpunt",
+    "Sorteerhal"
+  ],
+  "verdachten": [
+    {
+      "naam": "Medewerkster Pien",
+      "uiterlijk": "knot",
+      "notitie": "Scant 500 dozen per dag. Kijkt er nooit in."
+    },
+    {
+      "naam": "Huisgenoot Harm",
+      "uiterlijk": "krullen",
+      "notitie": "Pakte het retourtje in. Had haast."
+    },
+    {
+      "naam": "Sorteerder Sef",
+      "uiterlijk": "pet",
+      "notitie": "Vond de kat. Schrok zich een hoedje."
+    }
+  ],
+  "aanwijzingen": [
+    "Sef werkte de hele week in de sorteerhal.",
+    "Wie in de woonkamer was, zat onder de kattenharen.",
+    "Pien had geen enkel kattenhaartje op haar trui.",
+    "Bij het postpunt ligt een rol tape. Er plakt een snorhaar aan."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Sorteerder Sef",
+        "Sorteerhal"
+      ],
+      [
+        "niet",
+        "Medewerkster Pien",
+        "Woonkamer"
+      ]
+    ],
+    "dader_plek": "Postpunt"
+  },
+  "oplossing": {
+    "dader": "Medewerkster Pien",
+    "plek": "Postpunt",
+    "plek_zin": "bij het postpunt",
+    "uitleg": [
+      "Sef was in de sorteerhal (aanwijzing 1).",
+      "Pien had geen kattenharen, dus ze was niet in de woonkamer (2 en 3). Harm wel.",
+      "Pien stond bij het postpunt, bij de tape met het snorhaar (4). Ze plakte de halfopen doos 'netjes' dicht."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Pien, eerst kijken, dan plakken."
+  },
+  "bron": {
+    "echte_plaats": "Verenigde Staten",
+    "medium": "UPI",
+    "datum": "2 december 2026",
+    "titel": "Cat stows away in Amazon return package for 600-mile adventure",
+    "url": "https://www.upi.com/Odd_News/2026/12/02/cat-stows-away-Amazon-package-600-miles/9251796233971/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Kartonstaten · Editie 130\nEen kat reisde mee in een retourdoos.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

@@ -1,0 +1,77 @@
+{
+  "editie": 112,
+  "datum": "proefdruk · 15 dec",
+  "plaats": "Dennendrum",
+  "kicker": "Dorpsboom op reis",
+  "kop": "Boom 27 km verderop",
+  "dossiertitel": "de reizende kerstboom",
+  "intro": "De kerstboom van de hoofdstraat was zondag weg. Maandag lag hij 27 kilometer verderop langs de weg.",
+  "duif_zegt": "Roekoe. Een boom die reist. Ik vlieg, maar dit is raar. Help je?",
+  "plekken": [
+    "Busremise",
+    "Visafslag",
+    "Kwekerij"
+  ],
+  "verdachten": [
+    {
+      "naam": "Buschauffeur Bram",
+      "uiterlijk": "pet",
+      "notitie": "Rijdt elke nacht de laatste bus naar de stad."
+    },
+    {
+      "naam": "Visser Vera",
+      "uiterlijk": "muts",
+      "notitie": "Vertrekt om vier uur 's nachts. Ziet alles."
+    },
+    {
+      "naam": "Kweker Karim",
+      "uiterlijk": "krullen",
+      "notitie": "Verkoopt kerstbomen. Echte, zegt hij er snel bij."
+    }
+  ],
+  "aanwijzingen": [
+    "Vera stond om vier uur gewoon in de visafslag.",
+    "Wie in de kwekerij was, zat onder de aarde.",
+    "Bram had schone handen en een gestreken uniform.",
+    "In de busremise ligt glitter op de achterbank van de nachtbus."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Visser Vera",
+        "Visafslag"
+      ],
+      [
+        "niet",
+        "Buschauffeur Bram",
+        "Kwekerij"
+      ]
+    ],
+    "dader_plek": "Busremise"
+  },
+  "oplossing": {
+    "dader": "Buschauffeur Bram",
+    "plek": "Busremise",
+    "plek_zin": "bij de busremise",
+    "uitleg": [
+      "Vera was in de visafslag (aanwijzing 1).",
+      "Bram was schoon, dus hij was niet in de kwekerij (2 en 3). Karim wel.",
+      "Bram was bij de busremise, waar de glitter ligt (4). Hij nam de boom mee als passagier tot de eindhalte."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Bram, bomen hebben geen buskaartje."
+  },
+  "bron": {
+    "echte_plaats": "Dundrum (Noord-Ierland)",
+    "medium": "4NI",
+    "datum": "15 december 2026",
+    "titel": "Stolen Dundrum Christmas Tree Found In Lisburn",
+    "url": "https://www.4ni.co.uk/northern-ireland-news/338210/stolen-dundrum-christmas-tree-found-in-lisburn"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": true
+  },
+  "caption": "De Krant van Dennendrum · Editie 112\nDe dorpskerstboom dook ineens 27 kilometer verderop op.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}

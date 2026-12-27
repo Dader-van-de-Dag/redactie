@@ -1,0 +1,77 @@
+{
+  "editie": 120,
+  "datum": "proefdruk · 18 nov",
+  "plaats": "Pindalanta",
+  "kicker": "Vieze koffers op het vliegveld",
+  "kop": "Bruin op de bagage",
+  "dossiertitel": "de besmeurde koffers",
+  "intro": "Reizigers kregen hun koffers terug onder een bruine smurrie. Paniek! Het bleek gelukkig iets lekkers.",
+  "duif_zegt": "Roekoe. Bruin en kleverig. Ik ruik iets. Pinda? Kijk je mee?",
+  "plekken": [
+    "Bagagekelder",
+    "Lounge",
+    "Broodjeszaak"
+  ],
+  "verdachten": [
+    {
+      "naam": "Broodjesmaker Ben",
+      "uiterlijk": "bakker",
+      "notitie": "Smeert de hele dag boterhammen."
+    },
+    {
+      "naam": "Piloot Petra",
+      "uiterlijk": "pet",
+      "notitie": "Gaat altijd als laatste aan boord."
+    },
+    {
+      "naam": "Karrenrijder Rik",
+      "uiterlijk": "muts",
+      "notitie": "Rijdt de bagagekarretjes. Altijd te hard."
+    }
+  ],
+  "aanwijzingen": [
+    "Petra zat de hele tijd in de lounge met haar koffie.",
+    "In de bagagekelder moet iedereen een geel hesje dragen.",
+    "Ben had alleen zijn witte bakkersschort aan.",
+    "In de bagagekelder ligt een omgevallen emmer pindakaas."
+  ],
+  "regel": "Iedereen was op een andere plek. De dader is wie bij het spoor was.",
+  "logica": {
+    "feiten": [
+      [
+        "is",
+        "Piloot Petra",
+        "Lounge"
+      ],
+      [
+        "niet",
+        "Broodjesmaker Ben",
+        "Bagagekelder"
+      ]
+    ],
+    "dader_plek": "Bagagekelder"
+  },
+  "oplossing": {
+    "dader": "Karrenrijder Rik",
+    "plek": "Bagagekelder",
+    "plek_zin": "in de bagagekelder",
+    "uitleg": [
+      "Petra zat in de lounge (aanwijzing 1).",
+      "Ben had geen geel hesje aan, dus hij was niet in de bagagekelder (2 en 3). Hij was in de broodjeszaak.",
+      "Rik was in de kelder (4). Hij bracht een emmer pindakaas rond, reed te hard en de emmer viel om."
+    ],
+    "duif_zegt": "Roekoe. Zaak gesloten. Rik, rustig rijden. En ik lust wel een likje."
+  },
+  "bron": {
+    "echte_plaats": "Atlanta (Georgia, VS)",
+    "medium": "UPI",
+    "datum": "18 november 2026",
+    "titel": "Airline: Brown substance covering bags was peanut butter, not poop",
+    "url": "https://www.upi.com/Odd_News/2026/11/18/american-airlines-atlanta-airport-peanut-butter/3461795025062/"
+  },
+  "test": {
+    "status": "proefdruk, niet plaatsen",
+    "bron_artikel_gelezen": false
+  },
+  "caption": "De Krant van Pindalanta · Editie 120\nKoffers kwamen bruin en kleverig van de band.\n\nSwipe, puzzel, en zet je antwoord in de reacties: wie was 't en waar?\nBonus: welke echte plaats zit hierachter?\nOplossing morgen om 07:30.\n\nFictie, losjes naar echt nieuws. Gemaakt met AI.\n#puzzel #breinbreker #whodunit #dagpuzzel #detective #nederland"
+}
