@@ -1,0 +1,88 @@
+{
+ "bron": "007-E",
+ "techniek": "Welk stukje past?",
+ "plaats": "Emurray",
+ "echt_plaats": "Murray, Kentucky (VS)",
+ "tellen": 15,
+ "teksten": {
+  "haak": "Welk stukje past in het gat?",
+  "vraag": "Welk stukje past in het gat?",
+  "vraag2": "Stukje D sluit overal aan.",
+  "ballon": "Roekoe. Let op de randen.",
+  "ballon2": "Roekoe. Kan niet eens vliegen.",
+  "nieuws": "Een emoe rende over straat. Hij werd gevangen met een koptelefoonhoes over zijn kop.",
+  "antwoord": "D"
+ },
+ "url": "https://www.murrayledger.com/news/loose-emu-captured-after-multi-agency-effort/article_802fb441-db44-44e0-8c6f-203d83621b82.html",
+ "duur": 26.35,
+ "kop": {
+  "vraag": [
+   100,
+   2
+  ],
+  "opl": [
+   100,
+   2
+  ]
+ },
+ "tijdlijn": [
+  [
+   "vraag",
+   0.0,
+   15.0
+  ],
+  [
+   "wis",
+   15.0,
+   16.3
+  ],
+  [
+   "meng",
+   16.3,
+   16.55
+  ],
+  [
+   "opl",
+   16.55,
+   19.55
+  ],
+  [
+   "meng2",
+   19.55,
+   19.85
+  ],
+  [
+   "echt",
+   19.85,
+   26.35
+  ]
+ ],
+ "zonder_oplossing": false,
+ "geluid": {
+  "piek": 0.8,
+  "rms": 0.0406,
+  "seconden": 26.35
+ },
+ "beelden": 790,
+ "mp4": {
+  "top": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "elst": false,
+  "codecs": [
+   "avc1",
+   "mp4a"
+  ],
+  "duur": 26.368,
+  "maat": [
+   1080,
+   1920
+  ],
+  "mb": 2.21
+ },
+ "fout": [],
+ "ok": true
+}

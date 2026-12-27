@@ -1,0 +1,88 @@
+{
+ "bron": "004-B",
+ "techniek": "Schaduwspel",
+ "plaats": "Hertalbergen",
+ "echt_plaats": "Albergen (Overijssel)",
+ "tellen": 15,
+ "teksten": {
+  "haak": "Welke schaduw is van het hert?",
+  "vraag": "Welke schaduw is van het hert?",
+  "vraag2": "Deze schaduw past precies.",
+  "ballon": "Roekoe. Let goed op het gewei.",
+  "ballon2": "Roekoe. Geen hoed, gewei heel.",
+  "nieuws": "Uit een voortuin verdween een verlicht kersthert van drie meter. Het gezin noemde hem Henk.",
+  "antwoord": "B"
+ },
+ "url": "https://www.oost.nl/nieuws/3732782/henk-haalt-de-kerst-niet-kersthert-gestolen-uit-voortuin-in-albergen",
+ "duur": 26.35,
+ "kop": {
+  "vraag": [
+   100,
+   2
+  ],
+  "opl": [
+   100,
+   2
+  ]
+ },
+ "tijdlijn": [
+  [
+   "vraag",
+   0.0,
+   15.0
+  ],
+  [
+   "wis",
+   15.0,
+   16.3
+  ],
+  [
+   "meng",
+   16.3,
+   16.55
+  ],
+  [
+   "opl",
+   16.55,
+   19.55
+  ],
+  [
+   "meng2",
+   19.55,
+   19.85
+  ],
+  [
+   "echt",
+   19.85,
+   26.35
+  ]
+ ],
+ "zonder_oplossing": false,
+ "geluid": {
+  "piek": 0.8,
+  "rms": 0.0406,
+  "seconden": 26.35
+ },
+ "beelden": 790,
+ "mp4": {
+  "top": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "elst": false,
+  "codecs": [
+   "avc1",
+   "mp4a"
+  ],
+  "duur": 26.368,
+  "maat": [
+   1080,
+   1920
+  ],
+  "mb": 1.65
+ },
+ "fout": [],
+ "ok": true
+}

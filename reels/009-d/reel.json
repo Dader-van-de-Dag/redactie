@@ -1,0 +1,88 @@
+{
+ "bron": "009-D",
+ "techniek": "Eén is anders",
+ "plaats": "Gävlemek",
+ "echt_plaats": "Gävle (Zweden)",
+ "tellen": 15,
+ "teksten": {
+  "haak": "Welke bok mist een lint?",
+  "vraag": "Welke bok mist een lint?",
+  "vraag2": "Rij 4, bok 4 mist een lint.",
+  "ballon": "Roekoe. Kijkrichting telt niet.",
+  "ballon2": "Roekoe. Eén pootje bloot.",
+  "nieuws": "De reuzenbok van stro bestaat zestig jaar. Ruim veertig keer ging hij kapot, meestal door vuur.",
+  "antwoord": null
+ },
+ "url": "https://gavleportalen.se/nyheter/gavlebocken",
+ "duur": 26.35,
+ "kop": {
+  "vraag": [
+   100,
+   2
+  ],
+  "opl": [
+   100,
+   2
+  ]
+ },
+ "tijdlijn": [
+  [
+   "vraag",
+   0.0,
+   15.0
+  ],
+  [
+   "wis",
+   15.0,
+   16.3
+  ],
+  [
+   "meng",
+   16.3,
+   16.55
+  ],
+  [
+   "opl",
+   16.55,
+   19.55
+  ],
+  [
+   "meng2",
+   19.55,
+   19.85
+  ],
+  [
+   "echt",
+   19.85,
+   26.35
+  ]
+ ],
+ "zonder_oplossing": false,
+ "geluid": {
+  "piek": 0.8,
+  "rms": 0.0406,
+  "seconden": 26.35
+ },
+ "beelden": 790,
+ "mp4": {
+  "top": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "elst": false,
+  "codecs": [
+   "avc1",
+   "mp4a"
+  ],
+  "duur": 26.368,
+  "maat": [
+   1080,
+   1920
+  ],
+  "mb": 2.32
+ },
+ "fout": [],
+ "ok": true
+}

@@ -1,0 +1,88 @@
+{
+ "bron": "011-F",
+ "techniek": "Gedraaid",
+ "plaats": "Milacao",
+ "echt_plaats": "Milaan (Italië)",
+ "tellen": 15,
+ "teksten": {
+  "haak": "Welk stuk chocola is een spiegelbeeld?",
+  "vraag": "Welk stuk chocola is een spiegelbeeld?",
+  "vraag2": "Stuk B is gespiegeld.",
+  "ballon": "Roekoe. Draai in je hoofd.",
+  "ballon2": "Roekoe. De rest is alleen gedraaid.",
+  "nieuws": "In Milaan stond een trein van chocola van ruim 55 meter. De makers sneden zo'n 5000 stukken met de hand.",
+  "antwoord": "B"
+ },
+ "url": "https://www.guinnessworldrecords.com/news/2026/12/best-world-records-of-2026-from-huge-chocolate-sculpture-to-woman-with-the-longest-hair",
+ "duur": 26.35,
+ "kop": {
+  "vraag": [
+   100,
+   2
+  ],
+  "opl": [
+   108,
+   1
+  ]
+ },
+ "tijdlijn": [
+  [
+   "vraag",
+   0.0,
+   15.0
+  ],
+  [
+   "wis",
+   15.0,
+   16.3
+  ],
+  [
+   "meng",
+   16.3,
+   16.55
+  ],
+  [
+   "opl",
+   16.55,
+   19.55
+  ],
+  [
+   "meng2",
+   19.55,
+   19.85
+  ],
+  [
+   "echt",
+   19.85,
+   26.35
+  ]
+ ],
+ "zonder_oplossing": false,
+ "geluid": {
+  "piek": 0.8,
+  "rms": 0.0406,
+  "seconden": 26.35
+ },
+ "beelden": 790,
+ "mp4": {
+  "top": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "elst": false,
+  "codecs": [
+   "avc1",
+   "mp4a"
+  ],
+  "duur": 26.368,
+  "maat": [
+   1080,
+   1920
+  ],
+  "mb": 1.62
+ },
+ "fout": [],
+ "ok": true
+}
