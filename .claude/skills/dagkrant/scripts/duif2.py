@@ -7,7 +7,7 @@ en controleert per techniek of er precies één goed antwoord is.
 Gebruik:  python3 duif2.py uitmap/          proefweek tekenen
           python3 duif2.py --test 60        elke techniek 60 keer maken en nakijken
 """
-import asyncio, collections, html, itertools, math, pathlib, random, re, sys
+import asyncio, collections, html, itertools, json, math, os, pathlib, random, re, sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 FONTS = REPO / "assets" / "fonts"
@@ -518,8 +518,108 @@ CSS = f"""
 .volg .duif{{width:124px;flex:none}}.volg .duif svg{{display:block;width:100%}}
 .volg p{{margin:0;font-size:48px;font-weight:700;line-height:1.1}}.volg p span{{display:block;font-family:Plex;font-weight:600;font-size:32px;letter-spacing:.03em;margin-top:8px;color:#F4C430}}
 .lijst{{margin:22px 0 0;padding:0;list-style:none;font-size:44px;line-height:1.36}}.lijst b{{font-family:Plex;font-weight:600;font-size:32px;text-transform:uppercase;letter-spacing:.06em;display:inline-block;width:76px;color:{ROOD}}}
+.cvvak{{height:204px;margin-top:8px;display:flex;align-items:center;justify-content:center;flex:none}}
+.cvkop{{margin:0;width:100%;font-family:Abril;font-weight:400;font-size:104px;line-height:.98;text-align:center;text-wrap:balance}}
+.cvmid{{display:flex;justify-content:center;margin:12px 0 12px;flex:none}}
+.cvpil{{display:inline-flex;align-items:center;gap:14px;height:58px;background:{ROOD};color:{WIT};font-family:Plex;font-weight:600;font-size:36px;letter-spacing:.04em;text-transform:uppercase;padding:0 22px 0 16px;border-radius:12px;white-space:nowrap}}
+.veld.cvveld{{height:{SH + 12}px}}
+.voet.cvvoet{{align-items:flex-start;margin-top:0;padding-top:12px}}.voet.cvvoet .duif{{width:156px}}
+.cvnaast{{flex:1;min-width:0;display:flex;flex-direction:column;gap:12px;padding-top:14px}}
+.cvrij{{display:flex;align-items:center}}.cvrij .ballon{{max-width:560px}}
+.cvonder{{display:flex;justify-content:space-between;align-items:baseline;padding-left:6px;font-style:italic;font-size:32px;white-space:nowrap}}
+.cvonder b{{font-family:Abril;font-style:normal;font-weight:400}}.cvonder span{{font-family:Plex;font-style:normal;font-weight:600;font-size:30px;letter-spacing:.03em}}
+.stuur{{margin:0;border:5px solid {INK};background:{WIT};border-radius:28px;padding:14px 26px;font-size:44px;font-weight:700;line-height:1.1;text-align:center;text-wrap:balance}}
 """
 STERK = {1: "●○○", 2: "●●○", 3: "●●●"}
+STERKNAAM = {1: "makkelijk", 2: "gemiddeld", 3: "pittig"}
+
+# ------------------------------------------------------------------ proeven voor meer bereik (schakelaars.json in de repo-root)
+SCHAKELAARS = pathlib.Path(__file__).resolve().parents[4] / "schakelaars.json"
+# Zoveel tellen krijgt de lezer op de cover en in de Reel. Tot en met 20 kan de soort ook een Reel worden;
+# de soorten met een minuut zijn te veel lezen of rekenen voor een filmpje.
+TELLEN = {
+    "Zoek 'm": 15, "Eén is anders": 15, "Verschillen": 20, "Ooggetuige": 10, "Schaduwspel": 15, "Welk stukje past?": 15, "Tel mee": 20,
+    "Wie was het?": 20, "Wie woont waar?": 60, "Sudoku": 60, "Wie liegt?": 60, "Verstopveld": 60,
+    "Doolhof": 15, "Volg de draad": 15, "Kaats de straal": 15, "Spring mee": 20,
+    "Reken mee": 60, "Weegschaal": 20, "Lucifers": 15,
+    "Kraak de code": 60, "Beeldcode": 60, "Rebus": 15, "Woordzoeker": 60,
+    "Kubus": 15, "Gedraaid": 15, "Onderop": 15, "Patroon": 15, "Echt of nep?": 15,
+}
+# Het woord waarop mensen zo'n puzzel zoeken: vooraan in het bijschrift, als hashtag en in de alt-tekst.
+ZOEKWOORD = {
+    "Zoek 'm": "zoekplaatje", "Eén is anders": "zoekplaatje", "Verschillen": "zoek de verschillen", "Ooggetuige": "geheugentest",
+    "Schaduwspel": "schaduwpuzzel", "Welk stukje past?": "puzzelstukje", "Tel mee": "telpuzzel",
+    "Wie was het?": "wie is de dader", "Wie woont waar?": "logikwis", "Sudoku": "sudoku", "Wie liegt?": "logisch raadsel", "Verstopveld": "logische puzzel",
+    "Doolhof": "doolhof", "Volg de draad": "volg de lijn", "Kaats de straal": "spiegelpuzzel", "Spring mee": "logische puzzel",
+    "Reken mee": "rekenraadsel", "Weegschaal": "rekenraadsel", "Lucifers": "luciferpuzzel",
+    "Kraak de code": "geheimschrift", "Beeldcode": "geheimschrift", "Rebus": "rebus", "Woordzoeker": "woordzoeker",
+    "Kubus": "ruimtelijk inzicht", "Gedraaid": "ruimtelijk inzicht", "Onderop": "ruimtelijk inzicht", "Patroon": "patroonpuzzel", "Echt of nep?": "echt of nep",
+}
+KLOK = (f'<svg viewBox="0 0 40 44" width="40" height="44"><rect x="15" y="0" width="10" height="6" rx="2" fill="{WIT}"/>'
+        f'<circle cx="20" cy="25" r="16" fill="none" stroke="{WIT}" stroke-width="5"/>'
+        f'<path d="M20 25 V14 M20 25 L28 29" stroke="{WIT}" stroke-width="5" stroke-linecap="round" fill="none"/></svg>')
+# Kiest de grootste letter waarbij de vraag in twee regels in het kopvak past (drie regels als het echt niet anders kan).
+# De ballon: past de tekst met een iets kleinere letter op één regel, dan zo; anders hooguit twee regels.
+PASKOP = """<script>document.fonts.ready.then(() => { const k = document.getElementById('cvkop'); if (!k) return; const vak = k.parentElement;
+const past = n => Math.round(k.clientHeight / parseFloat(getComputedStyle(k).lineHeight)) <= n && k.scrollWidth <= k.clientWidth + 1 && k.clientHeight <= vak.clientHeight;
+const kies = () => { for (let s = 108; s >= 60; s -= 2) { k.style.fontSize = s + 'px'; if (past(2)) return; }
+  for (let s = 62; s >= 50; s -= 2) { k.style.fontSize = s + 'px'; if (past(3)) return; } }; kies();
+const b = document.querySelector('.cvrij .ballon'); if (!b) return;
+const regels = f => { b.style.fontSize = f + 'px'; return Math.round((b.clientHeight - 26) / (f * 1.08)); };
+let f = 42; if (regels(42) === 2) { for (f = 40; f >= 36 && regels(f) > 1; f -= 2); if (f < 36) f = 42; }
+while (regels(f) > 2 && f > 32) f -= 2; })</script>"""
+
+
+def schakelaars():
+    """Welke schakelaars aan staan. Alleen 'true' in schakelaars.json telt; ontbreekt het bestand of de regel, dan is het uit
+    en blijft alles zoals het was. DUIF_PROEF is alleen voor scripts/proefdruk.py (een proefdruk buiten de repo), nooit voor een taak."""
+    try: aan = {k for k, v in json.load(open(SCHAKELAARS, encoding="utf-8")).items() if v is True}
+    except (OSError, ValueError, AttributeError): aan = set()
+    return aan | {k.strip() for k in os.environ.get("DUIF_PROEF", "").split(",") if k.strip()}
+
+
+def tellen_van(z):
+    return z.get("tellen") or TELLEN.get(z.get("techniek"), 15)
+
+
+def tijd(n, vraag=False):
+    """15 -> 'in 15 seconden' (voor de vraag op de cover) of 'in 15 tellen'; een minuut heet een minuut."""
+    return "binnen een minuut" if n >= 60 else f"in {n} seconden" if vraag else f"in {n} tellen"
+
+
+def zaaknummer(z):
+    m = re.match(r"\d+", str(z["nr"]))
+    return int(m.group()) if m else z["nr"]
+
+
+def zoekregel(techniek, vraag, n):
+    """De eerste regel van het bijschrift: eerst de woorden waarop mensen zoeken, dan de vraag en de tijd."""
+    return f"Dagpuzzel ({ZOEKWOORD.get(techniek, 'puzzel')}): {vraag} Lukt het jou {tijd(n, vraag=True)}?"
+
+
+def hashtags(techniek):
+    zoek = "#" + re.sub(r"[^a-z]", "", ZOEKWOORD.get(techniek, "puzzel").lower())
+    return " ".join(dict.fromkeys(["#dagpuzzel", "#puzzel", "#breinbreker", zoek, "#raadsel"]))
+
+
+def alt_teksten(z, info, dias):
+    """Alt-tekst per dia, voor wie de plaatjes niet kan zien: de vraag, het antwoord en wat er echt gebeurd is.
+    z mag een zin 'alt' hebben die de tekening van dia 1 beschrijft. Geeft {bestandsnaam: tekst}, elk hooguit 1000 tekens."""
+    zoek = ZOEKWOORD.get(z["techniek"], "puzzel"); beeld = (z.get("alt") or "").strip(); antw = info.get("antwoord")
+    vraag = z.get("vraag") or info.get("vraag", "")
+    vraag2 = z.get("vraag2") or (f"{antw}: {info['zin']}" if z.get("soort") == "getuige" else f"Het was {antw}." if antw else "Opgelost.")
+    echt = (f"Echt gebeurd. {z['plaats']} heet in het echt {z.get('echt_plaats', '')}. {z.get('nieuws', '')} Bron: {z.get('bron', '')}."
+            if z.get("echt_plaats") else "Echt gebeurd: het nieuws achter deze puzzel.")
+    uit = {}
+    for naam in dias:
+        if "-kijk" in naam: t = f"Geheugentest van Detective Duif. Een bewakingsbeeld om vijf tellen te bekijken. {beeld}"
+        elif "-vraag" in naam: t = f"De vraag bij het bewakingsbeeld: {vraag} Kies uit A, B of C."
+        elif "-zaak" in naam: t = f"Dagpuzzel van Detective Duif, een {zoek}. De vraag: {vraag} {beeld} De duif zegt: {z.get('ballon', '')}"
+        elif "-opgelost" in naam: t = f"De oplossing van de puzzel. {vraag2}"
+        elif "-echt" in naam: t = echt
+        else: t = f"Dia van de dagpuzzel van Detective Duif, De Krant van {z['plaats']}."
+        uit[naam] = re.sub(r"\s+", " ", t).strip()[:1000]
+    return uit
 
 
 def kopregels(z, stempel=None):
@@ -532,6 +632,17 @@ def pagina(z, kop, veld_html, vraag, ballon, stemming, veeg, rood=False, extra="
     return f"""<div class="pag {extra}">{kopregels(z)}<h1 class="{'kop klein' if len(kop) > 17 else 'kop'}">{e(kop)}</h1>
 <div class="veld"><div class="vraag{' rood' if rood else ''}">{e(vraag)}</div><div class="scene">{veld_html}</div></div>
 <div class="voet"><div class="duif">{duif_svg(stemming)}</div><div class="ballon">{e(ballon)}</div><div class="veeg">{e(veeg)}<b>→</b></div></div></div>"""
+
+
+def pagina_vraag(z, kop, veld_html, pil, ballon, stemming, veeg):
+    """Cover met de vraag als kop (schakelaar cover_vraag): je ziet meteen wat je moet doen, ook in het raster van het profiel.
+    De naam van de krant staat klein onderaan; dia 2 en 3 houden de krantenkop."""
+    return f"""<div class="pag"><div class="strip"><span>Detective Duif · dagpuzzel #{zaaknummer(z)}</span><span class="st">{STERKNAAM[z['sterk']]}<i>{STERK[z['sterk']]}</i></span></div>
+<div class="cvvak"><h1 class="cvkop" id="cvkop">{e(kop)}</h1></div>
+<div class="cvmid"><span class="cvpil">{KLOK}{e(pil)}</span></div>
+<div class="veld cvveld"><div class="scene">{veld_html}</div></div>
+<div class="voet cvvoet"><div class="duif">{duif_svg(stemming)}</div><div class="cvnaast"><div class="cvrij"><div class="ballon">{e(ballon)}</div><div class="veeg">{e(veeg)}<b>→</b></div></div>
+<div class="cvonder"><i>De Krant van <b>{e(z['plaats'])}</b></i><span>@detectiveduif</span></div></div></div></div>{PASKOP}"""
 
 
 def weekvakjes(woord, dag):
@@ -550,11 +661,12 @@ def volgblok(tekst="Morgen een nieuwe zaak."):
 def pagina_echt(z, woord):
     held = z.get("held", "")
     held = f'<div class="held">{held[4:]}</div>' if held.startswith("svg:") else (f'<div class="held">{emo(held, 150, 150, 264, rot=-6)}</div>' if held else "")
+    stuur = f'<p class="stuur">Wie ken jij die dit niet {tijd(tellen_van(z))} kan?</p>' if "slotuitdaging" in schakelaars() else ""
     return f"""<div class="pag">{kopregels(z, "echt gebeurd")}
 <div class="echt3"><div><p class="groot">Echt gebeurd.</p>
 <p class="plaatsje"><s>{e(z['plaats'])}</s> heet echt <b>{e(z['echt_plaats'])}</b></p>
 <div class="rijn"><p class="nieuws">{e(z['nieuws'])}</p>{held}</div><p class="bron">Bron: {e(z['bron'])}</p></div>
-<div>{('<div class="week"><p>Weekwoord · spaar elke dag een letter</p>' + weekvakjes(woord, z['dag']) + '</div>') if woord else ''}{volgblok()}</div></div></div>"""
+<div>{('<div class="week"><p>Weekwoord · spaar elke dag een letter</p>' + weekvakjes(woord, z['dag']) + '</div>') if woord else ''}{stuur}{volgblok()}</div></div></div>"""
 
 
 def pagina_week(z, woord, dagen):
@@ -603,7 +715,9 @@ def paginas_van(z, woord):
     """Geeft [(naam, html)] en info."""
     if z.get("soort") == "getuige":
         v1, info = getuige(z["seed"], "kijk"); v2, _ = getuige(z["seed"], "vraag"); v3, _ = getuige(z["seed"], "opl")
-        return [("1-kijk", pagina(z, z["kop"], v1, "Kijk 5 tellen. Veeg dan.", "Roekoe. Onthoud alles.", "verdacht", "de vraag")),
+        kijk = (pagina_vraag(z, "Onthoud dit beeld.", v1, "Kijk 5 tellen, veeg dan", "Roekoe. Onthoud alles.", "verdacht", "de vraag") if "cover_vraag" in schakelaars()
+                else pagina(z, z["kop"], v1, "Kijk 5 tellen. Veeg dan.", "Roekoe. Onthoud alles.", "verdacht", "de vraag"))
+        return [("1-kijk", kijk),
                 ("2-vraag", pagina(z, z["kop"], v2, info["vraag"], "Roekoe. Niet terugvegen!", "verdacht", "oplossing")),
                 ("3-opgelost", pagina(z, "Opgelost!", v3, f"{info['antwoord']}: {info['zin']}", "Roekoe. Zaak gesloten.", "blij", "echt gebeurd?", rood=True)),
                 ("4-echt", pagina_echt(z, woord))], info
@@ -613,7 +727,9 @@ def paginas_van(z, woord):
     if z["techniek"] == "Echt of nep?": vraag2 = f"{antw} heb ik verzonnen."
     ballon2 = z.get("ballon2") or ("Roekoe. " + info["zin"][0].upper() + info["zin"][1:] + "." if info.get("zin") else "Roekoe. Zaak gesloten.")
     p3 = pagina_week(z, woord, z["dagen"]) if z.get("soort") == "week" else pagina_echt(z, woord)
-    return [("1-zaak", pagina(z, z["kop"], v1, z["vraag"], z["ballon"], "verdacht", "oplossing")),
+    zaak = (pagina_vraag(z, z["vraag"], v1, f"Lukt het {tijd(tellen_van(z), vraag=True)}?", z["ballon"], "verdacht", "antwoord") if "cover_vraag" in schakelaars()
+            else pagina(z, z["kop"], v1, z["vraag"], z["ballon"], "verdacht", "oplossing"))
+    return [("1-zaak", zaak),
             ("2-opgelost", pagina(z, "Opgelost!", v2, vraag2, ballon2, "blij", "weekwoord" if z.get("soort") == "week" else "echt gebeurd?", rood=True)),
             ("3-echt", p3)], info
 
@@ -631,7 +747,8 @@ async def render(uitmap, zaken, woord):
                 f = uit / f"_{z['nr']}-{naam}.html"
                 f.write_text(f"<!doctype html><meta charset='utf-8'><style>{CSS}</style>{body}", encoding="utf-8")
                 await pg.goto(f"file://{f}"); await pg.wait_for_timeout(250)
-                over = await pg.evaluate("""() => { const p = document.querySelector('.pag'); const k = [...document.querySelectorAll('.kop,.mast,.vraag,.strip,.groot,.knipsel p')].filter(x => x.scrollWidth > x.clientWidth + 1).map(x => x.className);
+                over = await pg.evaluate("""() => { const p = document.querySelector('.pag'); const k = [...document.querySelectorAll('.kop,.mast,.vraag,.strip,.groot,.knipsel p,.cvkop,.cvonder')].filter(x => x.scrollWidth > x.clientWidth + 1).map(x => x.className)
+                    .concat([...document.querySelectorAll('.cvvak')].filter(x => x.firstElementChild.clientHeight > x.clientHeight + 1).map(x => x.className));
                   const v = document.querySelector('.voet'); const b = document.querySelector('.ballon'); const g = document.querySelector('.veeg');
                   const bots = (b && g) ? b.getBoundingClientRect().right > g.getBoundingClientRect().left - 6 : false;
                   const klein = [...document.querySelectorAll('.pag *')].filter(x => x.children.length === 0 && !x.closest('svg') && x.textContent.trim() && parseFloat(getComputedStyle(x).fontSize) < 30).map(x => x.textContent.trim().slice(0, 12));
@@ -639,7 +756,7 @@ async def render(uitmap, zaken, woord):
                 await pg.screenshot(path=str(uit / f"{z['nr']}-{naam}.jpg"), type="jpeg", quality=90)
                 if over[0] > 1352 or over[1] > 1082 or over[2] or over[3] or over[4]:
                     verslag.append(f"PAST NIET {z['nr']} {naam}: {over}")
-                tekst = re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", " ", body, flags=re.S))
+                tekst = re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>|<script.*?</script>", " ", body, flags=re.S))
                 if naam.startswith("1-"):
                     woorden1 = len([w for w in re.findall(r"[A-Za-zÀ-ÿ0-9][A-Za-zÀ-ÿ0-9'.@]*", tekst) if len(w) > 1 and w != "PERS"])
                 f.unlink()

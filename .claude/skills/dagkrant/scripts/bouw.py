@@ -3,7 +3,8 @@
     import bouw; bouw.bouw(HIER, L)              alles, of alleen de letters op de opdrachtregel: python3 maak.py c f
 
 L is een lijst met per versie: nr ("011-A"), techniek, plaats, kop, vraag, vraag2, ballon, ballon2, maak, held, echt_plaats, nieuws, bron, url.
-Zie references/voorbeeld-maak.py."""
+Mag erbij: tellen (seconden voor "Lukt het in 15 seconden?", anders het aantal van de soort) en alt (één zin die de tekening beschrijft,
+voor de alt-tekst). Zie references/voorbeeld-maak.py. Wat schakelaars.json aanzet staat in SKILL.md onder Schakelaars."""
 import asyncio, json, pathlib, shutil, sys
 import duif2 as d
 import duif3, duif4  # noqa: laden hun CSS
@@ -31,6 +32,11 @@ def bouw(hier, lijst, alleen=None):
         info = {k: z.get(k, "") for k in ("techniek", "plaats", "kop", "echt_plaats", "nieuws", "bron", "url")}
         info["vraag"] = z.get("vraag") or extra.get("vraag", "")
         info["controle"] = {k: v for k, v in extra.items() if k not in ("indeling", "doel")}
+        aan = d.schakelaars()   # proeven voor meer bereik; staan uit tot de eigenaar ze aanzet (schakelaars.json)
+        if "bijschrift_zoekwoord" in aan:
+            info["zoekregel"] = d.zoekregel(z["techniek"], info["vraag"], d.tellen_van(z)); info["hashtags"] = d.hashtags(z["techniek"])
+        if "alt_tekst" in aan:
+            json.dump(d.alt_teksten(z, extra, sorted(f.name for f in doel.glob("*.jpg"))), open(doel / "alt.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         json.dump(info, open(doel / "info.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=list)
     shutil.rmtree(tmp)
     return ok

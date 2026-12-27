@@ -1,0 +1,10 @@
+{
+ "uitleg": "Zet nieuwe onderdelen aan of uit. Alleen true telt; alles wat ontbreekt staat uit. Omzetten mag alleen als de eigenaar daar zelf om vraagt. Wat elke schakelaar doet staat in .claude/skills/dagkrant/SKILL.md onder Schakelaars.",
+ "reels": false,
+ "reel_van_de_avond": false,
+ "cover_vraag": false,
+ "slotuitdaging": false,
+ "bijschrift_zoekwoord": false,
+ "alt_tekst": false,
+ "weekrapport_meetpunten": false
+}
