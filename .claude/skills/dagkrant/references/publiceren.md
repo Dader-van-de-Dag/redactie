@@ -24,7 +24,7 @@ Een Reel heeft twee adressen, altijd met de commit-SHA: `https://raw.githubuserc
 - Oplossing (2.0-editie: alleen de reactie, de oplossing zit al in de carousel): `create_story` met 03-oplossing.jpg en een reactie onder de post van gisteren.
 - Reacties: comments-acties (antwoorden, verbergen).
 - Reel (alleen met schakelaar `reels`): actie `create_video_post` met `video_url`, `cover_url`, `caption`, `share_to_feed: true`, `is_ai_generated: true`. De Reel staat meteen online; een concept bestaat niet. Daarna `create_comment` met de tekst uit `reactie.txt`. Alle stappen: SKILL.md, Reels.
-- Alt-tekst (alleen met schakelaar `alt_tekst`): geef in `create_carousel_post` bij elke dia in `items[]` naast `image_url` ook `alt_text` mee, uit `edities/NNN/alt.json` (bestandsnaam → tekst, hooguit 1000 tekens).
+- Alt-tekst (alleen met schakelaar `alt_tekst`): geef in `create_carousel_post` bij elke dia in `items[]` naast `image_url` ook `alt_text` mee, uit `edities/NNN/alt.json` (bestandsnaam → tekst, hooguit 1000 tekens). Heeft de editie geen `alt.json`, plaats dan zonder alt-tekst.
 - Fout? Eén keer opnieuw. Tweede fout: logboek → Mislukt + foutmelding. Niet via een andere route posten zonder akkoord van de eigenaar.
 - Cijfers voor Stand en Weekrapport: `get_data` op dezelfde connector; check velden met `get_fields`.
 
