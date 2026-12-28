@@ -593,8 +593,11 @@ def zaaknummer(z):
 
 
 def zoekregel(techniek, vraag, n):
-    """De eerste regel van het bijschrift: eerst de woorden waarop mensen zoeken, dan de vraag en de tijd."""
-    return f"Dagpuzzel ({ZOEKWOORD.get(techniek, 'puzzel')}): {vraag} Lukt het jou {tijd(n, vraag=True)}?"
+    """De eerste regel van het bijschrift: eerst de woorden waarop mensen zoeken, dan de vraag en de tijd.
+    Bij Ooggetuige staat de vraag er niet in: wie hem vooraf leest, weet waar hij op moet letten en dan is de geheugentest weg."""
+    zoek = ZOEKWOORD.get(techniek, "puzzel")
+    if techniek == "Ooggetuige": return f"Dagpuzzel ({zoek}): Onthoud dit beeld in 5 tellen. Weet jij daarna het antwoord?"
+    return f"Dagpuzzel ({zoek}): {vraag} Lukt het jou {tijd(n, vraag=True)}?"
 
 
 def hashtags(techniek):

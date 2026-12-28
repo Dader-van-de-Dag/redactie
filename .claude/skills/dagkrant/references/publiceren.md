@@ -54,6 +54,8 @@ Bonus: welke echte plaats is [Plaats]?
 Dagpuzzel [NNN] · De Krant van [Plaats]. Fictie, losjes naar echt nieuws. Gemaakt met AI. Tekeningen: Twemoji (CC-BY 4.0).
 [hashtags, bv. #dagpuzzel #puzzel #breinbreker #spiegelpuzzel #raadsel]
 ```
+Het aantal tellen in de doorstuurvraag is dat van de laatste dia (bij een minuut: "binnen een minuut"). Bij Ooggetuige noemt de zoekregel de vraag niet, en jij ook niet in de teaser: dia 1 is alleen kijken, de vraag komt pas op dia 2. Keurt `mix.py keur` het bijschrift af, dan staat in de melding de regel die er letterlijk moet staan.
+
 Het bijschrift van een Reel schrijft `reel.py` zelf, in dezelfde vorm.
 
 ## Weekrapport met schakelaar `weekrapport_meetpunten`

@@ -59,8 +59,8 @@ def keur_proeven(p, l, i, aan):
     if "bijschrift_zoekwoord" in aan:
         tekst = (p / "caption.txt").read_text(encoding="utf-8").strip() if (p / "caption.txt").is_file() else ""
         if not i.get("zoekregel"): fout.append(f"{l.upper()}: info.json heeft geen zoekregel (draai maak.py opnieuw)")
-        elif tekst.split("\n")[0].strip() != i["zoekregel"]: fout.append(f"{l.upper()}: caption.txt begint niet met de zoekregel uit info.json")
-        if i.get("hashtags") and i["hashtags"] not in tekst: fout.append(f"{l.upper()}: caption.txt mist de hashtags uit info.json")
+        elif tekst.split("\n")[0].strip() != i["zoekregel"]: fout.append(f"{l.upper()}: caption.txt moet beginnen met precies deze regel (zoekregel in info.json): {i['zoekregel']}")
+        if i.get("hashtags") and i["hashtags"] not in tekst: fout.append(f"{l.upper()}: caption.txt mist precies deze hashtags (hashtags in info.json): {i['hashtags']}")
     if "alt_tekst" in aan:
         try: alt = json.load(open(p / "alt.json", encoding="utf-8"))
         except (OSError, ValueError): alt = {}
