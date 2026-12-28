@@ -2,9 +2,6 @@
  "uitleg": "Wachtrij van Reels. Aan de beurt is de bovenste met voorrang (de verse Reel van vannacht), anders de bovenste. Beheer met .claude/skills/dagkrant/scripts/reelrij.py; werkwijze in SKILL.md, modus Reel.",
  "wachtrij": [
   {
-   "bron": "003-D"
-  },
-  {
    "bron": "004-B",
    "nieuws": "Uit een voortuin verdween een verlicht kersthert van drie meter. Het gezin noemde hem Henk."
   },
@@ -70,5 +67,12 @@
    "nieuws": "Van een bronzen kunstwerk op een landgoed verdween het bovenste deel. Het onderste deel bleef staan."
   }
  ],
- "geplaatst": []
+ "geplaatst": [
+  {
+   "bron": "003-D",
+   "datum": "2026-12-28",
+   "media_id": "18119351135198998",
+   "permalink": "https://www.instagram.com/reel/DhfOD-oBf5V/"
+  }
+ ]
 }
