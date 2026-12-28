@@ -1,0 +1,18 @@
+{
+ "techniek": "Eén is anders",
+ "plaats": "Eendattle",
+ "kop": "12.209 badeendjes",
+ "echt_plaats": "Seattle (VS)",
+ "nieuws": "Een vrouw heeft 12.209 badeendjes en breekt haar eigen wereldrecord. In 1996 kocht ze er een paar voor de badkamer. Bij zeven wilde ze eigenlijk stoppen.",
+ "bron": "Guinness World Records, 16 december 2026",
+ "url": "https://www.guinnessworldrecords.com/news/2026/12/american-collector-breaks-her-own-rubber-duck-record-with-12000-items-in-quack-stack",
+ "vraag": "Welk eendje mist zijn vleugel?",
+ "controle": {
+  "aantal": 56,
+  "plek": [
+   6,
+   4
+  ],
+  "uniek": true
+ }
+}

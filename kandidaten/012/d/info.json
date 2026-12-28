@@ -1,0 +1,22 @@
+{
+ "techniek": "Kubus",
+ "plaats": "Rendierwicken",
+ "kop": "Pakje zonder naam",
+ "echt_plaats": "Wicken (Engeland)",
+ "nieuws": "Bij een kroeg verdwenen twee rendieren uit de kerstversiering. Later kwam er een pakje zonder afzender. Er zaten twee nieuwe rendieren in. Van wie, weet niemand.",
+ "bron": "SWNS, 24 december 2026",
+ "url": "https://discover.swns.com/2026/12/secret-santa-saves-the-day-after-grinch-thieves-steal-villages-christmas-reindeer/",
+ "vraag": "Welke kubus vouw je hiervan?",
+ "controle": {
+  "antwoord": "E",
+  "uniek": true,
+  "soorten": {
+   "A": "tegenover",
+   "B": "spiegel",
+   "C": "tegenover",
+   "D": "spiegel",
+   "E": "goed",
+   "F": "spiegel"
+  }
+ }
+}

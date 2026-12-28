@@ -1,0 +1,21 @@
+{
+ "techniek": "Sudoku",
+ "plaats": "Blafda",
+ "kop": "Cadeaus in het asiel",
+ "echt_plaats": "Breda (Brabant)",
+ "nieuws": "Dieren in het asiel krijgen ook kerstcadeaus. Een vrouw zette een doos neer in de kapsalon waar ze werkt. Haar auto zat daarna vol spullen voor de dieren.",
+ "bron": "Omroep Brabant, 24 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040888/kerst-in-het-asiel-deze-dieren-krijgen-ook-cadeaus-onder-de-boom",
+ "vraag": "Wat hoort op het vraagteken?",
+ "controle": {
+  "antwoord": "F",
+  "vast": 10,
+  "kandidaten_vraag": 4,
+  "uniek": true,
+  "vraag": [
+   4,
+   5
+  ],
+  "symbool": "1f9f8"
+ }
+}

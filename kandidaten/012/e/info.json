@@ -1,0 +1,17 @@
+{
+ "techniek": "Doolhof",
+ "plaats": "Wasbeeronto",
+ "kop": "Wasbeer in de zaak",
+ "echt_plaats": "Toronto (Canada)",
+ "nieuws": "Een wasbeer wandelde een platenzaak binnen. Het personeel bracht hem rustig naar de deur en zei: bedankt voor je bezoek. Buiten hielp de politie hem verder.",
+ "bron": "IBTimes UK, 15 december 2026",
+ "url": "https://www.ibtimes.co.uk/toronto-raccoon-record-store-christmas-shopping-1838820",
+ "vraag": "Door welke deur kan hij eruit?",
+ "controle": {
+  "antwoord": "A",
+  "weglengte": 54,
+  "uniek": true,
+  "ingangen": 4,
+  "zin": "via ingang A"
+ }
+}

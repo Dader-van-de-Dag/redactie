@@ -1,0 +1,32 @@
+{
+ "techniek": "Patroon",
+ "plaats": "Slurinda",
+ "kop": "Olifant op sleeptouw",
+ "echt_plaats": "Kirinda (Sri Lanka)",
+ "nieuws": "Een olifant was te ver de zee in geraakt. Duikers van de marine sleepten hem met een rubberboot naar de kant. Dat duurde bijna een uur.",
+ "bron": "The Peninsula, 27 december 2026",
+ "url": "https://thepeninsulaqatar.com/article/27/12/2026/sri-lankan-navy-rescues-elephant-from-drowning-off-kirinda-coast",
+ "vraag": "Wat hoort op het vraagteken?",
+ "controle": {
+  "antwoord": "D",
+  "uniek": true,
+  "aantallen": [
+   [
+    1,
+    1,
+    2
+   ],
+   [
+    3,
+    1,
+    4
+   ],
+   [
+    4,
+    2,
+    6
+   ]
+  ],
+  "zin": "4 + 2 = 6"
+ }
+}

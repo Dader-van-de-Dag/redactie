@@ -1,0 +1,17 @@
+{
+ "techniek": "Zoek 'm",
+ "plaats": "Katmond",
+ "kop": "Kat in de kerstboom",
+ "echt_plaats": "Helmond (Brabant)",
+ "nieuws": "In het asiel staat een kerstboom, en dat weten de katten Mars en Skittles ook. Ze klimmen er hoog in. Ook andere asieldieren in Brabant kregen iets lekkers of speelgoed.",
+ "bron": "Omroep Brabant, 24 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040888/kerst-in-het-asiel-deze-dieren-krijgen-ook-cadeaus-onder-de-boom",
+ "vraag": "Waar zit de kat?",
+ "controle": {
+  "zichtbaar": 0.14,
+  "aantal": 31,
+  "lokkers": 3,
+  "uniek": true,
+  "maat_op_telefoon": 44
+ }
+}

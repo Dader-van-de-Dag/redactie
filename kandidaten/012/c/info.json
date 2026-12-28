@@ -1,0 +1,16 @@
+{
+ "techniek": "Wie was het?",
+ "plaats": "DeKerstland",
+ "kop": "Kerstman omver",
+ "echt_plaats": "DeLand (Florida, VS)",
+ "nieuws": "Drie jonge beren gooiden een kerstman op een tractor om. Het was al de tweede keer in ruim een week. De camera bij het huis filmde alles.",
+ "bron": "Yahoo, 23 december 2026",
+ "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/surveillance-video-bears-behaving-more-234222489.html",
+ "vraag": "Wie gooide de kerstman om?",
+ "controle": {
+  "antwoord": "E",
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "zin": "wel hoed, geen bril, geen strik, wel roos"
+ }
+}

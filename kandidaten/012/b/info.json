@@ -1,0 +1,16 @@
+{
+ "techniek": "Onderop",
+ "plaats": "Stamdorst",
+ "kop": "Oranje boomstam",
+ "echt_plaats": "Dorst (Brabant)",
+ "nieuws": "Een wandelaar zag in het bos een feloranje boomstam. Het is geen verf, maar een alg. Die kwam rond 2000 uit Zuid-Europa en doet levende bomen geen kwaad.",
+ "bron": "Omroep Brabant, 27 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040957/rene-ziet-een-feloranje-boomstam-in-het-bos-frans-weet-hoe-dat-komt",
+ "vraag": "Welke stam ligt helemaal onderop?",
+ "controle": {
+  "antwoord": "K",
+  "uniek": true,
+  "kruisingen": 23,
+  "zin": "stam K ligt overal onder"
+ }
+}
