@@ -1,0 +1,19 @@
+{
+ "techniek": "Verstopveld",
+ "plaats": "Sleutelburg",
+ "kop": "Sleutels in het park",
+ "echt_plaats": "Tilburg (Brabant)",
+ "nieuws": "In een park vond de politie een hele berg spullen, waaronder sleutels en telefoons. Van de eigenaars geen spoor. Hoe alles daar kwam, weet niemand.",
+ "bron": "Omroep Brabant, 26 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040994/veel-sleutels-en-telefoons-gevonden-in-westerpark-maar-niemand-te-bekennen",
+ "vraag": "Onder welke letter ligt een sleutel?",
+ "controle": {
+  "antwoord": "B",
+  "uniek": true,
+  "indelingen": 2,
+  "cijfers": 14,
+  "zin": "het ligt onder B"
+ },
+ "zoekregel": "Dagpuzzel (logische puzzel): Onder welke letter ligt een sleutel? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #logischepuzzel #raadsel"
+}

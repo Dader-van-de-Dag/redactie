@@ -1,0 +1,18 @@
+{
+ "techniek": "Spring mee",
+ "plaats": "Hertceville",
+ "kop": "Hert in de super",
+ "echt_plaats": "Graceville (Florida, VS)",
+ "nieuws": "Een hertje liep een supermarkt binnen, langs de kassa en door naar de vleeswaren. Een medewerker bracht het via de nooduitgang naar buiten. Niemand raakte gewond.",
+ "bron": "WSFA, 22 december 2026",
+ "url": "https://wsfa.com/2026/12/22/deer-runs-through-graceville-piggly-wiggly-escorted-out-by-employee",
+ "vraag": "Welke start komt bij de deur?",
+ "controle": {
+  "antwoord": "D",
+  "uniek": true,
+  "sprongen": 8,
+  "zin": "8 sprongen en je bent er"
+ },
+ "zoekregel": "Dagpuzzel (logische puzzel): Welke start komt bij de deur? Lukt het jou in 20 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #logischepuzzel #raadsel"
+}

@@ -1,0 +1,18 @@
+{
+ "techniek": "Gedraaid",
+ "plaats": "Puzzelerveld",
+ "kop": "Wie puzzelt het snelst?",
+ "echt_plaats": "Lemelerveld (Overijssel)",
+ "nieuws": "Op het dorpskampioenschap legpuzzelen streden 66 teams. De winnaars legden 1.000 stukjes in 59 minuten en 30 seconden. Hun teamnaam: PastNie.",
+ "bron": "Sukerbiet.nl, 28 december 2026",
+ "url": "https://www.sukerbiet.nl/team-pastnie-wint-tweede-lemelervelds-kampioenschap-legpuzzelen/",
+ "vraag": "Welk stukje is een spiegelbeeld?",
+ "controle": {
+  "antwoord": "E",
+  "uniek": true,
+  "cellen": 6,
+  "zin": "de rest is alleen gedraaid"
+ },
+ "zoekregel": "Dagpuzzel (ruimtelijk inzicht): Welk stukje is een spiegelbeeld? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #ruimtelijkinzicht #raadsel"
+}

@@ -1,0 +1,21 @@
+{
+ "techniek": "Rebus",
+ "plaats": "Tilveerburg",
+ "kop": "Gered uit de lucht",
+ "echt_plaats": "Tilburg (Brabant)",
+ "nieuws": "Wandelaars zagen een buizerd boven een vijver hangen, vast in vislijn. De brandweer zaagde hem los. Hij viel in het water, zwom naar de kant en was vrij.",
+ "bron": "Omroep Brabant, 28 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6041206/buizerd-bungelt-aan-visdraad-brandweer-schiet-te-hulp",
+ "vraag": "Welke vogel staat hier?",
+ "controle": {
+  "antwoord": "BUIZERD",
+  "uniek": true,
+  "stukken": [
+   "BUIZ",
+   "ER",
+   "D"
+  ]
+ },
+ "zoekregel": "Dagpuzzel (rebus): Welke vogel staat hier? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #rebus #raadsel"
+}

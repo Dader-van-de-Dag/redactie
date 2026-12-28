@@ -1,0 +1,24 @@
+{
+ "techniek": "Weegschaal",
+ "plaats": "Kilomond",
+ "kop": "Kat op dieet",
+ "echt_plaats": "Richmond (Virginia, VS)",
+ "nieuws": "Kater Patches woog ruim 18 kilo toen hij uit het asiel kwam. Nu is hij nog zo'n 8 kilo. Eerst kon hij amper lopen, nu springt hij op de meubels.",
+ "bron": "Patch, 22 december 2026",
+ "url": "https://patch.com/virginia/across-va/once-40-pound-va-cat-who-went-viral-closing-weight-loss-goal",
+ "vraag": "Hoeveel muizen houden dit recht?",
+ "controle": {
+  "antwoord": "9",
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "gewichten": [
+   10,
+   8,
+   4,
+   2
+  ],
+  "zin": "9 stuks houden het in balans"
+ },
+ "zoekregel": "Dagpuzzel (rekenraadsel): Hoeveel muizen houden dit recht? Lukt het jou in 20 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #rekenraadsel #raadsel"
+}

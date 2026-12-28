@@ -1,0 +1,18 @@
+{
+ "techniek": "Woordzoeker",
+ "plaats": "Vindtrecht",
+ "kop": "Knuffel zoekt baas",
+ "echt_plaats": "Utrecht",
+ "nieuws": "In treinen en op stations bleven dit jaar bijna 63.000 spullen liggen, vooral oortjes. Er was ook een trampoline bij. Vijf knuffels zochten nog hun baasje.",
+ "bron": "NS, 7 december 2026",
+ "url": "https://nieuws.ns.nl/deze-vijf-verloren-knuffels-willen-het-liefst-weer-thuis-zijn/",
+ "vraag": "Welk woord staat er niet in?",
+ "controle": {
+  "antwoord": "G",
+  "woord": "KONIJN",
+  "uniek": true,
+  "zin": "konijn staat er niet in"
+ },
+ "zoekregel": "Dagpuzzel (woordzoeker): Welk woord staat er niet in? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #woordzoeker #raadsel"
+}

@@ -1,0 +1,67 @@
+{
+ "letter": "i",
+ "waarom": "Gisteren puzzelden 66 teams in Lemelerveld om de titel, en de winnaars heten PastNie: een puzzel over puzzelaars, zonder iets gevoeligs in het bericht. Je snapt meteen wat je moet doen, maar het spiegelbeeld vind je pas als je de stukjes in je hoofd draait.",
+ "reserve": "a",
+ "scores": {
+  "a": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "b": {
+   "nieuws": 5,
+   "puzzel": 3,
+   "beeld": 4,
+   "fris": 2
+  },
+  "c": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "d": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 4,
+   "fris": 5
+  },
+  "e": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "f": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "g": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "h": {
+   "nieuws": 2,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "i": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "j": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 3,
+   "fris": 5
+  }
+ }
+}

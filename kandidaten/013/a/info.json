@@ -1,0 +1,19 @@
+{
+ "techniek": "Volg de draad",
+ "plaats": "Draadburg",
+ "kop": "Vogel aan de lijn",
+ "echt_plaats": "Tilburg (Brabant)",
+ "nieuws": "Een buizerd hing met één vleugel aan een vislijn boven een vijver. Een brandweerman stapte het water in en zaagde de lijn door. De vogel zwom zelf naar de kant.",
+ "bron": "Omroep Brabant, 28 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6041206/buizerd-bungelt-aan-visdraad-brandweer-schiet-te-hulp",
+ "vraag": "Welke lijn zit aan de vogel vast?",
+ "controle": {
+  "antwoord": "C",
+  "kruisingen": 7,
+  "min_hoek": 19,
+  "uniek": true,
+  "recht_boven": false
+ },
+ "zoekregel": "Dagpuzzel (volg de lijn): Welke lijn zit aan de vogel vast? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #volgdelijn #raadsel"
+}

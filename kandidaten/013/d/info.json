@@ -1,0 +1,19 @@
+{
+ "techniek": "Ooggetuige",
+ "plaats": "Beeldvossemeer",
+ "kop": "Beeld komt terug",
+ "echt_plaats": "Nieuw-Vossemeer (Brabant)",
+ "nieuws": "Het bronzen beeld Merijntje werd in februari gestolen en nooit gevonden. Het dorp zamelde 6.000 euro in. Op 15 januari komt er een nieuw beeld te staan.",
+ "bron": "Omroep Brabant, 28 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6041171/nieuw-vossemeer-krijgt-zijn-beroemdste-inwoner-weer-terug",
+ "vraag": "Welk dier keek toe?",
+ "controle": {
+  "antwoord": "B",
+  "vraag": "Welk dier keek toe?",
+  "zin": "De kat.",
+  "uniek": true,
+  "soort": "kijker"
+ },
+ "zoekregel": "Dagpuzzel (geheugentest): Onthoud dit beeld in 5 tellen. Weet jij daarna het antwoord?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #geheugentest #raadsel"
+}

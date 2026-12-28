@@ -1,0 +1,33 @@
+{
+ "techniek": "Schaduwspel",
+ "plaats": "Dolfijnstaston",
+ "kop": "Dolfijn krijgt lift",
+ "echt_plaats": "Thurstaston (Engeland)",
+ "nieuws": "Een dolfijn lag vast op het strand. Redders tilden hem op een hovercraft en brachten hem naar dieper water. Daar lieten ze hem vrij.",
+ "bron": "Deeside.com, 28 december 2026",
+ "url": "https://deeside.com/stranded-dolphin-released-after-rescue-on-wirral-side-of-dee-estuary",
+ "vraag": "Welke schaduw is van de dolfijn?",
+ "controle": {
+  "antwoord": "A",
+  "uniek": true,
+  "soorten": {
+   "A": "goed",
+   "B": "snuit",
+   "C": "rugvin",
+   "D": "staart",
+   "E": "borstvin",
+   "F": "spiegel"
+  },
+  "hoeken": [
+   300,
+   240,
+   0,
+   120,
+   180,
+   60
+  ],
+  "zin": "de rest mist iets of is gespiegeld"
+ },
+ "zoekregel": "Dagpuzzel (schaduwpuzzel): Welke schaduw is van de dolfijn? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #schaduwpuzzel #raadsel"
+}
