@@ -59,7 +59,7 @@ Het aantal tellen in de doorstuurvraag is dat van de laatste dia (bij een minuut
 Het bijschrift van een Reel schrijft `reel.py` zelf, in dezelfde vorm.
 
 ## Weekrapport met schakelaar `weekrapport_meetpunten`
-1. `python3 .claude/skills/dagkrant/scripts/meet.py --velden` geeft de velden. Haal ze op met `get_data` (connector `instagram`, account `detectiveduif`, laatste 30 dagen): één keer de velden per post en één keer de velden per dag. Bewaar de twee antwoorden als `posts.json` en `dagen.json` buiten de repo. De velden "alleen carrousels" geven bij een Reel een fout; vraag ze apart op voor de carrousels of laat ze weg.
+1. `python3 .claude/skills/dagkrant/scripts/meet.py --velden` geeft de velden. Haal ze op met `get_data` (connector `instagram`, account `detectiveduif`, laatste 30 dagen): één keer de velden per post en één keer de velden per dag. Bewaar de twee antwoorden als `posts.json` en `dagen.json` buiten de repo. De twee extra velden per post (profielbezoek en nieuwe volgers) mogen in dezelfde aanvraag mee: ze werken ook met een Reel erbij (getest op 28-12-2026).
 2. `python3 .claude/skills/dagkrant/scripts/meet.py posts.json dagen.json --schrijf` geeft zeven vaste regels en zet de week in `cijfers/weken.csv`. Commit en push dat bestand. Kan de taak niet pushen: laat `--schrijf` weg en geef `--vorige-volgers N` mee uit het vorige rapport in het logboek.
 3. Zet de regels letterlijk in het logboek. Zet eronder wat de proef van vorige week opleverde en één proef voor de komende week: verander één ding tegelijk, anders weet je niet wat werkte.
 4. Staat er BESLISMOMENT in het rapport: leg de eigenaar de keuze voor en verander zelf niets.
