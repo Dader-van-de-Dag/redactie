@@ -1,0 +1,88 @@
+{
+ "bron": "004-E",
+ "techniek": "Welk stukje past?",
+ "plaats": "Bronzassen",
+ "echt_plaats": "Assen (Drenthe)",
+ "tellen": 15,
+ "teksten": {
+  "haak": "Welk stukje past in het gat?",
+  "vraag": "Welk stukje past in het gat?",
+  "vraag2": "Dit stukje sluit overal aan.",
+  "ballon": "Roekoe. Eén past precies.",
+  "ballon2": "Roekoe. Het park is weer heel.",
+  "nieuws": "Van een bronzen kunstwerk op een landgoed verdween het bovenste deel. Het onderste deel bleef staan.",
+  "antwoord": "C"
+ },
+ "url": "https://www.drentsnieuws.nl/112/18360-deel-van-bronzen-kunstwerk-verdwenen-op-landgoed-valkenstijn",
+ "duur": 26.35,
+ "kop": {
+  "vraag": [
+   100,
+   2
+  ],
+  "opl": [
+   100,
+   2
+  ]
+ },
+ "tijdlijn": [
+  [
+   "vraag",
+   0.0,
+   15.0
+  ],
+  [
+   "wis",
+   15.0,
+   16.3
+  ],
+  [
+   "meng",
+   16.3,
+   16.55
+  ],
+  [
+   "opl",
+   16.55,
+   19.55
+  ],
+  [
+   "meng2",
+   19.55,
+   19.85
+  ],
+  [
+   "echt",
+   19.85,
+   26.35
+  ]
+ ],
+ "zonder_oplossing": false,
+ "geluid": {
+  "piek": 0.8,
+  "rms": 0.0406,
+  "seconden": 26.35
+ },
+ "beelden": 790,
+ "mp4": {
+  "top": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "elst": false,
+  "codecs": [
+   "avc1",
+   "mp4a"
+  ],
+  "duur": 26.368,
+  "maat": [
+   1080,
+   1920
+  ],
+  "mb": 2.28
+ },
+ "fout": [],
+ "ok": true
+}

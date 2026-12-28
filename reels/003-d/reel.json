@@ -1,0 +1,88 @@
+{
+ "bron": "003-D",
+ "techniek": "Zoek 'm",
+ "plaats": "Lichtaska",
+ "echt_plaats": "Alaska (VS)",
+ "tellen": 15,
+ "teksten": {
+  "haak": "Waar is de eland?",
+  "vraag": "Waar is de eland?",
+  "vraag2": "Daar staat hij.",
+  "ballon": "Roekoe. Ik zie 'm al.",
+  "ballon2": "Roekoe. Tussen de dennen!",
+  "nieuws": "Twee elanden vochten in een voortuin. Eén liep daarna weg met kerstlampjes om zijn gewei.",
+  "antwoord": null
+ },
+ "url": "https://www.upi.com/Odd_News/2026/12/16/alaska-moose-fight-christmas-lights/2951797442465",
+ "duur": 26.35,
+ "kop": {
+  "vraag": [
+   112,
+   1
+  ],
+  "opl": [
+   112,
+   1
+  ]
+ },
+ "tijdlijn": [
+  [
+   "vraag",
+   0.0,
+   15.0
+  ],
+  [
+   "wis",
+   15.0,
+   16.3
+  ],
+  [
+   "meng",
+   16.3,
+   16.55
+  ],
+  [
+   "opl",
+   16.55,
+   19.55
+  ],
+  [
+   "meng2",
+   19.55,
+   19.85
+  ],
+  [
+   "echt",
+   19.85,
+   26.35
+  ]
+ ],
+ "zonder_oplossing": false,
+ "geluid": {
+  "piek": 0.8,
+  "rms": 0.0406,
+  "seconden": 26.35
+ },
+ "beelden": 790,
+ "mp4": {
+  "top": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "elst": false,
+  "codecs": [
+   "avc1",
+   "mp4a"
+  ],
+  "duur": 26.368,
+  "maat": [
+   1080,
+   1920
+  ],
+  "mb": 1.82
+ },
+ "fout": [],
+ "ok": true
+}

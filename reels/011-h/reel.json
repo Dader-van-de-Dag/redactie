@@ -1,0 +1,88 @@
+{
+ "bron": "011-H",
+ "techniek": "Tel mee",
+ "plaats": "Kwakbush",
+ "echt_plaats": "Rosebush (Wales)",
+ "tellen": 20,
+ "teksten": {
+  "haak": "Hoeveel eenden tel je?",
+  "vraag": "Hoeveel eenden tel je?",
+  "vraag2": "Het zijn er 25.",
+  "ballon": "Roekoe. Zwanen tellen niet.",
+  "ballon2": "Roekoe. 25 stuks, ik telde twee keer.",
+  "nieuws": "Voor tweede kerstdag stond in dit dorp een eendenrace op het programma. Een eend inschrijven kostte één pond.",
+  "antwoord": "25"
+ },
+ "url": "https://pembrokeshire-herald.com/160451/rosebush-boxing-day-duck-race-2026/",
+ "duur": 31.35,
+ "kop": {
+  "vraag": [
+   100,
+   2
+  ],
+  "opl": [
+   112,
+   1
+  ]
+ },
+ "tijdlijn": [
+  [
+   "vraag",
+   0.0,
+   20.0
+  ],
+  [
+   "wis",
+   20.0,
+   21.3
+  ],
+  [
+   "meng",
+   21.3,
+   21.55
+  ],
+  [
+   "opl",
+   21.55,
+   24.55
+  ],
+  [
+   "meng2",
+   24.55,
+   24.85
+  ],
+  [
+   "echt",
+   24.85,
+   31.35
+  ]
+ ],
+ "zonder_oplossing": false,
+ "geluid": {
+  "piek": 0.8,
+  "rms": 0.0376,
+  "seconden": 31.35
+ },
+ "beelden": 940,
+ "mp4": {
+  "top": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "elst": false,
+  "codecs": [
+   "avc1",
+   "mp4a"
+  ],
+  "duur": 31.36,
+  "maat": [
+   1080,
+   1920
+  ],
+  "mb": 2.48
+ },
+ "fout": [],
+ "ok": true
+}

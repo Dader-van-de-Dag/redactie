@@ -1,0 +1,78 @@
+{
+ "uitleg": "Wachtrij van Reels. Aan de beurt is de bovenste met voorrang (de verse Reel van vannacht), anders de bovenste. Beheer met .claude/skills/dagkrant/scripts/reelrij.py; werkwijze in SKILL.md, modus Reel.",
+ "wachtrij": [
+  {
+   "bron": "004-B",
+   "nieuws": "Uit een voortuin verdween een verlicht kersthert van drie meter. Het gezin noemde hem Henk."
+  },
+  {
+   "bron": "003-E"
+  },
+  {
+   "bron": "011-D"
+  },
+  {
+   "bron": "009-D"
+  },
+  {
+   "bron": "010-C",
+   "nieuws": "Een hert zat vast in een touw. Het trok zich los en liep twee agenten omver. Die konden erom lachen."
+  },
+  {
+   "bron": "011-H"
+  },
+  {
+   "bron": "008-A",
+   "nieuws": "Een kalf zakte weg in een gat in de grond. Een redder vond het in een kamertje boven een grot."
+  },
+  {
+   "bron": "005-B",
+   "nieuws": "Midden in Manhattan dook een zeldzame rode vos op. Hij ontweek taxi's en werd veilig gevangen."
+  },
+  {
+   "bron": "009-C",
+   "nieuws": "In een huis in aanbouw lag een enorme varaan op de dakbalken. Een vanger pakte hem bij zijn staart."
+  },
+  {
+   "bron": "010-E",
+   "nieuws": "Een Japanse robot loste een puzzelkubus op in 0,081 seconde. Knipperen met je ogen duurt langer."
+  },
+  {
+   "bron": "006-A",
+   "nieuws": "Een jonge chimpansee klom over twee hekken van bijna vier meter en stak een snelweg over."
+  },
+  {
+   "bron": "007-E",
+   "nieuws": "Een emoe rende over straat. Hij werd gevangen met een koptelefoonhoes over zijn kop."
+  },
+  {
+   "bron": "011-F",
+   "nieuws": "In Milaan stond een trein van chocola van ruim 55 meter. De makers sneden zo'n 5000 stukken met de hand."
+  },
+  {
+   "bron": "007-A",
+   "nieuws": "Twee geiten liepen langs de provinciale weg. Ze werden teruggebracht en ontsnapten prompt nog een keer."
+  },
+  {
+   "bron": "004-C",
+   "nieuws": "Een schaap ontsnapte op 10 november. Ruim vijf weken later liep het nog steeds vrij rond in de bossen."
+  },
+  {
+   "bron": "008-B",
+   "haak": "Vind jij 3 van de 7 verschillen?",
+   "nieuws": "Een jonge kat zat meer dan een dag hoog in een boom. De brandweer kwam met een hoogwerker."
+  },
+  {
+   "bron": "004-E",
+   "nieuws": "Van een bronzen kunstwerk op een landgoed verdween het bovenste deel. Het onderste deel bleef staan."
+  }
+ ],
+ "geplaatst": [
+  {
+   "bron": "003-D",
+   "datum": "2026-12-28",
+   "media_id": "18119351135198998",
+   "permalink": "https://www.instagram.com/reel/DhfOD-oBf5V/"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "bron": "008-B",
+ "techniek": "Verschillen",
+ "plaats": "Miaunton",
+ "echt_plaats": "Taunton (Engeland)",
+ "tellen": 20,
+ "teksten": {
+  "haak": "Vind jij 3 van de 7 verschillen?",
+  "vraag": "Zoek de 7 verschillen.",
+  "vraag2": "Deze 7 dingen zijn anders.",
+  "ballon": "Roekoe. Eén is de zaak zelf.",
+  "ballon2": "Roekoe. De kat is eruit!",
+  "nieuws": "Een jonge kat zat meer dan een dag hoog in een boom. De brandweer kwam met een hoogwerker.",
+  "antwoord": null
+ },
+ "url": "https://www.upi.com/Odd_News/2026/12/23/devon-and-somerset-taunton-kitten-tree/4271798038062",
+ "duur": 31.35,
+ "kop": {
+  "vraag": [
+   100,
+   2
+  ],
+  "opl": [
+   100,
+   2
+  ]
+ },
+ "tijdlijn": [
+  [
+   "vraag",
+   0.0,
+   20.0
+  ],
+  [
+   "wis",
+   20.0,
+   21.3
+  ],
+  [
+   "meng",
+   21.3,
+   21.55
+  ],
+  [
+   "opl",
+   21.55,
+   24.55
+  ],
+  [
+   "meng2",
+   24.55,
+   24.85
+  ],
+  [
+   "echt",
+   24.85,
+   31.35
+  ]
+ ],
+ "zonder_oplossing": false,
+ "geluid": {
+  "piek": 0.8,
+  "rms": 0.0376,
+  "seconden": 31.35
+ },
+ "beelden": 940,
+ "mp4": {
+  "top": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "elst": false,
+  "codecs": [
+   "avc1",
+   "mp4a"
+  ],
+  "duur": 31.36,
+  "maat": [
+   1080,
+   1920
+  ],
+  "mb": 2.18
+ },
+ "fout": [],
+ "ok": true
+}

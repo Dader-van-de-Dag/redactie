@@ -1,6 +1,8 @@
 """Voorbeeld van kandidaten/NNN/maak.py met de technieken uit duif4.py. Kopieer, vervang ALLES door het nieuws van de dag en
 kies per versie een techniek uit `mix.py kies NNN`. De oudere technieken staan in kandidaten/008 t/m 010 (maak.py).
-Proefdruk van dit bestand: python3 .claude/skills/dagkrant/references/voorbeeld-maak.py /tmp/proef  (nooit in kandidaten/ zetten)"""
+Proefdruk van dit bestand: python3 .claude/skills/dagkrant/references/voorbeeld-maak.py /tmp/proef  (nooit in kandidaten/ zetten)
+Mag per versie erbij: tellen=20 (seconden op de cover en in de Reel, anders het aantal van de soort) en alt="één zin over de tekening"
+(voor de alt-tekst). Die doen pas iets als de schakelaar ervoor aan staat: zie SKILL.md, Schakelaars."""
 import pathlib, sys
 HIER = pathlib.Path(__file__).resolve().parent
 REPO = next(p for p in HIER.parents if (p / ".claude").is_dir())
