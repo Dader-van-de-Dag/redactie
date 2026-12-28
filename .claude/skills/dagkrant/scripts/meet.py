@@ -20,8 +20,8 @@ import argparse, csv, datetime, json, pathlib, statistics, sys
 VELDEN_POST = ["media_id", "timestamp", "media_type", "media_product_type", "media_permalink", "media_caption", "media_views", "media_reach",
                "media_like_count", "media_comments_count", "media_saved", "media_shares", "media_reel_avg_watch_time", "media_reel_skip_rate",
                "media_reel_total_watch_time"]
-# Alleen voor carrousels; bij een Reel geeft Instagram hierop een fout. Vraag ze in een tweede keer op (filter media_product_type = FEED)
-# of laat ze weg: het rapport werkt ook zonder.
+# Profielbezoek en nieuwe volgers per post. Neem ze mee in dezelfde aanvraag: ze werken ook met een Reel erbij (getest op 28-12-2026).
+# Het rapport werkt ook zonder.
 VELDEN_POST_CARROUSEL = ["media_id", "media_follows", "media_profile_visits"]
 VELDEN_DAG = ["date", "views", "views_followers", "views_non_followers", "reach_1d", "reach_followers", "reach_non_followers", "followers_count"]
 DOEL = {2: (75, 30), 4: (150, 50), 8: (250, 100)}     # week: (mediaan weergaven per Reel, volgers)
@@ -197,7 +197,7 @@ if __name__ == "__main__":
     ap.add_argument("--schrijf", action="store_true"); ap.add_argument("--velden", action="store_true")
     a = ap.parse_args()
     if a.velden:
-        print("Per post (get_data, last_30dT):", json.dumps(VELDEN_POST)); print("Alleen carrousels, mag ontbreken:", json.dumps(VELDEN_POST_CARROUSEL))
+        print("Per post (get_data, last_30dT):", json.dumps(VELDEN_POST)); print("Mag erbij in dezelfde aanvraag per post (profielbezoek; het rapport werkt ook zonder):", json.dumps(VELDEN_POST_CARROUSEL[1:]))
         print("Per dag (get_data, last_30dT):", json.dumps(VELDEN_DAG)); sys.exit(0)
     if not a.posts or not a.dagen: ap.error("geef posts.json en dagen.json")
     tot = datetime.date.fromisoformat(a.tot) if a.tot else datetime.date.today()

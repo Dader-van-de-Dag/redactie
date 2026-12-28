@@ -617,7 +617,7 @@ def alt_teksten(z, info, dias):
     for naam in dias:
         if "-kijk" in naam: t = f"Geheugentest van Detective Duif. Een bewakingsbeeld om vijf tellen te bekijken. {beeld}"
         elif "-vraag" in naam: t = f"De vraag bij het bewakingsbeeld: {vraag} Kies uit A, B of C."
-        elif "-zaak" in naam: t = f"Dagpuzzel van Detective Duif, een {zoek}. De vraag: {vraag} {beeld} De duif zegt: {z.get('ballon', '')}"
+        elif "-zaak" in naam: t = f"Dagpuzzel van Detective Duif ({zoek}). De vraag: {vraag} {beeld} De duif zegt: {z.get('ballon', '')}"
         elif "-opgelost" in naam: t = f"De oplossing van de puzzel. {vraag2}"
         elif "-echt" in naam: t = echt
         else: t = f"Dia van de dagpuzzel van Detective Duif, De Krant van {z['plaats']}."
