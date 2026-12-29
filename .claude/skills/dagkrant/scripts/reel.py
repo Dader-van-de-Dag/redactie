@@ -13,11 +13,12 @@ Opbouw: vraag met aftelklok, de oplossing schuift in beeld, de oplossing, en dan
 en het volgblok. Ooggetuige begint met vijf tellen kijken. In de map komen reel.mp4, omslag.jpg, caption.txt, reactie.txt,
 reel.json (instellingen en keuring), keurblad.jpg (vijf beelden naast elkaar) en keur/ met die beelden los (niet in git).
 
-Indeling van het beeld: het papier loopt van rand tot rand (geen donkere strook). Alles wat telt, ook de krantenkop,
-staat tussen y=292 en y=1620, en het speelveld is 890 breed. Dan valt er niets weg in de uitsnede voor de feed (4:5,
-y=285 tot 1635) en het profiel (3:4, y=240 tot 1680). Boven die zone zet Instagram zelf de accountnaam neer, eronder
-de naam, het bijschrift en het geluid, en rechts de knoppen. Daar staat dus alleen papier, met onderin een spoor van
-duivenpootjes als versiering: geen tekst, want die zou door de tekst van Instagram heen lopen."""
+Indeling van het beeld: de pagina vult het hele scherm van 9:16. Bovenaan staat alleen de accountnaam die Instagram
+zelf in de feed toont (tot ongeveer y=160). Direct daaronder begint de krant: de regel met de soort puzzel (y=178),
+de krantenkop (vanaf y=250), de vraag, het speelveld van 890 breed, de klok en de tekstballon. Alles wat gelezen moet
+worden staat boven y=1620: daaronder zet Instagram in de Reels-weergave de naam, het bijschrift en het geluid neer.
+In die onderste strook staat daarom geen tekst maar de Duif zelf, groot, met het spoor dat hij volgt. Het profielraster
+toont het midden van de omslag (3:4, y=240 tot 1680): de snede valt precies tussen de bovenste regel en de krantenkop."""
 import argparse, importlib.util, json, math, pathlib, re, shutil, struct, subprocess, sys, tempfile, wave
 
 HIER = pathlib.Path(__file__).resolve().parent
@@ -26,11 +27,15 @@ import duif2 as d
 import duif3, duif4  # noqa: laden hun CSS
 
 W, H, FPS = 1080, 1920, 30
-MY = 292                                   # bovenkant van de krantenkop: onder de accountnaam die Instagram in de feed toont
-KX, KB, KY, KH = 95, 890, 407, 1213        # kolom met de inhoud: links, breedte, boven, hoogte (loopt tot y=1620)
+BOVEN = 178                                # hier begint de krant: vlak onder de accountnaam die Instagram in de feed toont
+KX, KB = 95, 890                           # kolom met de inhoud: links en breedte
+LEES = 1620                                # tot hier alles wat gelezen moet worden; daaronder zet Instagram zijn eigen tekst
+GROND = 1852                               # hier staat de Duif
+DB = 330                                   # zo breed is de Duif onderin
+DH = round(DB * 260 / 220)                 # en zo hoog
 SCH = (KB - 12) / d.SW                     # het speelveld van 984 breed past zo in de kolom
 VH = round(d.SH * SCH)                     # hoogte van het speelveld in beeld
-ONDER = KY + KH                            # tot hier de inhoud; daaronder zet Instagram zijn eigen tekst
+ONDER = LEES
 ROOD, INK, WIT = (200, 16, 46), (26, 26, 26), (247, 244, 238)
 STERKNAAM = d.STERKNAAM
 
@@ -49,34 +54,47 @@ RCSS = f"""
 html,body{{margin:0;width:{W}px;height:{H}px;overflow:hidden}}
 .reel{{position:relative;width:{W}px;height:{H}px;background:{d.PAPIER};color:{d.INK};font-family:Serif4,Georgia,serif;overflow:hidden}}
 .rspoor{{position:absolute;left:0;top:0;width:{W}px;height:{H}px}}
-.rmast{{position:absolute;left:{KX}px;width:{KB}px;top:{MY}px;margin:0}}
-.kolom{{position:absolute;left:{KX}px;width:{KB}px;top:{KY}px;height:{KH}px;display:flex;flex-direction:column}}
-.rkopvak{{height:170px;margin:12px -53px 0;display:flex;align-items:center;justify-content:center;flex:none}}
-.rkop{{margin:0;width:100%;font-family:Abril;font-weight:400;font-size:104px;line-height:.98;text-align:center;text-wrap:balance}}
+.kolom{{position:absolute;left:{KX}px;width:{KB}px;top:{BOVEN}px;height:{LEES - BOVEN}px;display:flex;flex-direction:column}}
+.kolom .strip{{flex:none}}
+.rmast{{margin:24px 0 0;flex:none;font-size:50px;padding:8px 0 12px}}
+.rmast b{{font-size:80px;margin-left:12px}}
+.rkopvak{{flex:1;min-height:0;margin:8px -53px 0;display:flex;align-items:center;justify-content:center}}
+.rkop{{margin:0;width:100%;font-family:Abril;font-weight:400;font-size:112px;line-height:.98;text-align:center;text-wrap:balance}}
 .rkop.rood{{color:{d.ROOD}}}
-.rmid{{display:flex;justify-content:center;margin-top:12px;flex:none}}
-.rpil{{display:inline-flex;align-items:center;gap:14px;height:58px;background:{d.ROOD};color:{d.WIT};font-family:Plex;font-weight:600;font-size:34px;letter-spacing:.04em;text-transform:uppercase;padding:0 22px 0 16px;border-radius:12px;white-space:nowrap}}
-.rpil.ink{{background:{d.INK};padding:0 22px}}
-.rveld{{margin-top:14px;width:{KB}px;height:{VH + 12}px;border:6px solid {d.INK};background:{d.WIT};overflow:hidden;flex:none}}
+.rmid{{display:flex;justify-content:center;margin-top:8px;flex:none}}
+.rpil{{display:inline-flex;align-items:center;gap:14px;height:64px;background:{d.ROOD};color:{d.WIT};font-family:Plex;font-weight:600;font-size:36px;letter-spacing:.04em;text-transform:uppercase;padding:0 24px 0 18px;border-radius:12px;white-space:nowrap}}
+.rpil.ink{{background:{d.INK};padding:0 24px}}
+.rveld{{margin-top:16px;width:{KB}px;height:{VH + 12}px;border:6px solid {d.INK};background:{d.WIT};overflow:hidden;flex:none}}
 .rveld .scene{{transform:scale({SCH:.5f});transform-origin:0 0}}
-.rbalk{{display:flex;align-items:center;gap:14px;height:56px;margin-top:12px;flex:none}}
-#tel{{width:92px;height:56px;flex:none}}
-#spoor{{flex:1;height:36px;border:5px solid {d.INK};background:{d.WIT};border-radius:10px}}
-.rbalk p{{margin:0;flex:1;text-align:center;font-family:Plex;font-weight:600;font-size:32px;letter-spacing:.05em;text-transform:uppercase}}
-.rvoet{{display:flex;align-items:center;gap:10px;margin-top:4px;flex:1;min-height:0}}
-.rvoet .duif{{width:126px;flex:none;margin-left:-6px}}.rvoet .duif svg{{display:block;width:100%}}
-.rvoet .ballon{{max-width:650px;font-size:40px}}
-.recht{{justify-content:space-between}}
-.recht .groot{{font-size:118px;margin-top:26px}}
-.recht .plaatsje{{font-size:46px;margin-top:14px}}
-.recht .rijn{{margin-top:30px}}
-.recht .nieuws{{font-size:70px;line-height:1.14}}
-.recht .nieuws.klein{{font-size:40px;line-height:1.16}}
+.rbalk{{display:flex;align-items:center;gap:14px;height:60px;margin-top:14px;flex:none}}
+#tel{{width:96px;height:60px;flex:none}}
+#spoor{{flex:1;height:40px;border:5px solid {d.INK};background:{d.WIT};border-radius:10px}}
+.rbalk p{{margin:0;flex:1;text-align:center;font-family:Plex;font-weight:600;font-size:34px;letter-spacing:.05em;text-transform:uppercase}}
+.rzeg{{display:flex;align-items:center;justify-content:flex-end;height:140px;margin-top:6px;padding-right:{DB - 20}px;flex:none}}
+.zw{{position:relative}}
+.zw:before{{content:"";position:absolute;right:-22px;bottom:22px;border:14px solid transparent;border-left:22px solid {d.INK};border-right:0}}
+.zw:after{{content:"";position:absolute;right:-13px;bottom:27px;border:9px solid transparent;border-left:15px solid {d.WIT};border-right:0}}
+.zw.donker:after{{border-left-color:{d.INK}}}
+.rzeg .ballon{{font-size:46px;max-width:{KB - DB + 20 - 26}px;text-wrap:balance}}
+.rzeg .ballon:before,.rzeg .ballon:after{{display:none}}
+.rgrond{{position:absolute;left:{KX}px;width:{KB}px;top:{GROND}px;border-top:7px solid {d.INK}}}
+.rduif{{position:absolute;left:{KX + KB - DB}px;top:{GROND - DH + 10}px;width:{DB}px}}
+.rduif svg{{display:block;width:100%;transform:scaleX(-1)}}
+.recht .groot{{font-size:128px;margin-top:22px;flex:none}}
+.recht .plaatsje{{font-size:46px;margin-top:14px;flex:none}}
+.rmidden{{flex:1;display:flex;flex-direction:column;justify-content:center;padding:14px 0}}
+.recht .rijn{{margin-top:0}}.recht .rijn+.rijn{{margin-top:26px}}
+.recht .tekst{{flex:1;min-width:0}}
+.recht .nieuws{{font-size:104px;line-height:1.12}}
+.recht .nieuws.klein{{font-size:42px;line-height:1.16}}
 .recht .nieuws.klein small{{display:block;font-family:Plex;font-size:30px;margin-top:4px}}
-.recht .held{{width:230px;height:230px}}
-.recht .bron{{margin-top:22px}}
-.rstuur{{border:5px solid {d.INK};background:{d.WIT};border-radius:28px;padding:16px 26px;font-size:46px;font-weight:700;line-height:1.1;text-align:center;text-wrap:balance}}
-.recht .volg{{margin-top:22px}}.recht .volg .duif{{width:110px}}.recht .volg p{{font-size:44px}}.recht .volg p span{{font-size:30px;white-space:nowrap}}
+.recht .held{{width:300px;height:300px}}
+.recht .bron{{margin-top:20px}}
+.rstuur{{flex:none;border:5px solid {d.INK};background:{d.WIT};border-radius:28px;padding:18px 26px;font-size:50px;font-weight:700;line-height:1.1;text-align:center;text-wrap:balance}}
+.rzeg.hoog{{height:176px;margin-top:16px}}
+.rzeg .volgb{{background:{d.INK};color:{d.WIT};border-color:{d.INK};font-size:44px;font-weight:700;line-height:1.1;padding:14px 24px 16px}}
+.volgb i{{display:block;font-style:normal;white-space:nowrap}}
+.volgb span{{display:block;font-family:Plex;font-weight:600;font-size:30px;line-height:1.2;letter-spacing:.03em;margin-top:8px;color:#F4C430}}
 """
 
 PAS = """() => {
@@ -85,7 +103,7 @@ PAS = """() => {
     return Math.round((el.clientHeight - parseFloat(c.paddingTop) - parseFloat(c.paddingBottom)) / parseFloat(c.lineHeight)); };
   const kop = document.getElementById('kop');
   if (kop) {  // grootste letter waarbij de kop in twee regels past en geen woord uitsteekt
-    const vak = kop.parentElement; let s = 112;
+    const vak = kop.parentElement; let s = 128;
     const past = n => regels(kop) <= n && kop.getBoundingClientRect().height <= vak.clientHeight + 1 && kop.scrollWidth <= kop.clientWidth + 1;
     for (; s >= 64; s -= 2) { kop.style.fontSize = s + 'px'; if (past(2)) break; }
     if (s < 64) { for (s = 64; s >= 54; s -= 2) { kop.style.fontSize = s + 'px'; if (past(3)) break; } }
@@ -93,12 +111,16 @@ PAS = """() => {
     if (s < 54) uit.fout.push('kop past niet');
   }
   const kolom = document.querySelector('.kolom');
-  for (const id of ['groot', 'nieuws', 'ballon']) {
+  const mast = document.querySelector('.rmast');
+  if (mast) { const b = mast.querySelector('b'); let s = 80;   // lange plaatsnaam: de krantenkop iets kleiner
+    while (mast.scrollWidth > mast.clientWidth + 1 && s > 54) { s -= 2; b.style.fontSize = s + 'px'; mast.style.fontSize = Math.round(s * .625) + 'px'; }
+    uit.mast = s; }
+  for (const id of ['nieuws', 'groot', 'ballon']) {   // eerst de lange tekst passend maken, dan de rest
     const el = document.getElementById(id); if (!el) continue;
     let s = parseFloat(getComputedStyle(el).fontSize); const min = {groot: 80, nieuws: 40, ballon: 32}[id];
     const teveel = () => kolom.scrollHeight > kolom.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1
       || (id === 'ballon' && regels(el) > 2) || (id === 'groot' && el.getBoundingClientRect().width > kolom.clientWidth + 1)
-      || (id === 'nieuws' && s > 54 && regels(el) > 5);
+      || (id === 'nieuws' && s > 54 && regels(el) > 6);
     while (teveel() && s > min) { s -= 2; el.style.fontSize = s + 'px'; }
     uit[id] = s;
     if (teveel()) uit.fout.push(id + ' past niet');
@@ -167,24 +189,35 @@ def beelden(z):
 
 # ------------------------------------------------------------------ de schermen (HTML)
 def _spoor():
-    """Een spoor van duivenpootjes door de onderste strook. Alleen versiering: daar zet Instagram zijn eigen tekst overheen."""
-    stappen, uit = 6, []
+    """Het spoor dat de Duif met zijn vergrootglas volgt: het begint voor zijn poten en loopt links het beeld uit.
+    Alleen tekening, geen tekst, want in de Reels-weergave zet Instagram hier zijn eigen tekst overheen."""
+    stappen, uit = 7, []
+    punt = lambda f: (606 - f * 650, GROND - 76 - 104 * f + 24 * math.sin(f * math.pi * 2))
     for i in range(stappen):
         f = i / (stappen - 1)
-        x = 150 + f * 780; y = 1840 - f * 150 + 14 * math.sin(f * math.pi * 2)
-        hoek = math.atan2(-150, 780) + 0.10 * math.cos(f * math.pi * 2)          # looprichting: naar rechts, licht omhoog
+        (x, y), (x2, y2) = punt(f), punt(f + .01)
+        hoek = math.atan2(y2 - y, x2 - x); maat = 1 - .26 * f                    # verder weg is kleiner
         nx, ny = -math.sin(hoek), math.cos(hoek); kant = 1 if i % 2 == 0 else -1
-        x += nx * 26 * kant; y += ny * 26 * kant
+        x += nx * 27 * kant * maat; y += ny * 27 * kant * maat
         d_ = ""
-        for teen, lengte in ((-0.95, 30), (0.0, 40), (0.95, 30), (math.pi + 0.25 * kant, 22)):   # drie tenen naar voren, één naar achteren
-            a = hoek + teen + 0.12 * kant
-            d_ += f"M{x:.1f} {y:.1f}L{x + math.cos(a) * lengte:.1f} {y + math.sin(a) * lengte:.1f}"
-        uit.append(f'<path d="{d_}"/>')
-    return (f'<svg class="rspoor" viewBox="0 0 {W} {H}" width="{W}" height="{H}"><g fill="none" stroke="{d.INK}" stroke-width="10" '
-            f'stroke-linecap="round" opacity=".15">{"".join(uit)}</g></svg>')
+        for teen, lengte in ((-0.98, 40), (0.0, 46), (0.98, 40), (math.pi + 0.2 * kant, 20)):   # drie tenen naar voren, één naar achteren
+            a = hoek + teen + 0.10 * kant
+            d_ += f"M{x:.1f} {y:.1f}L{x + math.cos(a) * lengte * maat:.1f} {y + math.sin(a) * lengte * maat:.1f}"
+        uit.append(f'<path d="{d_}" stroke-width="{13 * maat:.1f}"/>')
+    return (f'<svg class="rspoor" viewBox="0 0 {W} {H}" width="{W}" height="{H}"><g fill="none" stroke="{d.INK}" '
+            f'stroke-linecap="round" opacity=".82">{"".join(uit)}</g></svg>')
 
 
 SPOOR = _spoor()
+
+
+def _voet(stemming):
+    """De onderste strook: de grondlijn en de Duif, groot, met zijn snavel naar de tekstballon. De tekening wordt gespiegeld;
+    het perskaartje op zijn hoed wordt eerst zelf gespiegeld, zodat PERS leesbaar blijft."""
+    svg = d.duif_svg(stemming); kaart = 'transform="rotate(12 159 42)">PERS'
+    if kaart not in svg: raise SystemExit("het perskaartje van de Duif is veranderd: pas _voet in reel.py aan")
+    svg = svg.replace(kaart, 'transform="rotate(12 159 42) translate(318 0) scale(-1 1)">PERS')
+    return f'{SPOOR}<div class="rgrond"></div><div class="rduif">{svg}</div>'
 
 
 def _strip(z, stempel=None):
@@ -201,32 +234,33 @@ def scherm(z, kop, pil, veld, ballon, stemming, rood=False, balk="klok", pil_ink
     """Eén beeld met het speelveld. balk: 'klok' (teller en tijdbalk worden er per beeld in getekend) of een tekst."""
     onder = '<div id="tel"></div><div id="spoor"></div>' if balk == "klok" else f"<p>{d.e(balk)}</p>"
     pilhtml = f'<span class="rpil ink">{d.e(pil)}</span>' if pil_ink else f'<span class="rpil">{KLOK}{d.e(pil)}</span>'
-    return f"""<div class="reel">{_mast(z)}<div class="kolom">{_strip(z)}
+    return f"""<div class="reel"><div class="kolom">{_strip(z)}{_mast(z)}
 <div class="rkopvak"><h1 class="rkop{' rood' if rood else ''}" id="kop">{d.e(kop)}</h1></div>
 <div class="rmid">{pilhtml}</div>
 <div class="rveld" id="veld"><div class="scene">{veld}</div></div>
 <div class="rbalk">{onder}</div>
-<div class="rvoet"><div class="duif">{d.duif_svg(stemming)}</div><div class="ballon" id="ballon">{d.e(ballon)}</div></div>
-</div>{SPOOR}</div>"""
+<div class="rzeg"><div class="zw"><div class="ballon" id="ballon">{d.e(ballon)}</div></div></div>
+</div>{_voet(stemming)}</div>"""
 
 
 def scherm_echt(z, t, tellen):
     held = z.get("held", "")
     held = (f'<div class="held">{held[4:]}</div>' if held.startswith("svg:") else
-            f'<div class="held">{d.emo(held, 115, 115, 200, rot=-6)}</div>' if held else "")
+            f'<div class="held">{d.emo(held, 150, 150, 262, rot=-6)}</div>' if held else "")
     if z.get("echt"):   # Echt of nep?: twee echte berichten onder elkaar
         plaats = f'<p class="plaatsje">Twee koppen waren <b>echt</b>. De derde heb ik verzonnen.</p>'
         nieuws = "".join(f'<div class="rijn"><div class="held" style="width:150px;height:150px">{d.emo(c, 75, 75, 132, rot=-6)}</div>'
                          f'<p class="nieuws klein">{d.e(tekst)}<small>Bron: {d.e(bron)}</small></p></div>' for c, tekst, bron, *_ in z["echt"][:2])
-        bron = ""
     else:
         plaats = f'<p class="plaatsje"><s>{d.e(z["plaats"])}</s> heet echt <b>{d.e(z["echt_plaats"])}</b></p>'
-        nieuws = f'<div class="rijn"><p class="nieuws" id="nieuws">{d.e(t["nieuws"])}</p>{held}</div>'
-        bron = f'<p class="bron">Bron: {d.e(z["bron"])}</p>'
-    return f"""<div class="reel">{_mast(z)}<div class="kolom recht"><div>{_strip(z, "echt gebeurd")}
-<p class="groot" id="groot">Echt gebeurd.</p>{plaats}{nieuws}{bron}</div>
-<div><div class="rstuur">Wie ken jij die dit niet in {tellen} tellen kan?</div>
-{d.volgblok()}</div></div>{SPOOR}</div>"""
+        nieuws = (f'<div class="rijn"><div class="tekst"><p class="nieuws" id="nieuws">{d.e(t["nieuws"])}</p>'
+                  f'<p class="bron">Bron: {d.e(z["bron"])}</p></div>{held}</div>')
+    return f"""<div class="reel"><div class="kolom recht">{_strip(z, "echt gebeurd")}{_mast(z)}
+<p class="groot" id="groot">Echt gebeurd.</p>{plaats}
+<div class="rmidden">{nieuws}</div>
+<div class="rstuur">Wie ken jij die dit niet in {tellen} tellen kan?</div>
+<div class="rzeg hoog"><div class="zw donker"><div class="ballon volgb">Morgen een nieuwe zaak.<span><i>Volg @detectiveduif</i><i>elke dag 07:30</i></span></div></div></div>
+</div>{_voet("blij")}</div>"""
 
 
 def schermen(z, velden, t, tellen, zonder_oplossing=False):
