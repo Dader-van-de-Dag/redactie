@@ -1,0 +1,34 @@
+{
+ "techniek": "Patroon",
+ "plaats": "Putchester",
+ "kop": "Hond in de put",
+ "echt_plaats": "Chester (New Jersey, VS)",
+ "nieuws": "Een hond rende een heg in en viel twaalf meter diep in een oude put. De brandweer haalde hem er zonder schram uit. Diezelfde dag zat er ook een kat vast in een regenput.",
+ "bron": "WRNJ Radio, 28 december 2026",
+ "url": "https://wrnjradio.com/dog-rescued-from-40-foot-well-cat-retrieved-from-storm-drain-in-separate-incidents-in-chester/",
+ "vraag": "Wat hoort op het vraagteken?",
+ "controle": {
+  "antwoord": "F",
+  "uniek": true,
+  "aantallen": [
+   [
+    2,
+    2,
+    4
+   ],
+   [
+    1,
+    1,
+    2
+   ],
+   [
+    3,
+    3,
+    6
+   ]
+  ],
+  "zin": "3 + 3 = 6"
+ },
+ "zoekregel": "Dagpuzzel (patroonpuzzel): Wat hoort op het vraagteken? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #patroonpuzzel #raadsel"
+}

@@ -1,0 +1,18 @@
+{
+ "techniek": "Tel mee",
+ "plaats": "Lichtdeurne",
+ "kop": "Trekkers met lampjes",
+ "echt_plaats": "Deurne (Brabant)",
+ "nieuws": "Maandagavond reden 35 trekkers door Deurne, elk met honderden lampjes. Jonge boeren hadden de optocht bedacht. Jong en oud stond langs de weg.",
+ "bron": "Omroep Brabant, 28 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6041220/jonge-boeren-brengen-licht-in-de-donkere-dagen-met-35-tractoren",
+ "vraag": "Hoeveel trekkers rijden er mee?",
+ "controle": {
+  "antwoord": "22",
+  "uniek": true,
+  "totaal": 62,
+  "zin": "22 stuks, ik telde twee keer"
+ },
+ "zoekregel": "Dagpuzzel (telpuzzel): Hoeveel trekkers rijden er mee? Lukt het jou in 20 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #telpuzzel #raadsel"
+}

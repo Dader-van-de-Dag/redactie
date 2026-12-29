@@ -1,0 +1,21 @@
+{
+ "techniek": "Eén is anders",
+ "plaats": "Lampdrie",
+ "kop": "Wie pikt die lampjes?",
+ "echt_plaats": "Airdrie (Canada)",
+ "nieuws": "Vlak voor een lichtfestival verdwenen er kerstlampjes uit zo'n 15 bomen. De organisatie verdenkt eekhoorns: zo'n lampje lijkt op een nootje.",
+ "bron": "AccuWeather/UPI, 13 december 2026",
+ "url": "https://www.accuweather.com/en/weather-news/squirrels-blamed-for-stealing-christmas-lights-from-alberta-festival/1973591",
+ "vraag": "Wie heeft geen lampje?",
+ "controle": {
+  "aantal": 48,
+  "plek": [
+   4,
+   7
+  ],
+  "uniek": true,
+  "antwoord": "rij 4, nummer 7"
+ },
+ "zoekregel": "Dagpuzzel (zoekplaatje): Wie heeft geen lampje? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #zoekplaatje #raadsel"
+}

@@ -1,0 +1,24 @@
+{
+ "techniek": "Kubus",
+ "plaats": "Mobielfield",
+ "kop": "Gevallen van 30 km",
+ "echt_plaats": "Sheffield (Engeland)",
+ "nieuws": "Boven Engeland viel een telefoon van bijna 30 kilometer hoogte, met opzet. Hij landde op gewone grond. Het is een officieel wereldrecord.",
+ "bron": "Gizchina, 22 december 2026",
+ "url": "https://www.gizchina.com/oppo/oppo-a7-ultra-fell-almost-30000-meters-for-a-guinness-record-but-oppos-own-fine-print-promises-nothing-about-everyday-drops",
+ "vraag": "Welke kubus vouw je hiervan?",
+ "controle": {
+  "antwoord": "E",
+  "uniek": true,
+  "soorten": {
+   "A": "spiegel",
+   "B": "spiegel",
+   "C": "spiegel",
+   "D": "tegenover",
+   "E": "goed",
+   "F": "tegenover"
+  }
+ },
+ "zoekregel": "Dagpuzzel (ruimtelijk inzicht): Welke kubus vouw je hiervan? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #ruimtelijkinzicht #raadsel"
+}

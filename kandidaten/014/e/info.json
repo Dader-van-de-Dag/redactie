@@ -1,0 +1,26 @@
+{
+ "techniek": "Reken mee",
+ "plaats": "Koopmalen",
+ "kop": "Kerst voor een prikkie",
+ "echt_plaats": "Rosmalen (Brabant)",
+ "nieuws": "Op 27 december ging in een tuincentrum de kerst weg met 40 procent korting. Voor kwart over acht stonden de eersten al te wachten. De deur ging om tien uur open.",
+ "bron": "Omroep Brabant, 27 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6041030/stormloop-op-kerstkoopjes-is-begonnen-het-is-een-groot-gekkenhuis",
+ "vraag": "Wat kost de laatste rij?",
+ "controle": {
+  "antwoord": 68,
+  "waarden": [
+   5,
+   4,
+   3
+  ],
+  "naief": [
+   82,
+   168
+  ],
+  "uniek": true,
+  "zin": "4×5 + (2×4) × (2×3) = 68"
+ },
+ "zoekregel": "Dagpuzzel (rekenraadsel): Wat kost de laatste rij? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #rekenraadsel #raadsel"
+}

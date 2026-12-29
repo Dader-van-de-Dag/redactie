@@ -1,0 +1,18 @@
+{
+ "techniek": "Beeldcode",
+ "plaats": "Hippomond",
+ "kop": "Baby zoekt een naam",
+ "echt_plaats": "Richmond (Virginia, VS)",
+ "nieuws": "In een dierentuin is een dwergnijlpaardje geboren van zo'n 6 kilo. Het heeft nog geen naam. Iedereen mag er dit jaar nog een insturen.",
+ "bron": "Local 12, 28 december 2026",
+ "url": "https://local12.com/news/nation-world/zoo-seeking-public-input-on-name-of-rare-newborn-hippo",
+ "vraag": "Welke naam bedacht de duif?",
+ "controle": {
+  "antwoord": "MODDER",
+  "uniek": true,
+  "elk_plaatje_nodig": true,
+  "symbolen": 10
+ },
+ "zoekregel": "Dagpuzzel (geheimschrift): Welke naam bedacht de duif? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #geheimschrift #raadsel"
+}

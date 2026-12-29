@@ -1,0 +1,19 @@
+{
+ "techniek": "Zoek 'm",
+ "plaats": "Aapley",
+ "kop": "Aap op de vlucht",
+ "echt_plaats": "Ripley County (Missouri, VS)",
+ "nieuws": "Op eerste kerstdag ontsnapte een aapje en rende het bos in. Een man met een drone vond het op een boomstronk. Het is ongedeerd weer thuis.",
+ "bron": "UPI via Yahoo, 29 december 2026",
+ "url": "https://www.yahoo.com/news/articles/watch-drone-operator-finds-runaway-132935212.html",
+ "vraag": "Waar zit de aap?",
+ "controle": {
+  "zichtbaar": 0.1,
+  "aantal": 31,
+  "lokkers": 3,
+  "uniek": true,
+  "maat_op_telefoon": 46
+ },
+ "zoekregel": "Dagpuzzel (zoekplaatje): Waar zit de aap? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #zoekplaatje #raadsel"
+}

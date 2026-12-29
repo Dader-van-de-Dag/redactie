@@ -1,0 +1,23 @@
+{
+ "techniek": "Sudoku",
+ "plaats": "Kerstmalen",
+ "kop": "Alles moet weg",
+ "echt_plaats": "Rosmalen (Brabant)",
+ "nieuws": "Een tuincentrum verkocht de laatste kerstspullen met 40 procent korting. Er gingen 40 tot 50 kerstbomen per uur de deur uit. Een medewerker noemde het een gekkenhuis.",
+ "bron": "Omroep Brabant, 27 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6041030/stormloop-op-kerstkoopjes-is-begonnen-het-is-een-groot-gekkenhuis",
+ "vraag": "Wat hoort op het vraagteken?",
+ "controle": {
+  "antwoord": "F",
+  "vast": 10,
+  "kandidaten_vraag": 4,
+  "uniek": true,
+  "vraag": [
+   4,
+   5
+  ],
+  "symbool": "1f381"
+ },
+ "zoekregel": "Dagpuzzel (sudoku): Wat hoort op het vraagteken? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #sudoku #raadsel"
+}

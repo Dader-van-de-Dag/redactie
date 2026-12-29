@@ -14,3 +14,4 @@
 | 011 | 27-12-2026 | Eindhoven | Straalhoven | (geen dader: spiegelpuzzel) | Kaats de straal |
 | 012 | 28-12-2026 | Leek | Oliebolleek | (geen dader: logicapuzzel) | Wie woont waar? |
 | 013 | 29-12-2026 | Lemelerveld | Puzzelerveld | (geen dader: ruimtelijke puzzel) | Gedraaid |
+| 014 | 30-12-2026 | Ripley County (Missouri, VS) | Aapley | (geen dader: zoekplaatje) | Zoek 'm |

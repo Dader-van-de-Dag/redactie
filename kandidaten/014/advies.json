@@ -1,0 +1,67 @@
+{
+ "letter": "a",
+ "waarom": "Een aapje ontsnapt op eerste kerstdag en wordt teruggevonden met een drone, ongedeerd: vers, grappig en zonder iets gevoeligs. Je snapt in één tel wat je moet doen, en toch zit de aap goed verstopt.",
+ "reserve": "h",
+ "scores": {
+  "a": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 5,
+   "fris": 5
+  },
+  "b": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "c": {
+   "nieuws": 3,
+   "puzzel": 3,
+   "beeld": 5,
+   "fris": 5
+  },
+  "d": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "e": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 2
+  },
+  "f": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "g": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "h": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "i": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "j": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  }
+ }
+}

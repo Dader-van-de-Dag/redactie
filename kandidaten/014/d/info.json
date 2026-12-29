@@ -1,0 +1,25 @@
+{
+ "techniek": "Wie liegt?",
+ "plaats": "Foutcramento",
+ "kop": "Letter kwijt op tas",
+ "echt_plaats": "Sacramento (Californië, VS)",
+ "nieuws": "Een basketbalclub gaf 7.000 koeltassen weg met de naam van een tekenfilmheld erop. Er ontbrak één letter: de b. Fans krijgen een nieuwe tas.",
+ "bron": "ClutchPoints, 29 december 2026",
+ "url": "https://clutchpoints.com/nba/sacramento-kings/kings-news-sacramento-commits-bikini-bottom-size-blunder-with-spongebob-giveaway",
+ "vraag": "Eén is eerlijk. Wie maakte de typefout?",
+ "controle": {
+  "antwoord": "A",
+  "uniek": true,
+  "eerlijk": "B",
+  "soorten": [
+   "of",
+   "wasniet",
+   "was",
+   "liegt",
+   "wasniet"
+  ],
+  "zin": "alleen B sprak de waarheid"
+ },
+ "zoekregel": "Dagpuzzel (logisch raadsel): Eén is eerlijk. Wie maakte de typefout? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #logischraadsel #raadsel"
+}
