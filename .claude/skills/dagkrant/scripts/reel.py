@@ -13,9 +13,11 @@ Opbouw: vraag met aftelklok, de oplossing schuift in beeld, de oplossing, en dan
 en het volgblok. Ooggetuige begint met vijf tellen kijken. In de map komen reel.mp4, omslag.jpg, caption.txt, reactie.txt,
 reel.json (instellingen en keuring), keurblad.jpg (vijf beelden naast elkaar) en keur/ met die beelden los (niet in git).
 
-Indeling van het beeld: alles wat telt staat tussen y=320 en y=1580, en het speelveld is 890 breed. Dan valt er niets weg
-in de uitsnede voor de feed (4:5) en het profiel (3:4), en blijven de knoppen van Instagram rechts en onder vrij.
-De donkere strook onderaan is voor de naam en het bijschrift die Instagram daar zelf overheen zet."""
+Indeling van het beeld: het papier loopt van rand tot rand (geen donkere strook). Alles wat telt, ook de krantenkop,
+staat tussen y=292 en y=1620, en het speelveld is 890 breed. Dan valt er niets weg in de uitsnede voor de feed (4:5,
+y=285 tot 1635) en het profiel (3:4, y=240 tot 1680). Boven die zone zet Instagram zelf de accountnaam neer, eronder
+de naam, het bijschrift en het geluid, en rechts de knoppen. Daar staat dus alleen papier, met onderin een spoor van
+duivenpootjes als versiering: geen tekst, want die zou door de tekst van Instagram heen lopen."""
 import argparse, importlib.util, json, math, pathlib, re, shutil, struct, subprocess, sys, tempfile, wave
 
 HIER = pathlib.Path(__file__).resolve().parent
@@ -24,10 +26,11 @@ import duif2 as d
 import duif3, duif4  # noqa: laden hun CSS
 
 W, H, FPS = 1080, 1920, 30
-KX, KB, KY, KH = 95, 890, 320, 1260        # kolom met de inhoud: links, breedte, boven, hoogte
+MY = 292                                   # bovenkant van de krantenkop: onder de accountnaam die Instagram in de feed toont
+KX, KB, KY, KH = 95, 890, 407, 1213        # kolom met de inhoud: links, breedte, boven, hoogte (loopt tot y=1620)
 SCH = (KB - 12) / d.SW                     # het speelveld van 984 breed past zo in de kolom
 VH = round(d.SH * SCH)                     # hoogte van het speelveld in beeld
-STROOK = 1636                              # vanaf hier de donkere strook voor de tekst van Instagram
+ONDER = KY + KH                            # tot hier de inhoud; daaronder zet Instagram zijn eigen tekst
 ROOD, INK, WIT = (200, 16, 46), (26, 26, 26), (247, 244, 238)
 STERKNAAM = d.STERKNAAM
 
@@ -45,10 +48,10 @@ KLOK = (f'<svg viewBox="0 0 40 44" width="40" height="44"><rect x="15" y="0" wid
 RCSS = f"""
 html,body{{margin:0;width:{W}px;height:{H}px;overflow:hidden}}
 .reel{{position:relative;width:{W}px;height:{H}px;background:{d.PAPIER};color:{d.INK};font-family:Serif4,Georgia,serif;overflow:hidden}}
-.ronder{{position:absolute;left:0;right:0;top:{STROOK}px;bottom:0;background:{d.INK}}}
-.rmast{{position:absolute;left:{KX}px;width:{KB}px;top:134px;margin:0}}
+.rspoor{{position:absolute;left:0;top:0;width:{W}px;height:{H}px}}
+.rmast{{position:absolute;left:{KX}px;width:{KB}px;top:{MY}px;margin:0}}
 .kolom{{position:absolute;left:{KX}px;width:{KB}px;top:{KY}px;height:{KH}px;display:flex;flex-direction:column}}
-.rkopvak{{height:196px;margin:12px -53px 0;display:flex;align-items:center;justify-content:center;flex:none}}
+.rkopvak{{height:170px;margin:12px -53px 0;display:flex;align-items:center;justify-content:center;flex:none}}
 .rkop{{margin:0;width:100%;font-family:Abril;font-weight:400;font-size:104px;line-height:.98;text-align:center;text-wrap:balance}}
 .rkop.rood{{color:{d.ROOD}}}
 .rmid{{display:flex;justify-content:center;margin-top:12px;flex:none}}
@@ -60,8 +63,8 @@ html,body{{margin:0;width:{W}px;height:{H}px;overflow:hidden}}
 #tel{{width:92px;height:56px;flex:none}}
 #spoor{{flex:1;height:36px;border:5px solid {d.INK};background:{d.WIT};border-radius:10px}}
 .rbalk p{{margin:0;flex:1;text-align:center;font-family:Plex;font-weight:600;font-size:32px;letter-spacing:.05em;text-transform:uppercase}}
-.rvoet{{display:flex;align-items:center;gap:10px;margin-top:6px;flex:1;min-height:0}}
-.rvoet .duif{{width:138px;flex:none;margin-left:-6px}}.rvoet .duif svg{{display:block;width:100%}}
+.rvoet{{display:flex;align-items:center;gap:10px;margin-top:4px;flex:1;min-height:0}}
+.rvoet .duif{{width:126px;flex:none;margin-left:-6px}}.rvoet .duif svg{{display:block;width:100%}}
 .rvoet .ballon{{max-width:650px;font-size:40px}}
 .recht{{justify-content:space-between}}
 .recht .groot{{font-size:118px;margin-top:26px}}
@@ -163,6 +166,27 @@ def beelden(z):
 
 
 # ------------------------------------------------------------------ de schermen (HTML)
+def _spoor():
+    """Een spoor van duivenpootjes door de onderste strook. Alleen versiering: daar zet Instagram zijn eigen tekst overheen."""
+    stappen, uit = 6, []
+    for i in range(stappen):
+        f = i / (stappen - 1)
+        x = 150 + f * 780; y = 1840 - f * 150 + 14 * math.sin(f * math.pi * 2)
+        hoek = math.atan2(-150, 780) + 0.10 * math.cos(f * math.pi * 2)          # looprichting: naar rechts, licht omhoog
+        nx, ny = -math.sin(hoek), math.cos(hoek); kant = 1 if i % 2 == 0 else -1
+        x += nx * 26 * kant; y += ny * 26 * kant
+        d_ = ""
+        for teen, lengte in ((-0.95, 30), (0.0, 40), (0.95, 30), (math.pi + 0.25 * kant, 22)):   # drie tenen naar voren, één naar achteren
+            a = hoek + teen + 0.12 * kant
+            d_ += f"M{x:.1f} {y:.1f}L{x + math.cos(a) * lengte:.1f} {y + math.sin(a) * lengte:.1f}"
+        uit.append(f'<path d="{d_}"/>')
+    return (f'<svg class="rspoor" viewBox="0 0 {W} {H}" width="{W}" height="{H}"><g fill="none" stroke="{d.INK}" stroke-width="10" '
+            f'stroke-linecap="round" opacity=".15">{"".join(uit)}</g></svg>')
+
+
+SPOOR = _spoor()
+
+
 def _strip(z, stempel=None):
     sterk = z.get("sterk", 3)
     st = stempel or f"{STERKNAAM[sterk]}<i>{d.STERK[sterk]}</i>"
@@ -183,7 +207,7 @@ def scherm(z, kop, pil, veld, ballon, stemming, rood=False, balk="klok", pil_ink
 <div class="rveld" id="veld"><div class="scene">{veld}</div></div>
 <div class="rbalk">{onder}</div>
 <div class="rvoet"><div class="duif">{d.duif_svg(stemming)}</div><div class="ballon" id="ballon">{d.e(ballon)}</div></div>
-</div><div class="ronder"></div></div>"""
+</div>{SPOOR}</div>"""
 
 
 def scherm_echt(z, t, tellen):
@@ -202,7 +226,7 @@ def scherm_echt(z, t, tellen):
     return f"""<div class="reel">{_mast(z)}<div class="kolom recht"><div>{_strip(z, "echt gebeurd")}
 <p class="groot" id="groot">Echt gebeurd.</p>{plaats}{nieuws}{bron}</div>
 <div><div class="rstuur">Wie ken jij die dit niet in {tellen} tellen kan?</div>
-{d.volgblok()}</div></div><div class="ronder"></div></div>"""
+{d.volgblok()}</div></div>{SPOOR}</div>"""
 
 
 def schermen(z, velden, t, tellen, zonder_oplossing=False):
@@ -238,7 +262,7 @@ def fotografeer(paginas, werkmap):
             maat = pg.evaluate(PAS)
             maat["kapot"] = pg.evaluate("() => [...document.images].filter(i => !i.complete || !i.naturalWidth).map(i => i.src.split('/').pop())")
             if maat["kapot"]: maat["fout"].append("plaatje ontbreekt: " + ", ".join(maat["kapot"]))
-            if maat["onder"] > KY + KH + 1: maat["fout"].append(f"inhoud loopt door tot y={maat['onder']:.0f}")
+            if maat["onder"] > ONDER + 1: maat["fout"].append(f"inhoud loopt door tot y={maat['onder']:.0f}")
             pg.screenshot(path=str(werkmap / f"{naam}.png"))
             uit[naam] = dict(maat=maat, beeld=np.asarray(Image.open(werkmap / f"{naam}.png").convert("RGB"), dtype=np.uint8))
         br.close()
