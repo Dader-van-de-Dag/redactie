@@ -24,8 +24,8 @@ VELDEN_POST = ["media_id", "timestamp", "media_type", "media_product_type", "med
 # Het rapport werkt ook zonder.
 VELDEN_POST_CARROUSEL = ["media_id", "media_follows", "media_profile_visits"]
 VELDEN_DAG = ["date", "views", "views_followers", "views_non_followers", "reach_1d", "reach_followers", "reach_non_followers", "followers_count"]
-DOEL = {2: (75, 30), 4: (150, 50), 8: (250, 100)}     # week: (mediaan weergaven per Reel, volgers)
-GRENS = dict(week=4, weergaven=50, volgers=15)        # na vier weken Reels onder allebei: andere vorm kiezen
+DOEL = {2: (75, 10), 4: (150, 25), 8: (250, 60)}      # week: (mediaan weergaven per Reel, volgers). Volgers was 30, 50 en 100; verlaagd omdat het eigen netwerk van de eigenaar niet meedoet
+GRENS = dict(week=4, weergaven=50, volgers=8)         # na vier weken Reels onder allebei: andere vorm kiezen (volgers was 15)
 WEKEN = pathlib.Path("cijfers") / "weken.csv"
 KOLOMMEN = ["tot", "week", "volgers", "volgers_erbij", "reels", "reel_weergaven_mediaan", "reel_kijktijd_s_mediaan", "reel_weg_binnen_3s_mediaan",
             "reel_gedeeld", "reel_bewaard", "reel_reacties", "carrousels", "carrousel_weergaven_mediaan", "weergaven_niet_volgers", "weergaven_totaal"]
@@ -166,12 +166,13 @@ def tekst(m):
         r.append(f"Doel voor week {doelweek}: mediaan {dw} weergaven per Reel en {dv} volgers. Nu: {rond(m['reel_weergaven'])} en {rond(m['volgers'])}.")
         if w >= GRENS["week"] and m["reel_weergaven"] is not None and m["volgers"] is not None:
             onder = m["reel_weergaven"] < GRENS["weergaven"] and m["volgers"] < GRENS["volgers"]
-            r.append("BESLISMOMENT: na vier weken Reels onder 50 weergaven per Reel en onder 15 volgers. Leg de eigenaar de keuze voor een andere vorm voor."
-                     if onder else "Beslismoment: boven de ondergrens (50 weergaven per Reel of 15 volgers), dus doorgaan.")
+            r.append(f"BESLISMOMENT: na vier weken Reels onder {GRENS['weergaven']} weergaven per Reel en onder {GRENS['volgers']} volgers. Leg de eigenaar de keuze voor een andere vorm voor."
+                     if onder else f"Beslismoment: boven de ondergrens ({GRENS['weergaven']} weergaven per Reel of {GRENS['volgers']} volgers), dus doorgaan.")
         else:
             r.append(f"Beslismoment in week {GRENS['week']}: onder {GRENS['weergaven']} weergaven per Reel en onder {GRENS['volgers']} volgers betekent een andere vorm kiezen.")
     else:
-        r.append("Doelen gaan lopen vanaf de eerste Reel: week 2 mediaan 75 weergaven per Reel en 30 volgers, week 4 150 en 50, week 8 250 en 100.")
+        (w1, (a1, b1)), *rest = sorted(DOEL.items())
+        r.append(f"Doelen gaan lopen vanaf de eerste Reel: week {w1} mediaan {a1} weergaven per Reel en {b1} volgers" + "".join(f", week {k} {a} en {b}" for k, (a, b) in rest) + ".")
     return "\n".join(r)
 
 
