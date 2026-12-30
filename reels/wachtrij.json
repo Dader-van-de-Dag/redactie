@@ -47,7 +47,8 @@
   },
   {
    "bron": "007-A",
-   "nieuws": "Twee geiten liepen langs de provinciale weg. Ze werden teruggebracht en ontsnapten prompt nog een keer."
+   "nieuws": "Twee geiten liepen langs de provinciale weg. Ze werden teruggebracht en ontsnapten prompt nog een keer.",
+   "voorrang": true
   },
   {
    "bron": "004-C",
