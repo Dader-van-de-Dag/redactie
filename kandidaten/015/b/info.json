@@ -1,0 +1,18 @@
+{
+ "techniek": "Woordzoeker",
+ "plaats": "Plonshouten",
+ "kop": "Muts op, plas in",
+ "echt_plaats": "Houten (Utrecht)",
+ "nieuws": "Wie op 1 januari meedoet aan de duik krijgt een muts en een vaantje. Daarna is er soep met worst. Omkleden kan er niet: je kleren hang je over het hek.",
+ "bron": "Omroep Lekstroom, 30 december 2026",
+ "url": "https://omroeplekstroom.nl/nieuwjaarsduik-houten-maakt-zich-klaar-voor-25e-editie/",
+ "vraag": "Welk woord staat er niet in?",
+ "controle": {
+  "antwoord": "D",
+  "woord": "PLONS",
+  "uniek": true,
+  "zin": "plons staat er niet in"
+ },
+ "zoekregel": "Dagpuzzel (woordzoeker): Welk woord staat er niet in? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #woordzoeker #raadsel"
+}

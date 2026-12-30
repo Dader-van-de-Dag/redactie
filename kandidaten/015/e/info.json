@@ -1,0 +1,19 @@
+{
+ "techniek": "Doolhof",
+ "plaats": "Robventura",
+ "kop": "Zeeleeuw verdwaald",
+ "echt_plaats": "Ventura (Californië, VS)",
+ "nieuws": "Een jonge zeeleeuw liep voor zes uur 's ochtends over een parkeerplaats, vlak bij het verkeer. Agenten brachten hem met een hondenriem en een jasje terug naar het strand.",
+ "bron": "UPI via Yahoo, 30 december 2026",
+ "url": "https://www.yahoo.com/news/articles/look-sea-lion-pup-found-132609876.html",
+ "vraag": "Welke weg leidt naar zee?",
+ "controle": {
+  "antwoord": "B",
+  "weglengte": 44,
+  "uniek": true,
+  "ingangen": 4,
+  "zin": "via ingang B"
+ },
+ "zoekregel": "Dagpuzzel (doolhof): Welke weg leidt naar zee? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #doolhof #raadsel"
+}

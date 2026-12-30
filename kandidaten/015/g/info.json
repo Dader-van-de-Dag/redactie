@@ -1,0 +1,18 @@
+{
+ "techniek": "Onderop",
+ "plaats": "Gans Island",
+ "kop": "Touw in de knoop",
+ "echt_plaats": "Grand Island (Nebraska, VS)",
+ "nieuws": "De brandweer redde met touwen een gans van dun ijs. Verschillende mensen hadden gebeld. De brandweercommandant hoorde dat het goed gaat met het dier.",
+ "bron": "KSNB Local4, 29 december 2026",
+ "url": "https://www.ksnblocal4.com/2026/12/30/grand-island-firefighters-rescue-goose-trapped-ice/",
+ "vraag": "Welk touw ligt helemaal onderop?",
+ "controle": {
+  "antwoord": "I",
+  "uniek": true,
+  "kruisingen": 18,
+  "zin": "touw I ligt overal onder"
+ },
+ "zoekregel": "Dagpuzzel (ruimtelijk inzicht): Welk touw ligt helemaal onderop? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #ruimtelijkinzicht #raadsel"
+}

@@ -1,0 +1,33 @@
+{
+ "techniek": "Schaduwspel",
+ "plaats": "Grand IJsland",
+ "kop": "Gans zit vast",
+ "echt_plaats": "Grand Island (Nebraska, VS)",
+ "nieuws": "Een gans zat vastgevroren op een vijver. Brandweerlieden in ijspakken braken het ijs om hem heen los. Na tien minuten stond hij aan de kant.",
+ "bron": "KSNB Local4, 29 december 2026",
+ "url": "https://www.ksnblocal4.com/2026/12/30/grand-island-firefighters-rescue-goose-trapped-ice/",
+ "vraag": "Welke schaduw is van de gans?",
+ "controle": {
+  "antwoord": "D",
+  "uniek": true,
+  "soorten": {
+   "A": "staart",
+   "B": "rug",
+   "C": "poot",
+   "D": "goed",
+   "E": "snavel",
+   "F": "spiegel"
+  },
+  "hoeken": [
+   180,
+   60,
+   0,
+   300,
+   120,
+   240
+  ],
+  "zin": "de rest mist iets of is gespiegeld"
+ },
+ "zoekregel": "Dagpuzzel (schaduwpuzzel): Welke schaduw is van de gans? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #schaduwpuzzel #raadsel"
+}

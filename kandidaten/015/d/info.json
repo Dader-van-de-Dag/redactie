@@ -1,0 +1,24 @@
+{
+ "techniek": "Weegschaal",
+ "plaats": "Takelbeek",
+ "kop": "Zwaar badgastje",
+ "echt_plaats": "Beek (Gelderland)",
+ "nieuws": "Een paard belandde op eerste kerstdag in een zwembad. Hoe het daar kwam, is niet bekend. Brandweer, dierenarts en eigenaar haalden het er samen uit.",
+ "bron": "GelreNieuws, 25 december 2026",
+ "url": "https://www.gelrenieuws.nl/2026/12/bijzondere-reddingsactie-op-eerste-kerstdag-paard-uit-zwembad-bevrijd.html",
+ "vraag": "Hoeveel eenden houden dit recht?",
+ "controle": {
+  "antwoord": "9",
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "gewichten": [
+   10,
+   8,
+   6,
+   2
+  ],
+  "zin": "9 stuks houden het in balans"
+ },
+ "zoekregel": "Dagpuzzel (rekenraadsel): Hoeveel eenden houden dit recht? Lukt het jou in 20 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #rekenraadsel #raadsel"
+}

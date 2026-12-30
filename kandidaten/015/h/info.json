@@ -1,0 +1,18 @@
+{
+ "techniek": "Spring mee",
+ "plaats": "Kraailumbia",
+ "kop": "Bel 112, een wasbeer!",
+ "echt_plaats": "British Columbia (Canada)",
+ "nieuws": "Iemand belde het alarmnummer omdat een wasbeer achternagezeten werd door kraaien. Het staat in de top tien van vreemdste belletjes van 2026. Net als een oortje, kwijt in de bus.",
+ "bron": "Global News, 29 december 2026",
+ "url": "https://globalnews.ca/news/12209116/bc-top-10-worst-911-calls-2026/",
+ "vraag": "Welke start komt bij de boom?",
+ "controle": {
+  "antwoord": "D",
+  "uniek": true,
+  "sprongen": 8,
+  "zin": "8 sprongen en je bent er"
+ },
+ "zoekregel": "Dagpuzzel (logische puzzel): Welke start komt bij de boom? Lukt het jou in 20 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #logischepuzzel #raadsel"
+}

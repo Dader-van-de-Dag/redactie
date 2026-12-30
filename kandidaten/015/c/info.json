@@ -1,0 +1,19 @@
+{
+ "techniek": "Volg de draad",
+ "plaats": "Hinnikbeek",
+ "kop": "Paard in het zwembad",
+ "echt_plaats": "Beek (Gelderland)",
+ "nieuws": "Op eerste kerstdag stond een paard in een vol zwembad. Het kon er niet zelf uit. De brandweer liet het bad leegpompen, kwam met een takel en kreeg het op het droge.",
+ "bron": "GelreNieuws, 25 december 2026",
+ "url": "https://www.gelrenieuws.nl/2026/12/bijzondere-reddingsactie-op-eerste-kerstdag-paard-uit-zwembad-bevrijd.html",
+ "vraag": "Aan welk touw hangt het paard?",
+ "controle": {
+  "antwoord": "A",
+  "kruisingen": 7,
+  "min_hoek": 18,
+  "uniek": true,
+  "recht_boven": false
+ },
+ "zoekregel": "Dagpuzzel (volg de lijn): Aan welk touw hangt het paard? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #volgdelijn #raadsel"
+}

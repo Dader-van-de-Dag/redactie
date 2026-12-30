@@ -1,0 +1,67 @@
+{
+ "letter": "a",
+ "waarom": "Morgen is het een dag voor de nieuwjaarsduik, dus dit nieuws past precies bij de dag, en er zit niets gevoeligs aan. Je snapt in één tel wat je moet doen, en Detective Duif zit zelf in de rebus.",
+ "reserve": "c",
+ "scores": {
+  "a": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "b": {
+   "nieuws": 5,
+   "puzzel": 3,
+   "beeld": 3,
+   "fris": 5
+  },
+  "c": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "d": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "e": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 3
+  },
+  "f": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "g": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "h": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 3,
+   "fris": 5
+  },
+  "i": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 5,
+   "fris": 3
+  },
+  "j": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 2
+  }
+ }
+}

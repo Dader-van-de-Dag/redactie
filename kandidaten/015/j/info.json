@@ -1,0 +1,32 @@
+{
+ "techniek": "Welk stukje past?",
+ "plaats": "Tentschaijk",
+ "kop": "Kamperen in de kou",
+ "echt_plaats": "Schaijk (Brabant)",
+ "nieuws": "Een camping met 75 plekken zit rond oud en nieuw helemaal vol. Eén gezin slaapt in een tipi met een kachel. Voordeel van de winter: er zijn geen muggen.",
+ "bron": "Omroep Brabant, 29 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6041375/deze-camping-is-vol-in-de-winter-om-half-zeven-al-aan-het-zwemmen",
+ "vraag": "Welk stukje past in het gat?",
+ "controle": {
+  "antwoord": "C",
+  "in_gat": 3,
+  "aan_rand": 5,
+  "verschuiving": [
+   36,
+   36
+  ],
+  "wissel": [
+   "1f986",
+   "1f9e6"
+  ],
+  "uniek": true,
+  "soorten": {
+   "A": "schuif",
+   "B": "spiegel",
+   "C": "goed",
+   "D": "wissel"
+  }
+ },
+ "zoekregel": "Dagpuzzel (puzzelstukje): Welk stukje past in het gat? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #puzzelstukje #raadsel"
+}
