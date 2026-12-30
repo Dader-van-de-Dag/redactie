@@ -1,0 +1,32 @@
+{
+ "uitleg": "Instagram-accounts van nieuwsbronnen, voor de vermelding met @ in het bijschrift van een Reel (schakelaar bron_vermelding). Alleen organisaties, nooit personen. Een account komt hier pas in als de link naar Instagram op de eigen website van de bron staat (zet die pagina bij 'via' en de datum bij 'nagekeken'), of als de eigenaar de accountnaam zelf in de app heeft opgezocht en doorgeeft (zet dan het adres van het profiel bij 'via'). Nooit een accountnaam raden. De naam is precies de naam van de bron zoals die in info.json voor de komma staat. Wil een bron niet genoemd worden: zet de naam bij niet_noemen en meld het de eigenaar. Bij zonder_account staat waarom een bron (nog) geen account heeft, zodat niemand het opnieuw hoeft uit te zoeken.",
+ "accounts": {
+  "Omroep Brabant": {
+   "instagram": "omroepbrabant",
+   "via": "https://www.omroepbrabant.nl/nieuws/6040236/geiten-ontsnappen-twee-keer-en-belanden-langs-de-n389-bij-zevenbergen",
+   "nagekeken": "2026-12-29"
+  },
+  "NH Nieuws": {
+   "instagram": "nhnieuws",
+   "via": "https://www.nhnieuws.nl/nieuws/366885/kerstballen-etende-honden-katten-in-de-kerstboom-waar-op-te-letten-tijdens-kerst",
+   "nagekeken": "2026-12-29"
+  },
+  "RTV Dordrecht": {
+   "instagram": "rtvdordrecht",
+   "via": "https://www.rtvdordrecht.nl/nieuws/schapen-zoeken-tijdens-de-dordtse-decemberdagen",
+   "nagekeken": "2026-12-29"
+  },
+  "ZO-NWS": {
+   "instagram": "zo_nws",
+   "via": "https://zo-nws.nl/verlicht-rendier-uit-voortuin-gestolen-schinnen",
+   "nagekeken": "2026-12-29"
+  }
+ },
+ "niet_noemen": [],
+ "zonder_account": {
+  "Drents Nieuws": "geen link naar Instagram op de eigen site (29-12-2026)",
+  "RTV Oost": "de eigen site laat zich niet door een robot lezen; de eigenaar kan de accountnaam in de app nakijken",
+  "VRT NWS": "de eigen site laat zich niet door een robot lezen; de eigenaar kan de accountnaam in de app nakijken",
+  "Omroep Gelderland": "de eigen site laat zich niet door een robot lezen; de eigenaar kan de accountnaam in de app nakijken"
+ }
+}

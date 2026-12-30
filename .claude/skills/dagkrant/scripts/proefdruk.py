@@ -20,7 +20,7 @@ if __name__ == "__main__":
         raise SystemExit("kies een uitmap buiten kandidaten/, edities/ en reels/")
     os.environ["DUIF_PROEF"] = proeven
     import duif2 as d, duif3, duif4, reel  # noqa: duif3 en duif4 laden hun CSS
-    onbekend = d.schakelaars() - {"reels", "reel_van_de_avond", "cover_vraag", "slotuitdaging", "bijschrift_zoekwoord", "alt_tekst", "weekrapport_meetpunten"}
+    onbekend = d.schakelaars() - {"reels", "reel_van_de_avond", "cover_vraag", "slotuitdaging", "bijschrift_zoekwoord", "alt_tekst", "weekrapport_meetpunten", "bron_vermelding"}
     if onbekend: raise SystemExit(f"onbekende schakelaar: {', '.join(sorted(onbekend))}")
     d.varianten = lambda z: []
     lijst = [dict(z, dag=5, sterk=3) for l, z in sorted(reel.laad(avond).items()) if not alleen or l in alleen]
