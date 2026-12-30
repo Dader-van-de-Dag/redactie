@@ -16,19 +16,60 @@ Aan de beurt is de bovenste met voorrang (de verse Reel van vannacht), anders de
 Een Reel die niet door de keuring komt wordt overgeslagen en gemeld; hij gaat nooit online. Dat geldt ook voor een versie
 die al als ochtendpost of als Reel is geplaatst, en voor nieuws dat al in een ochtendpost of een Reel zat.
 Zolang "reels" in schakelaars.json niet op true staat geeft 'volgende' niets: dan gaat er geen Reel online."""
-import argparse, datetime, json, pathlib, subprocess, sys, zoneinfo
+import argparse, datetime, json, pathlib, re, subprocess, sys, zoneinfo
 
 HIER = pathlib.Path(__file__).resolve().parent
 RIJ = pathlib.Path("reels") / "wachtrij.json"
 RAW = "https://raw.githubusercontent.com/Dader-van-de-Dag/redactie"
 BESTANDEN = ("reel.mp4", "omslag.jpg", "keurblad.jpg", "caption.txt", "reactie.txt", "reel.json")
 MIN_VOORRAAD = 3
+NIEUWSBRONNEN = HIER.parent / "references" / "nieuwsbronnen.json"
+ACCOUNT = re.compile(r"[a-z0-9_](?:[a-z0-9._]{0,28}[a-z0-9_])?")
 
 
 def aan(naam):
     """Staat deze schakelaar aan? (schakelaars.json in de repo-root; alleen true telt)"""
     try: return json.load(open("schakelaars.json", encoding="utf-8")).get(naam) is True
     except (OSError, ValueError, AttributeError): return False
+
+
+def accounts():
+    """references/nieuwsbronnen.json als ({naam van de bron in kleine letters: account}, {namen die niet genoemd willen worden})."""
+    try: b = json.load(open(NIEUWSBRONNEN, encoding="utf-8"))
+    except (OSError, ValueError): return {}, set()
+    if not isinstance(b, dict) or not isinstance(b.get("accounts", {}), dict): return {}, set()
+    namen = {n.strip().casefold(): a["instagram"] for n, a in b.get("accounts", {}).items() if isinstance(a, dict) and isinstance(a.get("instagram"), str)}
+    niet = b.get("niet_noemen", [])
+    return namen, {str(n).strip().casefold() for n in (niet if isinstance(niet, list) else [])}
+
+
+def met_account(tekst):
+    """Schakelaar bron_vermelding: zet het Instagram-account achter de naam van de bron in het bijschrift,
+    "Bron: Omroep Brabant (@omroepbrabant), 21 december 2026." Alleen als de bron met een nagekeken account in references/nieuwsbronnen.json staat
+    en niet bij niet_noemen. Geeft (tekst, account); zonder account blijft de tekst zoals hij was.
+    Klopt de lijst niet (keur_accounts), dan wordt niemand genoemd."""
+    if keur_accounts(): return tekst, ""
+    namen, niet = accounts()
+    m = re.search(r"Bron: (?P<naam>[^,\n]+?)(?=,|\.?[ \t]*$)", tekst, flags=re.M)
+    if not m: return tekst, ""
+    naam = m.group("naam").strip().casefold(); account = namen.get(naam, "")
+    if not account or naam in niet or not ACCOUNT.fullmatch(account): return tekst, ""
+    return tekst[:m.end("naam")] + f" (@{account})" + tekst[m.end("naam"):], account
+
+
+def keur_accounts():
+    """Wat er niet klopt aan references/nieuwsbronnen.json. Een account telt pas als erbij staat op welke pagina van de bron zelf
+    de link naar Instagram stond (via) en wanneer dat is nagekeken."""
+    if not NIEUWSBRONNEN.is_file(): return []
+    try: b = json.load(open(NIEUWSBRONNEN, encoding="utf-8"))
+    except (OSError, ValueError) as ex: return [f"nieuwsbronnen.json is niet te lezen of geen geldige JSON: {ex}"]
+    if not isinstance(b, dict) or not isinstance(b.get("accounts", {}), dict) or not isinstance(b.get("niet_noemen", []), list):
+        return ["nieuwsbronnen.json: 'accounts' moet per naam de gegevens geven en 'niet_noemen' moet een lijst zijn"]
+    fout = []
+    for naam, a in b.get("accounts", {}).items():
+        if not isinstance(a, dict) or not isinstance(a.get("instagram"), str) or not ACCOUNT.fullmatch(a["instagram"]): fout.append(f"nieuwsbronnen.json: {naam} heeft geen geldige accountnaam")
+        elif not str(a.get("via", "")).startswith("https://") or not a.get("nagekeken"): fout.append(f"nieuwsbronnen.json: bij {naam} ontbreekt 'via' (de pagina van de bron zelf) of 'nagekeken' (de datum)")
+    return fout
 
 
 def lees():
@@ -110,7 +151,7 @@ def keur(r):
         if u and u in verhaal: fout.append(f"{b}: hetzelfde nieuws als {verhaal[u]} in de wachtrij (één van de twee weghalen)")
         if u: verhaal.setdefault(u, b)
     if len(r["wachtrij"]) < MIN_VOORRAAD: fout.append(f"nog maar {len(r['wachtrij'])} Reels in de wachtrij (minstens {MIN_VOORRAAD})")
-    return fout
+    return fout + keur_accounts()
 
 
 def volgende(r):
@@ -143,11 +184,17 @@ if __name__ == "__main__":
         item, over = volgende(r)
         if not item: raise SystemExit("geen Reel die geplaatst kan worden" + ("; overgeslagen: " + " | ".join(over) if over else "; de wachtrij is leeg"))
         commit = a.rest[0] if a.rest else "main"; m = map_van(item["bron"]); v = info(m / "reel.json"); rest = len(r["wachtrij"]) - 1
+        caption = (m / "caption.txt").read_text(encoding="utf-8").strip(); extra = {}
+        let_op = [f"nog maar {rest} Reels over na deze: meld het de eigenaar"] if rest < MIN_VOORRAAD else []
+        if aan("bron_vermelding"):
+            lijstfout = keur_accounts()
+            if lijstfout: let_op.append("de bron is niet genoemd, want de lijst met accounts klopt niet: " + "; ".join(lijstfout))
+            else: caption, account = met_account(caption); extra = dict(genoemd_account=account)
         print(json.dumps(dict(bron=item["bron"].lower(), map=m.as_posix(), keurblad=(m / "keurblad.jpg").as_posix(), techniek=v.get("techniek"), duur=v.get("duur"),
                               video_url=f"{RAW}/{commit}/{m.as_posix()}/reel.mp4", cover_url=f"{RAW}/{commit}/{m.as_posix()}/omslag.jpg",
-                              caption=(m / "caption.txt").read_text(encoding="utf-8").strip(), reactie=(m / "reactie.txt").read_text(encoding="utf-8").strip(),
+                              caption=caption, **extra, reactie=(m / "reactie.txt").read_text(encoding="utf-8").strip(),
                               is_ai_generated=True, share_to_feed=True, overgeslagen=over, nog_in_wachtrij=rest,
-                              let_op=f"nog maar {rest} Reels over na deze: meld het de eigenaar" if rest < MIN_VOORRAAD else ""), ensure_ascii=False, indent=1))
+                              let_op=" | ".join(let_op)), ensure_ascii=False, indent=1))
     if a.wat == "geplaatst":
         bron, media_id, permalink = a.rest
         item = next((i for i in r["wachtrij"] if i["bron"].lower() == bron.lower()), None)

@@ -8,7 +8,7 @@ Archief en werkplaats van het anonieme Instagram-account @detectiveduif (Detecti
   `https://raw.githubusercontent.com/Dader-van-de-Dag/redactie/main/edities/NNN/<bestand>`.
 - Plaatsen gaat via Windsor.ai, connector `instagram`, account `detectiveduif` (id 17841434187992122).
 - Logboek (modus, vinkjes, cijfers): Claude Doc "Logboek Dader van de Dag", link in `logboek.md`.
-- Schakelaars: `schakelaars.json` zet nieuwe onderdelen aan of uit (Reels, cover met de vraag, slotuitdaging, bijschrift met zoekwoord, alt-tekst, weekrapport met meetpunten). Een onderdeel staat uit tot de eigenaar het zelf aanzet; nooit zelf omzetten. Wat nu aan staat lees je in het bestand. Uitleg: SKILL.md, Schakelaars.
+- Schakelaars: `schakelaars.json` zet nieuwe onderdelen aan of uit (Reels, cover met de vraag, slotuitdaging, bijschrift met zoekwoord, alt-tekst, weekrapport met meetpunten, de nieuwsbron noemen met @). Een onderdeel staat uit tot de eigenaar het zelf aanzet; nooit zelf omzetten. Wat nu aan staat lees je in het bestand. Uitleg: SKILL.md, Schakelaars.
 - Reels: `reels/NNN-x/` en de wachtrij `reels/wachtrij.json`. Maken met `scripts/reel.py`, beheren met `scripts/reelrij.py`, cijfers per week met `scripts/meet.py`. Video voor Instagram via
   `https://raw.githubusercontent.com/Dader-van-de-Dag/redactie/<commit>/reels/NNN-x/reel.mp4`.
 - Budget €0, hard. Nooit betalen of upgraden. Nooit de naam of persoonlijke accounts gebruiken.

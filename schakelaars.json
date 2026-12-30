@@ -6,5 +6,6 @@
  "slotuitdaging": true,
  "bijschrift_zoekwoord": true,
  "alt_tekst": true,
- "weekrapport_meetpunten": true
+ "weekrapport_meetpunten": true,
+ "bron_vermelding": false
 }

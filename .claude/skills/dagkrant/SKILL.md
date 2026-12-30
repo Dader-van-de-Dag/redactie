@@ -68,6 +68,7 @@ Nieuwe onderdelen voor meer bereik staan achter een schakelaar in `schakelaars.j
 | `alt_tekst` | Editie maken, Plaatsen | `bouw` schrijft per versie `alt.json`: per dia een beschrijving voor wie het plaatje niet kan zien. Geef elke versie liefst `alt="..."` mee: één zin over wat er op de tekening van dia 1 staat, zonder het antwoord te verklappen. Het bestand gaat mee naar `edities/NNN/`. Bij Plaatsen krijgt elke dia zijn tekst mee als `alt_text`. Heeft een editie geen `alt.json` (gemaakt voordat de schakelaar aan ging), plaats die dan gewoon, zonder alt-tekst. |
 | `reel_van_de_avond` | Klaarzetten | Voer ook de modus Reel kiezen uit. `mix.py keur` controleert dat die Reel klaarstaat. |
 | `reels` | Reel plaatsen | De avondtaak mag een Reel plaatsen. Uit: `reelrij.py volgende` geeft niets en er gaat geen Reel online. Enige uitzondering: één losse proef waar de eigenaar zelf om vraagt, met `reelrij.py volgende <sha> --proef`, daarna `reelrij.py geplaatst` en een regel in het logboek. |
+| `bron_vermelding` | Reel plaatsen | `reelrij.py volgende` zet het Instagram-account van de nieuwsbron achter de naam in het bijschrift: "Bron: Omroep Brabant (@omroepbrabant), 21 december 2026." De omroep krijgt daar een melding van. Dat gebeurt alleen als de bron met een nagekeken account in `references/nieuwsbronnen.json` staat; anders blijft het bijschrift zoals het was. Plaats precies de `caption` die `volgende` geeft. Geen tag op het beeld, geen @ in de reactie, niet bij de ochtendpost. Een account toevoegen: alleen een organisatie, en alleen als de link naar Instagram op de eigen website van de bron staat (zet die pagina bij `via`, de datum bij `nagekeken`) of als de eigenaar de accountnaam zelf in de app heeft opgezocht en doorgeeft (zet dan het adres van het profiel bij `via`); `reelrij.py keur` keurt een onvolledige regel af. Vraagt een bron om niet genoemd te worden: zet de naam bij `niet_noemen` en meld het de eigenaar. |
 | `weekrapport_meetpunten` | Weekrapport | Het rapport komt uit `scripts/meet.py`, met de doelen en het beslismoment die daarin staan. Die vervangen oudere criteria. Stappen: `references/publiceren.md`. |
 
 Proefdruk zonder iets om te zetten, om de eigenaar het verschil te laten zien: `python3 .claude/skills/dagkrant/scripts/proefdruk.py kandidaten/NNN /tmp/proef cover_vraag,slotuitdaging`.
@@ -85,7 +86,7 @@ Een Reel is dezelfde puzzel als filmpje van een halve minuut, staand (1080 bij 1
 Reel plaatsen, stap voor stap:
 
 1. Lees het logboek en de projectchat. Bij modus Gepauzeerd of een stop van de eigenaar plaats je niets.
-2. `git pull`, dan `python3 .claude/skills/dagkrant/scripts/reelrij.py volgende $(git rev-parse HEAD)`. Je krijgt de map, de twee adressen, het bijschrift en de eerste reactie. Een foutmelding betekent: niets plaatsen, logboek "Reel: niets geplaatst" met de melding, en de eigenaar inlichten. Meld ook wat er bij `let_op` staat.
+2. `git pull`, dan `python3 .claude/skills/dagkrant/scripts/reelrij.py volgende $(git rev-parse HEAD)`. Je krijgt de map, de twee adressen, het bijschrift en de eerste reactie. Staat `bron_vermelding` aan, dan staat het account van de bron al in dat bijschrift en bij `genoemd_account`. Een foutmelding betekent: niets plaatsen, logboek "Reel: niets geplaatst" met de melding, en de eigenaar inlichten. Meld ook wat er bij `let_op` staat.
 3. Staat deze Reel in het logboek al als geplaatst, dan is de push van de vorige keer mislukt. Draai eerst `reelrij.py geplaatst` met de gegevens uit het logboek, push, en begin opnieuw bij stap 2.
 4. Bekijk het `keurblad` met Read en lees de nieuwszin nog één keer met het nieuwsfilter in gedachten. Twijfel: `reelrij.py haalweg`, push, en terug naar stap 2.
 5. Controleer dat `video_url` en `cover_url` allebei 200 geven.
@@ -101,4 +102,5 @@ Reel plaatsen, stap voor stap:
 - Betalen, upgraden of een abonnement starten. Budget is €0.
 - de naam, gezicht of persoonlijke accounts gebruiken of noemen.
 - Een echte persoon of organisatie als dader neerzetten.
+- Een persoon noemen met @, of een account noemen dat niet in `references/nieuwsbronnen.json` staat. Nooit een account raden.
 - Zelf een schakelaar in `schakelaars.json` omzetten, of een Reel plaatsen terwijl `reels` uit staat (behalve die ene proef waar de eigenaar zelf om vraagt).
