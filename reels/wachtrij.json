@@ -46,11 +46,6 @@
    "nieuws": "In Milaan stond een trein van chocola van ruim 55 meter. De makers sneden zo'n 5000 stukken met de hand."
   },
   {
-   "bron": "007-A",
-   "nieuws": "Twee geiten liepen langs de provinciale weg. Ze werden teruggebracht en ontsnapten prompt nog een keer.",
-   "voorrang": true
-  },
-  {
    "bron": "004-C",
    "nieuws": "Een schaap ontsnapte op 10 november. Ruim vijf weken later liep het nog steeds vrij rond in de bossen."
   },
@@ -76,6 +71,12 @@
    "datum": "2026-12-29",
    "media_id": "18350171302273988",
    "permalink": "https://www.instagram.com/reel/DhiogR_Bran/"
+  },
+  {
+   "bron": "007-A",
+   "datum": "2026-12-30",
+   "media_id": "17921886924552131",
+   "permalink": "https://www.instagram.com/reel/DhlNOrvhQ4p/"
   }
  ]
 }
