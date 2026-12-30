@@ -7,5 +7,5 @@
  "bijschrift_zoekwoord": true,
  "alt_tekst": true,
  "weekrapport_meetpunten": true,
- "bron_vermelding": true
+ "bron_vermelding": false
 }
