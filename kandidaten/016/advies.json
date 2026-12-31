@@ -1,0 +1,67 @@
+{
+ "letter": "a",
+ "waarom": "Je ziet in één tel wat je moet doen, en toch moet je echt kijken: de kleuren zetten je op het verkeerde been. Het nieuws is een vrolijk wereldrecord van vandaag waar niemand last van heeft, en deze puzzelsoort stond nog nooit online.",
+ "reserve": "b",
+ "scores": {
+  "a": {
+   "nieuws": 4,
+   "puzzel": 5,
+   "beeld": 4,
+   "fris": 5
+  },
+  "b": {
+   "nieuws": 5,
+   "puzzel": 3,
+   "beeld": 5,
+   "fris": 4
+  },
+  "c": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 3
+  },
+  "d": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "e": {
+   "nieuws": 5,
+   "puzzel": 3,
+   "beeld": 3,
+   "fris": 5
+  },
+  "f": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "g": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 4,
+   "fris": 5
+  },
+  "h": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 3
+  },
+  "i": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 1
+  },
+  "j": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  }
+ }
+}

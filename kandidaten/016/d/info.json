@@ -1,0 +1,18 @@
+{
+ "techniek": "Beeldcode",
+ "plaats": "Ankerthrop",
+ "kop": "Boot zoekt haven",
+ "echt_plaats": "Winthrop (Massachusetts, VS)",
+ "nieuws": "Na een storm lag er een woonboot op de rotsen naast een vliegveld. De vliegtuigen stegen er gewoon langs op. Een stuk steiger was meegedreven.",
+ "bron": "Secret Boston, 29 december 2026",
+ "url": "https://secretboston.co/logan-airport-houseboat/",
+ "vraag": "Wat is er nodig aan boord?",
+ "controle": {
+  "antwoord": "ANKER",
+  "uniek": true,
+  "elk_plaatje_nodig": true,
+  "symbolen": 7
+ },
+ "zoekregel": "Dagpuzzel (geheimschrift): Wat is er nodig aan boord? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #geheimschrift #raadsel"
+}

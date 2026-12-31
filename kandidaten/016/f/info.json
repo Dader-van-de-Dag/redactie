@@ -1,0 +1,24 @@
+{
+ "techniek": "Kubus",
+ "plaats": "Rolshine",
+ "kop": "Lekker zacht liggen",
+ "echt_plaats": "Sunshine Coast (Australië)",
+ "nieuws": "Een python koos het zachtste plekje van het huis: naast de pakken wc-papier. De slangenvanger kwam om half drie 's nachts langs. Het dier is weer buiten.",
+ "bron": "UPI via Yahoo, 31 december 2026",
+ "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/watch-family-finds-large-python-171107865.html",
+ "vraag": "Welke doos vouw je hiervan?",
+ "controle": {
+  "antwoord": "E",
+  "uniek": true,
+  "soorten": {
+   "A": "tegenover",
+   "B": "spiegel",
+   "C": "tegenover",
+   "D": "spiegel",
+   "E": "goed",
+   "F": "spiegel"
+  }
+ },
+ "zoekregel": "Dagpuzzel (ruimtelijk inzicht): Welke doos vouw je hiervan? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #ruimtelijkinzicht #raadsel"
+}

@@ -16,3 +16,4 @@
 | 013 | 29-12-2026 | Lemelerveld | Puzzelerveld | (geen dader: ruimtelijke puzzel) | Gedraaid |
 | 014 | 30-12-2026 | Ripley County (Missouri, VS) | Aapley | (geen dader: zoekplaatje) | Zoek 'm |
 | 015 | 31-12-2026 | Houten | Bibberhouten | (geen dader: rebus) | Rebus |
+| 016 | 01-01-2027 | Ashwaubenon (Wisconsin, VS) | Kaartwaubenon | (geen dader: zoekplaatje) | Eén is anders |

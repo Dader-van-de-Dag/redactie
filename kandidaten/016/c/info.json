@@ -1,0 +1,25 @@
+{
+ "techniek": "Verschillen",
+ "plaats": "Drijfthrop",
+ "kop": "Woonboot op de vlucht",
+ "echt_plaats": "Winthrop (Massachusetts, VS)",
+ "nieuws": "Een woonboot met twee verdiepingen sloeg los in een storm. Hij dreef ruim een kilometer weg en strandde naast de landingsbaan van Boston. Er was niemand aan boord.",
+ "bron": "Secret Boston, 29 december 2026",
+ "url": "https://secretboston.co/logan-airport-houseboat/",
+ "vraag": "Zoek de 7 verschillen.",
+ "controle": {
+  "verschillen": 7,
+  "uniek": true,
+  "soorten": {
+   "boom1": "wissel",
+   "vlieger": "spiegel",
+   "boot1": "spiegel",
+   "eend": "spiegel",
+   "wolk2": "weg",
+   "auto": "wissel",
+   "boei": "weg"
+  }
+ },
+ "zoekregel": "Dagpuzzel (zoek de verschillen): Zoek de 7 verschillen. Lukt het jou in 20 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #zoekdeverschillen #raadsel"
+}

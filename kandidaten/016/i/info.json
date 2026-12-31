@@ -1,0 +1,26 @@
+{
+ "techniek": "Reken mee",
+ "plaats": "Oliebolburg",
+ "kop": "Al wakker om drie uur",
+ "echt_plaats": "Tilburg (Brabant)",
+ "nieuws": "Op oudjaarsdag stond een bakker om drie uur 's nachts al te bakken. Eén bestelling was voor 600 oliebollen. Zelf eet hij er elke dag nog eentje.",
+ "bron": "Omroep Brabant, 31 december 2026",
+ "url": "https://www.omroepbrabant.nl/nieuws/6041586/terwijl-tilburg-nog-slaapt-bakt-hemmo-oliebollen-eet-ze-zelf-elke-dag",
+ "vraag": "Wat kost de laatste rij?",
+ "controle": {
+  "antwoord": 28,
+  "waarden": [
+   3,
+   1,
+   4
+  ],
+  "naief": [
+   30,
+   112
+  ],
+  "uniek": true,
+  "zin": "4×3 + (2×1) × (2×4) = 28"
+ },
+ "zoekregel": "Dagpuzzel (rekenraadsel): Wat kost de laatste rij? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #rekenraadsel #raadsel"
+}
