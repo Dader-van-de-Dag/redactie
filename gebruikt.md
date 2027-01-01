@@ -17,3 +17,4 @@
 | 014 | 30-12-2026 | Ripley County (Missouri, VS) | Aapley | (geen dader: zoekplaatje) | Zoek 'm |
 | 015 | 31-12-2026 | Houten | Bibberhouten | (geen dader: rebus) | Rebus |
 | 016 | 01-01-2027 | Ashwaubenon (Wisconsin, VS) | Kaartwaubenon | (geen dader: zoekplaatje) | Eén is anders |
+| 017 | 02-01-2027 | Enter (Overijssel) | Klompenter | (geen dader: schaduwpuzzel) | Schaduwspel |

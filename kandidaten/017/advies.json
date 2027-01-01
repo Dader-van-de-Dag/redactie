@@ -1,0 +1,67 @@
+{
+ "letter": "a",
+ "waarom": "Heel Nederland kent klompen, maar een klomp van vier meter die er met oudjaar vandoor gaat, dat is vers en grappig nieuws van eigen bodem. Je ziet in één tel wat je moet doen, en toch moet je elke schaduw in je hoofd draaien.",
+ "reserve": "c",
+ "scores": {
+  "a": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 5,
+   "fris": 5
+  },
+  "b": {
+   "nieuws": 5,
+   "puzzel": 3,
+   "beeld": 3,
+   "fris": 5
+  },
+  "c": {
+   "nieuws": 5,
+   "puzzel": 3,
+   "beeld": 5,
+   "fris": 5
+  },
+  "d": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "e": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 4,
+   "fris": 5
+  },
+  "f": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "g": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "h": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 5
+  },
+  "i": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 2
+  },
+  "j": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 1
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "techniek": "Onderop",
+ "plaats": "Wasbeerhorn",
+ "kop": "Schuur voor wasberen",
+ "echt_plaats": "Nordhorn (Duitsland)",
+ "nieuws": "Tien wasberen krijgen een schuur van zo'n 150 jaar oud. Die stond eerst in een andere wijk. Hij is afgebroken en in de dierentuin weer opgebouwd.",
+ "bron": "ZooFlits, 1 januari 2027",
+ "url": "https://zooflits.nl/wasberen-nemen-boerderij-over-in-nieuw-verblijf-vlak-over-de-nederlandse-grens/",
+ "vraag": "Welke balk ligt helemaal onderop?",
+ "controle": {
+  "antwoord": "H",
+  "uniek": true,
+  "kruisingen": 22,
+  "zin": "balk H ligt overal onder"
+ },
+ "zoekregel": "Dagpuzzel (ruimtelijk inzicht): Welke balk ligt helemaal onderop? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #ruimtelijkinzicht #raadsel"
+}

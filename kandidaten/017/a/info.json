@@ -1,0 +1,33 @@
+{
+ "techniek": "Schaduwspel",
+ "plaats": "Klompenter",
+ "kop": "Reuzenklomp foetsie",
+ "echt_plaats": "Enter (Overijssel)",
+ "nieuws": "Een klomp van ruim vier meter verdween uit het dorp. Op oudejaarsavond dook hij op in Vledder, in Drenthe. Het was een stunt van een oudejaarsvereniging.",
+ "bron": "1Twente en De Kop, 31 december 2026",
+ "url": "https://www.dekopvan.nl/westerveld/westerveld/571713/wereldnieuws-in-vledder-grootste-klomp-ter-wereld-belandt-bij-oudejaarsvereniging-de-oliebol",
+ "vraag": "Welke schaduw is van de klomp?",
+ "controle": {
+  "antwoord": "D",
+  "uniek": true,
+  "soorten": {
+   "A": "neus",
+   "B": "hiel",
+   "C": "wreef",
+   "D": "goed",
+   "E": "zool",
+   "F": "spiegel"
+  },
+  "hoeken": [
+   195,
+   310,
+   250,
+   130,
+   75,
+   20
+  ],
+  "zin": "de rest mist iets of is gespiegeld"
+ },
+ "zoekregel": "Dagpuzzel (schaduwpuzzel): Welke schaduw is van de klomp? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #schaduwpuzzel #raadsel"
+}

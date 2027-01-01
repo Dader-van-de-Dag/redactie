@@ -1,0 +1,19 @@
+{
+ "techniek": "Volg de draad",
+ "plaats": "Port Vislinton",
+ "kop": "Vis aan de kabel",
+ "echt_plaats": "Port Clinton (Ohio, VS)",
+ "nieuws": "Andere steden laten met oud en nieuw een bal zakken. Hier is het een vis van zes meter, al voor het 31e jaar. Om middernacht is hij beneden.",
+ "bron": "WTOL via Yahoo, 31 december 2026",
+ "url": "https://www.yahoo.com/lifestyle/food-drink/articles/port-clinton-headlines-annual-walleye-231512771.html",
+ "vraag": "Aan welke kabel hangt de vis?",
+ "controle": {
+  "antwoord": "C",
+  "kruisingen": 7,
+  "min_hoek": 19,
+  "uniek": true,
+  "recht_boven": false
+ },
+ "zoekregel": "Dagpuzzel (volg de lijn): Aan welke kabel hangt de vis? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #volgdelijn #raadsel"
+}

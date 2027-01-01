@@ -1,0 +1,18 @@
+{
+ "techniek": "Spring mee",
+ "plaats": "IJslaramie",
+ "kop": "Paarden vast in het ijs",
+ "echt_plaats": "Laramie (Wyoming, VS)",
+ "nieuws": "Twee paarden stonden vast in een bevroren meer. Vrijwilligers hakten het ijs open met bijlen en hielpen ze naar de kant. Daar draafden ze zo weg.",
+ "bron": "Cowboy State Daily, 29 december 2026",
+ "url": "https://cowboystatedaily.com/2026/12/29/volunteers-grab-axes-to-free-two-horses-trapped-in-icy-lake-near-laramie/",
+ "vraag": "Welke start komt bij het paard?",
+ "controle": {
+  "antwoord": "C",
+  "uniek": true,
+  "sprongen": 9,
+  "zin": "9 sprongen en je bent er"
+ },
+ "zoekregel": "Dagpuzzel (logische puzzel): Welke start komt bij het paard? Lukt het jou in 20 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #logischepuzzel #raadsel"
+}

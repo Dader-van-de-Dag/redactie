@@ -1,0 +1,25 @@
+{
+ "techniek": "Wie liegt?",
+ "plaats": "Klikledder",
+ "kop": "Wie trok hem aan?",
+ "echt_plaats": "Vledder (Drenthe)",
+ "nieuws": "Een oudejaarsvereniging haalde de reuzenklomp van Enter naar Vledder. Een kleinere klomp kwam mee. Hoe ze dat deden, was op oudejaarsavond nog een raadsel.",
+ "bron": "1Twente en De Kop, 31 december 2026",
+ "url": "https://www.dekopvan.nl/westerveld/westerveld/571713/wereldnieuws-in-vledder-grootste-klomp-ter-wereld-belandt-bij-oudejaarsvereniging-de-oliebol",
+ "vraag": "Eén is eerlijk. Wie nam de klomp?",
+ "controle": {
+  "antwoord": "A",
+  "uniek": true,
+  "eerlijk": "E",
+  "soorten": [
+   "liegt",
+   "of",
+   "was",
+   "of",
+   "wasniet"
+  ],
+  "zin": "alleen E sprak de waarheid"
+ },
+ "zoekregel": "Dagpuzzel (logisch raadsel): Eén is eerlijk. Wie nam de klomp? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #logischraadsel #raadsel"
+}
