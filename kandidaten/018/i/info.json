@@ -1,0 +1,32 @@
+{
+ "techniek": "Welk stukje past?",
+ "plaats": "Galmkerk",
+ "kop": "Muziekbox uit 1929",
+ "echt_plaats": "Almkerk (Brabant)",
+ "nieuws": "Een kringloopwinkel zocht kerstspullen en vond een platenspeler in een koffer, uit ongeveer 1929. Hij lag al een jaar vergeten in de berging. Prijs: 75 euro.",
+ "bron": "Omroep Brabant, 1 januari 2027",
+ "url": "https://www.omroepbrabant.nl/nieuws/6041722/de-voorloper-van-de-draagbare-muziekbox-werd-deze-week-in-almkerk-gevonden",
+ "vraag": "Welk stukje past in het gat?",
+ "controle": {
+  "antwoord": "C",
+  "in_gat": 3,
+  "aan_rand": 5,
+  "verschuiving": [
+   0,
+   46
+  ],
+  "wissel": [
+   "1f9f8",
+   "1f4f7"
+  ],
+  "uniek": true,
+  "soorten": {
+   "A": "schuif",
+   "B": "wissel",
+   "C": "goed",
+   "D": "spiegel"
+  }
+ },
+ "zoekregel": "Dagpuzzel (puzzelstukje): Welk stukje past in het gat? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #puzzelstukje #raadsel"
+}

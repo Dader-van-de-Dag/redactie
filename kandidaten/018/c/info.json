@@ -1,0 +1,19 @@
+{
+ "techniek": "Doolhof",
+ "plaats": "Dwaalteren",
+ "kop": "Alle wegwijzers weg",
+ "echt_plaats": "Lunteren (Gelderland)",
+ "nieuws": "Twaalf wegwijzers naar het middelpunt van Nederland verdwenen in één nacht. Op een bordje stond: het middelpunt verhuist tijdelijk naar het noorden.",
+ "bron": "XON, 31 december 2026",
+ "url": "https://xon.nu/nieuws/verdwenen-wegwijzers-uit-lunteren-opgedoken-in-fries-dorp-donkerbroek/",
+ "vraag": "Welke weg leidt naar het midden?",
+ "controle": {
+  "antwoord": "A",
+  "weglengte": 54,
+  "uniek": true,
+  "ingangen": 4,
+  "zin": "via ingang A"
+ },
+ "zoekregel": "Dagpuzzel (doolhof): Welke weg leidt naar het midden? Lukt het jou in 15 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #doolhof #raadsel"
+}

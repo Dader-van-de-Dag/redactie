@@ -18,3 +18,4 @@
 | 015 | 31-12-2026 | Houten | Bibberhouten | (geen dader: rebus) | Rebus |
 | 016 | 01-01-2027 | Ashwaubenon (Wisconsin, VS) | Kaartwaubenon | (geen dader: zoekplaatje) | Eén is anders |
 | 017 | 02-01-2027 | Enter (Overijssel) | Klompenter | (geen dader: schaduwpuzzel) | Schaduwspel |
+| 018 | 03-01-2027 | Kaatsheuvel (de Efteling) | Draaksheuvel | (geen dader: logicapuzzel) | Sudoku |

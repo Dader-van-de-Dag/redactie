@@ -1,0 +1,18 @@
+{
+ "techniek": "Woordzoeker",
+ "plaats": "Woordsheuvel",
+ "kop": "Sprookje kwijt",
+ "echt_plaats": "Kaatsheuvel (Brabant)",
+ "nieuws": "De Efteling wordt 75. In 1981 kwam er een achtbaan, de Python. Het was toen de grootste, snelste en langste van Europa. Daarna kwamen er veel meer bezoekers.",
+ "bron": "Omroep Brabant, 1 januari 2027",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040179/efteling-bestaat-75-jaar-python-was-een-moedige-stap-vooruit",
+ "vraag": "Welk woord staat er niet in?",
+ "controle": {
+  "antwoord": "G",
+  "woord": "WOLF",
+  "uniek": true,
+  "zin": "wolf staat er niet in"
+ },
+ "zoekregel": "Dagpuzzel (woordzoeker): Welk woord staat er niet in? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #woordzoeker #raadsel"
+}

@@ -1,0 +1,26 @@
+{
+ "techniek": "Reken mee",
+ "plaats": "Amerikwijt",
+ "kop": "Gebit in de taxi",
+ "echt_plaats": "de Verenigde Staten",
+ "nieuws": "In taxi's bleef van alles liggen: een kunstgebit met twee tanden, twee trouwjurken en zelfs een afwasmachine. Telefoons worden nog steeds het vaakst vergeten.",
+ "bron": "Forbes, 29 december 2026",
+ "url": "https://www.forbes.com/sites/peterlyon/2026/12/29/the-funniest-car-stories-of-2026-a-flying-tesla-and-420-lost-donuts/",
+ "vraag": "Wat kost de laatste rij?",
+ "controle": {
+  "antwoord": 96,
+  "waarden": [
+   6,
+   5,
+   3
+  ],
+  "naief": [
+   42,
+   126
+  ],
+  "uniek": true,
+  "zin": "1×6 + (3×5) × (2×3) = 96"
+ },
+ "zoekregel": "Dagpuzzel (rekenraadsel): Wat kost de laatste rij? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #rekenraadsel #raadsel"
+}

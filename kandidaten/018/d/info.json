@@ -1,0 +1,25 @@
+{
+ "techniek": "Verschillen",
+ "plaats": "Donkerzoek",
+ "kop": "3000 kilo foetsie",
+ "echt_plaats": "Donkerbroek (Friesland)",
+ "nieuws": "Een oudejaarsploeg haalde twaalf wegwijzers uit Lunteren hierheen. Elk bord weegt zo'n 250 kilo. Na de stunt gaan ze allemaal weer terug.",
+ "bron": "XON, 31 december 2026",
+ "url": "https://xon.nu/nieuws/verdwenen-wegwijzers-uit-lunteren-opgedoken-in-fries-dorp-donkerbroek/",
+ "vraag": "Zoek de 7 verschillen.",
+ "controle": {
+  "verschillen": 7,
+  "uniek": true,
+  "soorten": {
+   "wijzer1": "weg",
+   "wijzer3": "spiegel",
+   "boom2": "wissel",
+   "eekhoorn": "spiegel",
+   "paddo": "weg",
+   "fiets": "spiegel",
+   "vogel": "weg"
+  }
+ },
+ "zoekregel": "Dagpuzzel (zoek de verschillen): Zoek de 7 verschillen. Lukt het jou in 20 seconden?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #zoekdeverschillen #raadsel"
+}

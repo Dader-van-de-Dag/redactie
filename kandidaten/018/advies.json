@@ -1,0 +1,67 @@
+{
+ "letter": "a",
+ "waarom": "De Efteling kent iedereen, en dit jaar bestaat het park 75 jaar: vrolijk nieuws waar niemand last van heeft. De sprookjesplaatjes vallen op, en een sudoku snapt iedereen meteen, maar met negen gegeven vakjes moet je echt nadenken.",
+ "reserve": "h",
+ "scores": {
+  "a": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 5,
+   "fris": 5
+  },
+  "b": {
+   "nieuws": 5,
+   "puzzel": 3,
+   "beeld": 3,
+   "fris": 5
+  },
+  "c": {
+   "nieuws": 4,
+   "puzzel": 5,
+   "beeld": 4,
+   "fris": 2
+  },
+  "d": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 5,
+   "fris": 3
+  },
+  "e": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 2
+  },
+  "f": {
+   "nieuws": 3,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 2
+  },
+  "g": {
+   "nieuws": 5,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 2
+  },
+  "h": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 3,
+   "fris": 5
+  },
+  "i": {
+   "nieuws": 4,
+   "puzzel": 4,
+   "beeld": 4,
+   "fris": 2
+  },
+  "j": {
+   "nieuws": 4,
+   "puzzel": 3,
+   "beeld": 4,
+   "fris": 2
+  }
+ }
+}

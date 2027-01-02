@@ -1,0 +1,26 @@
+{
+ "techniek": "Wie woont waar?",
+ "plaats": "Donut York",
+ "kop": "420 donuts vergeten",
+ "echt_plaats": "New York (VS)",
+ "nieuws": "Wat vergeten mensen in een taxi? In 2026 bijvoorbeeld 420 donuts, levende vissen, een toverstaf en twee bomen. In New York gebeurt het van alle Amerikaanse steden het vaakst.",
+ "bron": "Forbes, 29 december 2026, en Uber, 2 juni 2026",
+ "url": "https://www.forbes.com/sites/peterlyon/2026/12/29/the-funniest-car-stories-of-2026-a-flying-tesla-and-420-lost-donuts/",
+ "vraag": "In welk huis liggen de donuts?",
+ "controle": {
+  "antwoord": "2",
+  "aanwijzingen": 6,
+  "uniek": true,
+  "elke_aanwijzing_nodig": true,
+  "soorten": [
+   "links",
+   "dingnaast",
+   "nietnaast",
+   "dingnaast",
+   "dingnaast",
+   "dingnaast"
+  ]
+ },
+ "zoekregel": "Dagpuzzel (logikwis): In welk huis liggen de donuts? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #logikwis #raadsel"
+}

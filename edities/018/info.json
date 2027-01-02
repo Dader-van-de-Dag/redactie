@@ -1,0 +1,23 @@
+{
+ "techniek": "Sudoku",
+ "plaats": "Draaksheuvel",
+ "kop": "Sprookjesbos wordt 75",
+ "echt_plaats": "Kaatsheuvel (Brabant)",
+ "nieuws": "De Efteling bestaat dit jaar 75 jaar. Het begon in de jaren dertig met een speelveld. In 1952 ging het Sprookjesbos open.",
+ "bron": "Omroep Brabant, 1 januari 2027",
+ "url": "https://www.omroepbrabant.nl/nieuws/6040179/efteling-bestaat-75-jaar-python-was-een-moedige-stap-vooruit",
+ "vraag": "Wat hoort op het vraagteken?",
+ "controle": {
+  "antwoord": "B",
+  "vast": 9,
+  "kandidaten_vraag": 4,
+  "uniek": true,
+  "vraag": [
+   1,
+   2
+  ],
+  "symbool": "1f3f0"
+ },
+ "zoekregel": "Dagpuzzel (sudoku): Wat hoort op het vraagteken? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #sudoku #raadsel"
+}

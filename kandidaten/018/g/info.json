@@ -1,0 +1,18 @@
+{
+ "techniek": "Kraak de code",
+ "plaats": "Raadselkanaal",
+ "kop": "Wat zwom daar?",
+ "echt_plaats": "Musselkanaal (Groningen)",
+ "nieuws": "De brandweer haalde op nieuwjaarsdag met een boot een dier uit ijskoud water. Het is weer vrijgelaten. Welk dier het was? Dat is niet duidelijk.",
+ "bron": "NoorderNieuws, 1 januari 2027",
+ "url": "https://noordernieuws.nl/2027/01/brandweer-redt-dier-uit-ijskoud-water/",
+ "vraag": "Welk dier was het, denkt de duif?",
+ "controle": {
+  "antwoord": "BEVER",
+  "uniek": true,
+  "symbolen": 8,
+  "weggelaten": "BV"
+ },
+ "zoekregel": "Dagpuzzel (geheimschrift): Welk dier was het, denkt de duif? Lukt het jou binnen een minuut?",
+ "hashtags": "#dagpuzzel #puzzel #breinbreker #geheimschrift #raadsel"
+}
