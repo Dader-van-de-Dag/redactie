@@ -2,9 +2,6 @@
  "uitleg": "Wachtrij van Reels. Aan de beurt is de bovenste met voorrang (de verse Reel van vannacht), anders de bovenste. Beheer met .claude/skills/dagkrant/scripts/reelrij.py; werkwijze in SKILL.md, modus Reel.",
  "wachtrij": [
   {
-   "bron": "003-E"
-  },
-  {
    "bron": "011-D"
   },
   {
@@ -77,6 +74,12 @@
    "datum": "2026-12-30",
    "media_id": "17921886924552131",
    "permalink": "https://www.instagram.com/reel/DhlNOrvhQ4p/"
+  },
+  {
+   "bron": "003-E",
+   "datum": "2027-01-02",
+   "media_id": "18045943862906804",
+   "permalink": "https://www.instagram.com/reel/DhsqXm9AuA6/"
   }
  ]
 }
